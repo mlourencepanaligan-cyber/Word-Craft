@@ -1,0 +1,39 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://511mdn3isqj8"
+path.s3tc="res://.godot/imported/craftingTable_Image_18.png-27351c1f52f2b9f83c70496dfbf5955d.s3tc.ctex"
+path.etc2="res://.godot/imported/craftingTable_Image_18.png-27351c1f52f2b9f83c70496dfbf5955d.etc2.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "43697812a4aab9f6d721e7cff1e4a44a"
+}
+
+[deps]
+
+source_file="res://resources/Stage2_resources/craftingTable_Image_18.png"
+dest_files=["res://.godot/imported/craftingTable_Image_18.png-27351c1f52f2b9f83c70496dfbf5955d.s3tc.ctex", "res://.godot/imported/craftingTable_Image_18.png-27351c1f52f2b9f83c70496dfbf5955d.etc2.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

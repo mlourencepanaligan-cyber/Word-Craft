@@ -1,0 +1,316 @@
+[gd_scene load_steps=12 format=3 uid="uid://b0dkadnvxwrby"]
+
+[ext_resource type="Script" path="res://scripts/ui/about_screen.gd" id="1_auc67"]
+[ext_resource type="Texture2D" uid="uid://c20l5jyynnswg" path="res://assets/Textures/bg.png" id="2_7yuer"]
+[ext_resource type="Texture2D" uid="uid://drkb2elmvo4lg" path="res://assets/Textures/back.png" id="3_nws21"]
+[ext_resource type="FontFile" uid="uid://d1754pjycomon" path="res://resources/Main_menu_latest/fonts/BalooBhaijaan-Regular.ttf" id="4_666ql"]
+[ext_resource type="Texture2D" uid="uid://drn38mkdljthk" path="res://assets/Textures/lou.png" id="5_lkn5u"]
+[ext_resource type="Texture2D" uid="uid://ct14oe1hdqapc" path="res://assets/Textures/andal.png" id="6_7mrqb"]
+[ext_resource type="Texture2D" uid="uid://bqr83lumroufe" path="res://assets/Textures/Noche.png" id="7_f3qti"]
+[ext_resource type="Texture2D" uid="uid://dy28hcx72ps86" path="res://assets/Textures/chauncey.png" id="8_u2nmv"]
+
+[sub_resource type="Theme" id="Theme_6sknk"]
+Label/constants/outline_size = 19
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hxvgv"]
+bg_color = Color(0, 0.290196, 0.678431, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 12
+shadow_color = Color(1, 1, 1, 0.6)
+
+[sub_resource type="Theme" id="Theme_25n47"]
+Label/font_sizes/font_size = 23
+
+[node name="About" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_auc67")
+
+[node name="Bg" type="Sprite2D" parent="."]
+position = Vector2(1228, 537.5)
+scale = Vector2(1.97115, 1.53419)
+texture = ExtResource("2_7yuer")
+
+[node name="TextureButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 49.0
+offset_top = 30.0
+offset_right = 171.0
+offset_bottom = 79.0
+scale = Vector2(1.86104, 2.19091)
+texture_normal = ExtResource("3_nws21")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -254.5
+offset_right = 254.5
+offset_bottom = 155.0
+grow_horizontal = 2
+theme = SubResource("Theme_6sknk")
+theme_override_fonts/font = ExtResource("4_666ql")
+theme_override_font_sizes/font_size = 102
+text = "About"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -788.0
+offset_top = -362.0
+offset_right = 238.0
+offset_bottom = 117.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.62182, 1.71447)
+theme_override_styles/panel = SubResource("StyleBoxFlat_hxvgv")
+
+[node name="about" type="Label" parent="Panel"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -471.0
+offset_right = 471.0
+offset_bottom = 119.0
+grow_horizontal = 2
+theme = SubResource("Theme_25n47")
+theme_override_fonts/font = ExtResource("4_666ql")
+text = "Word Craft is a fun learning game for Grade 6 students. It helps you practice important English key concepts like verbs, tenses, morphology, and vocabulary through exciting challenges."
+horizontal_alignment = 1
+autowrap_mode = 2
+clip_text = true
+text_overrun_behavior = 1
+
+[node name="version" type="Label" parent="Panel"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -497.0
+offset_top = 130.095
+offset_right = -336.0
+offset_bottom = 173.095
+grow_horizontal = 2
+theme = SubResource("Theme_25n47")
+theme_override_fonts/font = ExtResource("4_666ql")
+text = "Version: 1.0.0"
+autowrap_mode = 2
+clip_text = true
+text_overrun_behavior = 1
+
+[node name="Developers_" type="Label" parent="Panel"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.5
+offset_top = -64.77
+offset_right = 80.5
+offset_bottom = -21.77
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_25n47")
+theme_override_fonts/font = ExtResource("4_666ql")
+text = "Developers:"
+horizontal_alignment = 1
+autowrap_mode = 2
+clip_text = true
+text_overrun_behavior = 1
+
+[node name="CanvasGroup" type="CanvasGroup" parent="Panel"]
+position = Vector2(68, 233)
+scale = Vector2(1.00126, 0.986867)
+fit_margin = 0.0
+
+[node name="lou" type="Panel" parent="Panel/CanvasGroup"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 14.9811
+offset_top = -17.2262
+offset_right = 192.981
+offset_bottom = 150.774
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hxvgv")
+
+[node name="Lou" type="Sprite2D" parent="Panel/CanvasGroup/lou"]
+position = Vector2(85, 86)
+scale = Vector2(0.235522, 0.235522)
+texture = ExtResource("5_lkn5u")
+
+[node name="name" type="Label" parent="Panel/CanvasGroup/lou"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -96.0302
+offset_top = -3.05701
+offset_right = 97.9698
+offset_bottom = 74.943
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_25n47")
+theme_override_fonts/font = ExtResource("4_666ql")
+text = "Mark Lourence M. Panaligan"
+horizontal_alignment = 1
+autowrap_mode = 2
+clip_text = true
+text_overrun_behavior = 1
+
+[node name="andal" type="Panel" parent="Panel/CanvasGroup"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 245.0
+offset_top = -17.0
+offset_right = 423.0
+offset_bottom = 151.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hxvgv")
+
+[node name="andal" type="Sprite2D" parent="Panel/CanvasGroup/andal"]
+position = Vector2(86, 85)
+scale = Vector2(0.245087, 0.245087)
+texture = ExtResource("6_7mrqb")
+
+[node name="name" type="Label" parent="Panel/CanvasGroup/andal"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -96.0302
+offset_top = -3.05701
+offset_right = 97.9698
+offset_bottom = 74.943
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_25n47")
+theme_override_fonts/font = ExtResource("4_666ql")
+text = "John Mari Zcedrich Z. Andal"
+horizontal_alignment = 1
+autowrap_mode = 2
+clip_text = true
+text_overrun_behavior = 1
+
+[node name="noche" type="Panel" parent="Panel/CanvasGroup"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 485.388
+offset_top = -18.2395
+offset_right = 663.568
+offset_bottom = 149.76
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hxvgv")
+
+[node name="noche" type="Sprite2D" parent="Panel/CanvasGroup/noche"]
+position = Vector2(90, 83)
+scale = Vector2(0.237364, 0.237364)
+texture = ExtResource("7_f3qti")
+
+[node name="name" type="Label" parent="Panel/CanvasGroup/noche"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -96.0302
+offset_top = -3.05701
+offset_right = 97.9698
+offset_bottom = 74.943
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_25n47")
+theme_override_fonts/font = ExtResource("4_666ql")
+text = "Mark Anthony D. Noche"
+horizontal_alignment = 1
+autowrap_mode = 2
+clip_text = true
+text_overrun_behavior = 1
+
+[node name="chauncy" type="Panel" parent="Panel/CanvasGroup"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 719.093
+offset_top = -15.1996
+offset_right = 897.273
+offset_bottom = 152.8
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hxvgv")
+
+[node name="pogi" type="Sprite2D" parent="Panel/CanvasGroup/chauncy"]
+position = Vector2(90, 77)
+scale = Vector2(0.247168, 0.247168)
+texture = ExtResource("8_u2nmv")
+
+[node name="name" type="Label" parent="Panel/CanvasGroup/chauncy"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -96.0302
+offset_top = -3.05701
+offset_right = 97.9698
+offset_bottom = 74.943
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_25n47")
+theme_override_fonts/font = ExtResource("4_666ql")
+text = "Chauncey Nowel P. Arnaldo"
+horizontal_alignment = 1
+autowrap_mode = 2
+clip_text = true
+text_overrun_behavior = 1
+
+[connection signal="pressed" from="TextureButton" to="." method="_on_back_button_pressed"]

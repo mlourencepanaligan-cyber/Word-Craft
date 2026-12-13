@@ -1,0 +1,61 @@
+[gd_scene load_steps=9 format=3 uid="uid://cvij5r0uehoby"]
+
+[ext_resource type="PackedScene" uid="uid://dmr0fcamx7t56" path="res://addons/virtual_joystick/virtual_joystick_scene.tscn" id="1_aq54f"]
+[ext_resource type="Texture2D" uid="uid://dl3d4j3s63jwl" path="res://assets/Textures/jumpIcon.png" id="2_3s6i6"]
+[ext_resource type="Texture2D" uid="uid://cxxjcthg60sla" path="res://assets/Textures/bagBtn.png" id="3_5ru7r"]
+[ext_resource type="Script" path="res://scripts/ui/bag_btn.gd" id="4_p4e6m"]
+[ext_resource type="Texture2D" uid="uid://clvrdilmamusp" path="res://assets/Textures/mechBtn.png" id="5_it1c4"]
+[ext_resource type="Texture2D" uid="uid://bv71pe5mxwqt2" path="res://assets/Textures/settingsBtn.png" id="6_jn73y"]
+[ext_resource type="Script" path="res://scripts/ui/settings_btn.gd" id="7_qbcrv"]
+[ext_resource type="Texture2D" uid="uid://f66fvkh7cjdl" path="res://assets/Textures/grab.png" id="8_c3csg"]
+
+[node name="Game_Controls" type="Node3D"]
+
+[node name="Virtual Joystick" parent="." instance=ExtResource("1_aq54f")]
+anchors_preset = -1
+anchor_left = -0.0743902
+anchor_top = 1.01852
+anchor_right = -0.0743902
+anchor_bottom = 1.01852
+offset_left = 263.0
+offset_top = -635.0
+offset_right = 563.0
+offset_bottom = -335.0
+scale = Vector2(2.07286, 2.04742)
+action_left = "move_left"
+action_right = "move_right"
+action_up = "move_up"
+action_down = "move_down"
+metadata/_edit_use_anchors_ = true
+
+[node name="jumpBtn" type="TouchScreenButton" parent="."]
+position = Vector2(2125, 699)
+scale = Vector2(2.04348, 1.86179)
+texture_normal = ExtResource("2_3s6i6")
+
+[node name="bagBtn" type="TouchScreenButton" parent="."]
+position = Vector2(2299, 368)
+scale = Vector2(0.78, 0.715)
+texture_normal = ExtResource("3_5ru7r")
+script = ExtResource("4_p4e6m")
+
+[node name="mechBtn" type="TouchScreenButton" parent="."]
+position = Vector2(2298, 183)
+scale = Vector2(0.8, 0.756)
+texture_normal = ExtResource("5_it1c4")
+
+[node name="settingsBtn" type="TouchScreenButton" parent="."]
+position = Vector2(2292, 9)
+scale = Vector2(0.8, 0.708)
+texture_normal = ExtResource("6_jn73y")
+script = ExtResource("7_qbcrv")
+
+[node name="grabBtn" type="TouchScreenButton" parent="."]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1949, 392)
+scale = Vector2(0.827586, 0.822581)
+texture_normal = ExtResource("8_c3csg")
+
+[connection signal="pressed" from="bagBtn" to="bagBtn" method="_on_pressed"]
+[connection signal="pressed" from="settingsBtn" to="settingsBtn" method="_on_pressed"]

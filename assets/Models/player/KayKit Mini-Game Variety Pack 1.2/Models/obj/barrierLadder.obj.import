@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ctyo0wa4xi126"
+path="res://.godot/imported/barrierLadder.obj-920e7cc33746214bd488e5a94b67cbfa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/barrierLadder.obj-920e7cc33746214bd488e5a94b67cbfa.mesh"]
+
+source_file="res://assets/Models/player/KayKit Mini-Game Variety Pack 1.2/Models/obj/barrierLadder.obj"
+dest_files=["res://.godot/imported/barrierLadder.obj-920e7cc33746214bd488e5a94b67cbfa.mesh", "res://.godot/imported/barrierLadder.obj-920e7cc33746214bd488e5a94b67cbfa.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

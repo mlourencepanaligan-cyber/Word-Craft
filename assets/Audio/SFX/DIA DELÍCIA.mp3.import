@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://djvtgrd8wpk4f"
+path="res://.godot/imported/DIA DELÍCIA.mp3-f923d262559de091a6658d2ecb0d4651.mp3str"
+
+[deps]
+
+source_file="res://assets/Audio/SFX/DIA DELÍCIA.mp3"
+dest_files=["res://.godot/imported/DIA DELÍCIA.mp3-f923d262559de091a6658d2ecb0d4651.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

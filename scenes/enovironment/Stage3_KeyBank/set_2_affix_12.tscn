@@ -1,0 +1,51 @@
+[gd_scene load_steps=9 format=3 uid="uid://chi1tesbbytr0"]
+
+[ext_resource type="Script" path="res://scripts/environment/Stage2_AffixBank/set_1_affix.gd" id="1_y8l4w"]
+[ext_resource type="Texture2D" uid="uid://drk46pes52whg" path="res://assets/Textures/particle.png" id="2_4sx2t"]
+[ext_resource type="PackedScene" uid="uid://bqyy03psc1c1a" path="res://resources/Stage2_AffixBank/Set2/En-.glb" id="3_wnoqn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w1nc3"]
+size = Vector3(0.0849304, 0.255829, 0.723938)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f7fke"]
+transparency = 1
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("2_4sx2t")
+billboard_mode = 1
+billboard_keep_scale = true
+proximity_fade_enabled = true
+
+[sub_resource type="QuadMesh" id="QuadMesh_tpfxe"]
+material = SubResource("StandardMaterial3D_f7fke")
+
+[sub_resource type="Curve" id="Curve_4gig6"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.495025, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_wdpjx"]
+colors = PackedColorArray(0.996078, 0.909804, 0.352941, 1, 1, 1, 1, 1)
+
+[node name="set_2_affix_12" type="Area3D"]
+script = ExtResource("1_y8l4w")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(-7.22095e-08, 0, 1.65196, 0, 1.65196, 0, -1.65196, 0, -7.22095e-08, 0, 0, 0)
+shape = SubResource("BoxShape3D_w1nc3")
+
+[node name="Sparkles2" type="CPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.224303, 0)
+mesh = SubResource("QuadMesh_tpfxe")
+spread = 180.0
+gravity = Vector3(0, 0, 0)
+initial_velocity_max = 1.0
+damping_min = 0.5
+damping_max = 44.162
+scale_amount_min = 0.1
+scale_amount_max = 0.5
+scale_amount_curve = SubResource("Curve_4gig6")
+color_ramp = SubResource("Gradient_wdpjx")
+
+[node name="En-" parent="." instance=ExtResource("3_wnoqn")]
+transform = Transform3D(0.183159, 0, 0, 0, 0.183159, 0, 0, 0, 0.183159, 0, 0, 0)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://dpulob08bm8fi"]
+
+[ext_resource type="Script" path="res://scripts/ui/hearts_container.gd" id="1_lguj1"]
+
+[node name="heartsContainer" type="HBoxContainer"]
+theme_override_constants/separation = 130
+script = ExtResource("1_lguj1")

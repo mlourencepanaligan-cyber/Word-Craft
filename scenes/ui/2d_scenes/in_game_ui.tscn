@@ -1,0 +1,437 @@
+[gd_scene load_steps=16 format=3 uid="uid://cldy366fd0pwk"]
+
+[ext_resource type="Script" path="res://scripts/ui/settings_btn.gd" id="1_o72n8"]
+[ext_resource type="Texture2D" uid="uid://ctfg2afns6wvw" path="res://assets/Textures/settingsCont.png" id="2_r4uu7"]
+[ext_resource type="Texture2D" uid="uid://yrxvjtcwtjjr" path="res://assets/Textures/restartBtn.png" id="3_aoho2"]
+[ext_resource type="Script" path="res://scripts/ui/restart_btn.gd" id="4_5sm27"]
+[ext_resource type="Script" path="res://scripts/ui/mechanics_draft.gd" id="5_mxopt"]
+[ext_resource type="Texture2D" uid="uid://br7f6cqi0hlro" path="res://assets/Textures/exitBtn.png" id="6_gjalv"]
+[ext_resource type="Texture2D" uid="uid://ca684xy0q1rcr" path="res://assets/Textures/mechCont.png" id="7_y1oyb"]
+[ext_resource type="Script" path="res://scripts/environment/Stage1_WordBank/Set1_INV/inv_ui.gd" id="8_m65pl"]
+[ext_resource type="Texture2D" uid="uid://cu8w2ak8huuc0" path="res://assets/Textures/invCont.png" id="9_yrwwv"]
+[ext_resource type="Texture2D" uid="uid://cjmilfpbwi5b" path="res://resources/Stage1_WordBank/Set1/texture_inv/Baked.png" id="10_00vao"]
+[ext_resource type="Texture2D" uid="uid://sppyou2lxb0d" path="res://resources/Stage1_WordBank/Set1/texture_inv/call.png" id="11_4pu21"]
+[ext_resource type="Texture2D" uid="uid://dwrj888s8mlph" path="res://resources/Stage1_WordBank/Set1/texture_inv/will drink.png" id="12_eduq4"]
+[ext_resource type="Texture2D" uid="uid://cov6j46do7hxn" path="res://resources/Stage1_WordBank/Set1/texture_inv/ate.png" id="13_l0xa6"]
+[ext_resource type="Texture2D" uid="uid://cikswhtx03fn7" path="res://resources/Stage1_WordBank/Set1/texture_inv/clean.png" id="14_w6pbk"]
+[ext_resource type="Texture2D" uid="uid://b7xaijs2mojgc" path="res://assets/Textures/wordIcon.png" id="15_a5r01"]
+
+[node name="InGameUI" type="CanvasLayer"]
+
+[node name="Settings" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 3
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -960.0
+offset_right = 960.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.8, 0.8)
+script = ExtResource("1_o72n8")
+
+[node name="mechBg" type="TextureRect" parent="Settings"]
+layout_mode = 0
+offset_left = 832.5
+offset_top = 181.25
+offset_right = 1567.5
+offset_bottom = 1195.25
+texture = ExtResource("2_r4uu7")
+stretch_mode = 2
+
+[node name="restartBtn" type="TouchScreenButton" parent="Settings"]
+position = Vector2(948.75, 392.5)
+scale = Vector2(0.664949, 0.700602)
+texture_normal = ExtResource("3_aoho2")
+script = ExtResource("4_5sm27")
+
+[node name="Mechanics" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 3
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -960.0
+offset_right = 960.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.8, 0.8)
+script = ExtResource("5_mxopt")
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Mechanics"]
+top_level = true
+position = Vector2(1987, 250)
+scale = Vector2(-0.1, -0.1)
+texture_normal = ExtResource("6_gjalv")
+
+[node name="mechBg" type="TextureRect" parent="Mechanics"]
+layout_mode = 0
+offset_left = 300.0
+offset_top = 145.0
+offset_right = 2220.0
+offset_bottom = 1225.0
+texture = ExtResource("7_y1oyb")
+
+[node name="Inv_UI" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 3
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.8, 0.8)
+script = ExtResource("8_m65pl")
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Inv_UI"]
+top_level = true
+position = Vector2(1987, 250)
+scale = Vector2(-0.1, -0.1)
+texture_normal = ExtResource("6_gjalv")
+
+[node name="invBG" type="TextureRect" parent="Inv_UI"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 300.0
+offset_top = 145.0
+offset_right = 2220.0
+offset_bottom = 1225.0
+texture = ExtResource("9_yrwwv")
+
+[node name="Set1_Inv" type="Node2D" parent="Inv_UI/invBG"]
+
+[node name="set1_inv_word1" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(240, 248.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("10_00vao")
+
+[node name="set1_inv_word2" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(643.75, 248.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("11_4pu21")
+
+[node name="set1_inv_word3" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1047.5, 248.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("12_eduq4")
+
+[node name="set1_inv_word4" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1438.75, 248.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("13_l0xa6")
+
+[node name="set1_inv_word5" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(240, 417.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word6" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(643.75, 417.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word7" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1047.5, 417.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word8" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1438.75, 417.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word9" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(240, 563.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word10" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(643.75, 563.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word11" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1047.5, 563.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word12" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1438.75, 563.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word13" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(240, 712.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word14" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(643.75, 712.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word15" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1047.5, 712.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word16" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1438.75, 712.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word17" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(240, 868.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word18" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(643.75, 868.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word19" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1047.5, 868.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set1_inv_word20" type="TouchScreenButton" parent="Inv_UI/invBG/Set1_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1438.75, 868.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="Set2_Inv" type="Node2D" parent="Inv_UI/invBG"]
+
+[node name="set2_inv_word1" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(240, 248.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("15_a5r01")
+
+[node name="set2_inv_word2" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(643.75, 248.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("11_4pu21")
+
+[node name="set2_inv_word3" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1047.5, 248.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("12_eduq4")
+
+[node name="set2_inv_word4" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1438.75, 248.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("13_l0xa6")
+
+[node name="set2_inv_word5" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(240, 417.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word6" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(643.75, 417.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word7" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1047.5, 417.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word8" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1438.75, 417.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word9" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(240, 563.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word10" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(643.75, 563.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word11" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1047.5, 563.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word12" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1438.75, 563.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word13" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(240, 712.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word14" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(643.75, 712.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word15" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1047.5, 712.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word16" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1438.75, 712.5)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word17" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(240, 868.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word18" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(643.75, 868.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word19" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1047.5, 868.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[node name="set2_inv_word20" type="TouchScreenButton" parent="Inv_UI/invBG/Set2_Inv"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1438.75, 868.75)
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("14_w6pbk")
+
+[connection signal="pressed" from="Settings/restartBtn" to="Settings/restartBtn" method="_on_pressed"]
+[connection signal="pressed" from="Mechanics/exitInvBtn" to="Mechanics" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Inv_UI/exitInvBtn" to="Inv_UI" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word1" to="Inv_UI" method="_on_inv_word_1_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word2" to="Inv_UI" method="_on_inv_word_2_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word3" to="Inv_UI" method="_on_inv_word_3_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word4" to="Inv_UI" method="_on_inv_word_4_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word5" to="Inv_UI" method="_on_inv_word_5_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word6" to="Inv_UI" method="_on_inv_word_6_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word7" to="Inv_UI" method="_on_inv_word_7_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word8" to="Inv_UI" method="_on_inv_word_8_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word9" to="Inv_UI" method="_on_inv_word_9_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word10" to="Inv_UI" method="_on_inv_word_10_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word11" to="Inv_UI" method="_on_inv_word_11_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word12" to="Inv_UI" method="_on_inv_word_12_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word13" to="Inv_UI" method="_on_inv_word_13_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word14" to="Inv_UI" method="_on_inv_word_14_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word15" to="Inv_UI" method="_on_inv_word_15_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word16" to="Inv_UI" method="_on_inv_word_16_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word17" to="Inv_UI" method="_on_inv_word_17_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word18" to="Inv_UI" method="_on_inv_word_18_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word19" to="Inv_UI" method="_on_inv_word_19_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set1_Inv/set1_inv_word20" to="Inv_UI" method="_on_inv_word_20_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word1" to="Inv_UI" method="_on_set_2_inv_word_1_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word2" to="Inv_UI" method="_on_set_2_inv_word_2_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word3" to="Inv_UI" method="_on_set_2_inv_word_3_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word4" to="Inv_UI" method="_on_set_2_inv_word_4_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word5" to="Inv_UI" method="_on_set_2_inv_word_5_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word6" to="Inv_UI" method="_on_set_2_inv_word_6_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word7" to="Inv_UI" method="_on_set_2_inv_word_7_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word8" to="Inv_UI" method="_on_set_2_inv_word_8_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word9" to="Inv_UI" method="_on_set_2_inv_word_9_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word10" to="Inv_UI" method="_on_set_2_inv_word_10_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word11" to="Inv_UI" method="_on_set_2_inv_word_11_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word12" to="Inv_UI" method="_on_set_2_inv_word_12_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word13" to="Inv_UI" method="_on_set_2_inv_word_13_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word14" to="Inv_UI" method="_on_set_2_inv_word_14_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word15" to="Inv_UI" method="_on_set_2_inv_word_15_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word16" to="Inv_UI" method="_on_set_2_inv_word_16_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word17" to="Inv_UI" method="_on_set_2_inv_word_17_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word18" to="Inv_UI" method="_on_set_2_inv_word_18_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word19" to="Inv_UI" method="_on_set_2_inv_word_19_pressed"]
+[connection signal="pressed" from="Inv_UI/invBG/Set2_Inv/set2_inv_word20" to="Inv_UI" method="_on_set_2_inv_word_20_pressed"]

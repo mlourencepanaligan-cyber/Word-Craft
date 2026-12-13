@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bqdhx182eyvhq"]
+
+[ext_resource type="PackedScene" uid="uid://b5vpfd4cn0x70" path="res://resources/Stage3_resources/set1_key/antonyms/Synonym STRONG.glb" id="1_dbakp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1e3e4"]
+
+[node name="set1_choices_key10" type="RigidBody3D"]
+mass = 0.2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(4.27696, 0, 0, 0, 1.39527, 0, 0, 0, 1.32182, 0, 0, 0)
+shape = SubResource("BoxShape3D_1e3e4")
+
+[node name="Synonym STRONG" parent="." instance=ExtResource("1_dbakp")]
+transform = Transform3D(0.259503, 0, 0, 0, 0.259503, 0, 0, 0, 0.259503, 0, 0, 0)

@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bieu6jxejpbjp"
+path="res://.godot/imported/detail_forest.obj-819d20d2e763b5fa87cbf57fd38253bf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/detail_forest.obj-819d20d2e763b5fa87cbf57fd38253bf.mesh"]
+
+source_file="res://assets/Models/player/KayKit Mini-Game Variety Pack 1.2/Models/obj/detail_forest.obj"
+dest_files=["res://.godot/imported/detail_forest.obj-819d20d2e763b5fa87cbf57fd38253bf.mesh", "res://.godot/imported/detail_forest.obj-819d20d2e763b5fa87cbf57fd38253bf.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

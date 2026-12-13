@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c2pv2fmckd8g6"
+path="res://.godot/imported/ring_teamBlue.obj-3e8d0068fa09aef0c9c1dd319be69fe1.mesh"
+
+[deps]
+
+files=["res://.godot/imported/ring_teamBlue.obj-3e8d0068fa09aef0c9c1dd319be69fe1.mesh"]
+
+source_file="res://assets/Models/player/KayKit Mini-Game Variety Pack 1.2/Models/obj/ring_teamBlue.obj"
+dest_files=["res://.godot/imported/ring_teamBlue.obj-3e8d0068fa09aef0c9c1dd319be69fe1.mesh", "res://.godot/imported/ring_teamBlue.obj-3e8d0068fa09aef0c9c1dd319be69fe1.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://boyidjhgo2fj7"]
+
+[ext_resource type="PackedScene" uid="uid://cfjcb7e8mf3pv" path="res://resources/Stage3_resources/set1_key/antonyms/Synonym OPEN.glb" id="1_h0moa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1e3e4"]
+
+[node name="set1_choices_key17" type="RigidBody3D"]
+mass = 0.2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(4.27696, 0, 0, 0, 1.39527, 0, 0, 0, 1.32182, 0, 0, 0)
+shape = SubResource("BoxShape3D_1e3e4")
+
+[node name="Synonym OPEN" parent="." instance=ExtResource("1_h0moa")]
+transform = Transform3D(0.267615, 0, 0, 0, 0.267615, 0, 0, 0, 0.267615, 0, 0, 0)

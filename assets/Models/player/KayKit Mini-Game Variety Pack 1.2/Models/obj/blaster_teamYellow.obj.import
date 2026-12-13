@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://5domnt4hchtv"
+path="res://.godot/imported/blaster_teamYellow.obj-3176291bd33dd1e07f2c624edc0723ed.mesh"
+
+[deps]
+
+files=["res://.godot/imported/blaster_teamYellow.obj-3176291bd33dd1e07f2c624edc0723ed.mesh"]
+
+source_file="res://assets/Models/player/KayKit Mini-Game Variety Pack 1.2/Models/obj/blaster_teamYellow.obj"
+dest_files=["res://.godot/imported/blaster_teamYellow.obj-3176291bd33dd1e07f2c624edc0723ed.mesh", "res://.godot/imported/blaster_teamYellow.obj-3176291bd33dd1e07f2c624edc0723ed.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

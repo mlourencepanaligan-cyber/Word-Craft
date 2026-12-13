@@ -1,0 +1,526 @@
+[gd_scene load_steps=8 format=3 uid="uid://div6fufw86ufe"]
+
+[ext_resource type="FontFile" uid="uid://d1754pjycomon" path="res://resources/Main_menu_latest/fonts/BalooBhaijaan-Regular.ttf" id="1_7d2sh"]
+[ext_resource type="Texture2D" uid="uid://drkb2elmvo4lg" path="res://assets/Textures/back.png" id="2_2xyqt"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xpo6y"]
+bg_color = Color(0, 0.290196, 0.678431, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5ggaw"]
+bg_color = Color(0.6, 0.67451, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7e7sl"]
+bg_color = Color(0.890196, 0.909804, 1, 1)
+
+[sub_resource type="Theme" id="Theme_mbi3u"]
+Button/constants/outline_size = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_djhc8"]
+bg_color = Color(0.0130305, 0.45632, 0.721908, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(1, 1, 1, 0.6)
+shadow_size = 13
+anti_aliasing_size = 0.01
+
+[node name="PrefixScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_right = 1153.0
+offset_bottom = 646.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_xpo6y")
+
+[node name="Label2" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -173.5
+offset_right = 161.5
+offset_bottom = 80.0
+grow_horizontal = 2
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 45
+text = "Created Word Using Prefix"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="Panel"]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 16.0
+offset_right = 177.0
+offset_bottom = 65.0
+scale = Vector2(0.993357, 1.01468)
+texture_normal = ExtResource("2_2xyqt")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -320.0
+offset_top = 88.0
+offset_right = 320.0
+offset_bottom = 123.0
+grow_horizontal = 2
+theme_override_constants/separation = 17
+
+[node name="Button" type="Button" parent="HBoxContainer"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_5ggaw")
+text = "Prefix"
+
+[node name="Button2" type="Button" parent="HBoxContainer"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_5ggaw")
+text = "Root Word"
+
+[node name="Button3" type="Button" parent="HBoxContainer"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_5ggaw")
+text = "New Word"
+
+[node name="word1" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 136.0
+offset_right = 896.0
+offset_bottom = 171.0
+theme_override_constants/separation = 17
+
+[node name="Button" type="Button" parent="word1"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button2" type="Button" parent="word1"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button3" type="Button" parent="word1"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="word2" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 184.0
+offset_right = 896.0
+offset_bottom = 219.0
+theme_override_constants/separation = 17
+
+[node name="Button" type="Button" parent="word2"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button2" type="Button" parent="word2"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button3" type="Button" parent="word2"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="word3" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 232.0
+offset_right = 896.0
+offset_bottom = 267.0
+theme_override_constants/separation = 17
+
+[node name="Button" type="Button" parent="word3"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button2" type="Button" parent="word3"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button3" type="Button" parent="word3"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="word4" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 280.0
+offset_right = 896.0
+offset_bottom = 315.0
+theme_override_constants/separation = 17
+
+[node name="Button" type="Button" parent="word4"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button2" type="Button" parent="word4"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button3" type="Button" parent="word4"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="word5" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 328.0
+offset_right = 896.0
+offset_bottom = 363.0
+theme_override_constants/separation = 17
+
+[node name="Button" type="Button" parent="word5"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button2" type="Button" parent="word5"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button3" type="Button" parent="word5"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="word6" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 376.0
+offset_right = 896.0
+offset_bottom = 411.0
+theme_override_constants/separation = 17
+
+[node name="Button" type="Button" parent="word6"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button2" type="Button" parent="word6"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button3" type="Button" parent="word6"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="word7" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 424.0
+offset_right = 896.0
+offset_bottom = 459.0
+theme_override_constants/separation = 17
+
+[node name="Button" type="Button" parent="word7"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button2" type="Button" parent="word7"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button3" type="Button" parent="word7"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="word8" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 472.0
+offset_right = 896.0
+offset_bottom = 507.0
+theme_override_constants/separation = 17
+
+[node name="Button" type="Button" parent="word8"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button2" type="Button" parent="word8"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button3" type="Button" parent="word8"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="word9" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 520.0
+offset_right = 896.0
+offset_bottom = 555.0
+theme_override_constants/separation = 17
+
+[node name="Button" type="Button" parent="word9"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button2" type="Button" parent="word9"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button3" type="Button" parent="word9"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="word10" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 568.0
+offset_right = 896.0
+offset_bottom = 603.0
+theme_override_constants/separation = 17
+
+[node name="Button" type="Button" parent="word10"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button2" type="Button" parent="word10"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="Button3" type="Button" parent="word10"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_7e7sl")
+text = "word"
+
+[node name="LeftButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 296.0
+offset_right = 137.0
+offset_bottom = 375.0
+scale = Vector2(0.68, 0.68)
+theme = SubResource("Theme_mbi3u")
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/focus = SubResource("StyleBoxFlat_djhc8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_djhc8")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_djhc8")
+theme_override_styles/normal = SubResource("StyleBoxFlat_djhc8")
+text = "<"
+
+[node name="RightButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1096.0
+offset_top = 350.0
+offset_right = 1169.0
+offset_bottom = 429.0
+rotation = 3.14126
+scale = Vector2(0.68, 0.68)
+theme = SubResource("Theme_mbi3u")
+theme_override_fonts/font = ExtResource("1_7d2sh")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/focus = SubResource("StyleBoxFlat_djhc8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_djhc8")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_djhc8")
+theme_override_styles/normal = SubResource("StyleBoxFlat_djhc8")
+text = "<
+"

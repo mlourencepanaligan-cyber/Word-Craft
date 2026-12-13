@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://c0vuht5cdxba1"]
+
+[ext_resource type="Script" uid="uid://bhyfitny1dvf2" path="res://scripts/environment/Stage1_enviroment/sky_env_test.gd" id="1_41u67"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rysjw"]
+sky_top_color = Color(0.229025, 0.766162, 0.969006, 1)
+sky_horizon_color = Color(0.741176, 0.854902, 0.929412, 1)
+sky_curve = 0.0337969
+ground_bottom_color = Color(0.132, 0.6556, 0.88, 1)
+ground_horizon_color = Color(0.739435, 0.854101, 0.930347, 1)
+sun_angle_max = 308.2
+
+[sub_resource type="Sky" id="Sky_gaq0k"]
+sky_material = SubResource("ProceduralSkyMaterial_rysjw")
+
+[sub_resource type="Environment" id="Environment_uuts1"]
+background_mode = 2
+background_energy_multiplier = 1.96
+sky = SubResource("Sky_gaq0k")
+
+[node name="sky" type="Node3D"]
+script = ExtResource("1_41u67")
+
+[node name="skyEnv_test" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_uuts1")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.898603, 0.438763, 5.78622e-08, 0.146657, 0.300359, 0.942484, 0.413527, 0.846919, -0.334251, 0.0419054, 32.5167, -40.4001)
+light_energy = 0.7

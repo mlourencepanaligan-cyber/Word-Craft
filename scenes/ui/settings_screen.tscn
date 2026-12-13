@@ -1,0 +1,179 @@
+[gd_scene load_steps=13 format=3 uid="uid://b1snho4e70eva"]
+
+[ext_resource type="Texture2D" uid="uid://c20l5jyynnswg" path="res://assets/Textures/bg.png" id="1_yckjk"]
+[ext_resource type="Texture2D" uid="uid://drkb2elmvo4lg" path="res://assets/Textures/back.png" id="2_gh0c0"]
+[ext_resource type="Script" path="res://scripts/ui/settings_script.gd" id="3_kfjpq"]
+[ext_resource type="FontFile" uid="uid://d1754pjycomon" path="res://resources/Main_menu_latest/fonts/BalooBhaijaan-Regular.ttf" id="4_8qi4e"]
+[ext_resource type="Script" path="res://scripts/ui/h_slider.gd" id="5_1ab4m"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7q1qo"]
+bg_color = Color(0, 0.290196, 0.678431, 0.341176)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="Theme" id="Theme_t5s44"]
+Label/constants/outline_size = 0
+Label/font_sizes/font_size = 40
+
+[sub_resource type="Theme" id="Theme_hbblf"]
+Label/font_sizes/font_size = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tqenp"]
+bg_color = Color(1, 0.87451, 0.384314, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_alr1y"]
+bg_color = Color(1, 0.87451, 0.384314, 1)
+
+[sub_resource type="Theme" id="Theme_netge"]
+HSlider/styles/grabber_area = SubResource("StyleBoxFlat_tqenp")
+HSlider/styles/grabber_area_highlight = SubResource("StyleBoxFlat_alr1y")
+
+[sub_resource type="Theme" id="Theme_l42ic"]
+Label/constants/outline_size = 19
+
+[node name="SettingsScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Bg" type="Sprite2D" parent="."]
+position = Vector2(1227.5, 540)
+scale = Vector2(1.97035, 1.53561)
+texture = ExtResource("1_yckjk")
+
+[node name="TextureButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 40.0
+offset_right = 349.0
+offset_bottom = 152.0
+scale = Vector2(0.993357, 1.01468)
+texture_normal = ExtResource("2_gh0c0")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("3_kfjpq")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -625.0
+offset_top = -294.0
+offset_right = 622.0
+offset_bottom = 351.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_7q1qo")
+
+[node name="Developers_2" type="Label" parent="Panel"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -169.5
+offset_top = 90.5
+offset_right = 136.5
+offset_bottom = 159.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_t5s44")
+theme_override_fonts/font = ExtResource("4_8qi4e")
+text = "Music Volume"
+horizontal_alignment = 1
+autowrap_mode = 2
+clip_text = true
+text_overrun_behavior = 1
+
+[node name="version" type="Label" parent="Panel"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -125.0
+offset_right = 125.0
+offset_bottom = 81.0
+grow_horizontal = 2
+theme = SubResource("Theme_hbblf")
+theme_override_fonts/font = ExtResource("4_8qi4e")
+text = "AUDIO"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+clip_text = true
+text_overrun_behavior = 1
+
+[node name="Developers_" type="Label" parent="Panel"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -173.5
+offset_top = -96.5
+offset_right = 132.5
+offset_bottom = -27.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_t5s44")
+theme_override_fonts/font = ExtResource("4_8qi4e")
+text = "SFX Volume"
+horizontal_alignment = 1
+autowrap_mode = 2
+clip_text = true
+text_overrun_behavior = 1
+
+[node name="HSlider" type="HSlider" parent="Panel"]
+layout_mode = 0
+offset_left = 257.0
+offset_top = 180.0
+offset_right = 857.0
+offset_bottom = 221.0
+scale = Vector2(1.3, 1.3)
+theme = SubResource("Theme_netge")
+max_value = 1.0
+step = 0.001
+script = ExtResource("5_1ab4m")
+
+[node name="HSlider2" type="HSlider" parent="Panel"]
+layout_mode = 0
+offset_left = 260.0
+offset_top = 344.0
+offset_right = 860.0
+offset_bottom = 385.0
+scale = Vector2(1.3, 1.3)
+theme = SubResource("Theme_netge")
+max_value = 1.0
+step = 0.001
+script = ExtResource("5_1ab4m")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -254.5
+offset_right = 254.5
+offset_bottom = 155.0
+grow_horizontal = 2
+theme = SubResource("Theme_l42ic")
+theme_override_fonts/font = ExtResource("4_8qi4e")
+theme_override_font_sizes/font_size = 102
+text = "Settings"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="TextureButton" to="TextureButton" method="_on_back_button_pressed"]

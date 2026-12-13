@@ -1,0 +1,182 @@
+[gd_scene load_steps=13 format=3 uid="uid://c1md35u5mllm5"]
+
+[ext_resource type="Script" path="res://scripts/ui/main_menu_screen.gd" id="1_4kce4"]
+[ext_resource type="Texture2D" uid="uid://c20l5jyynnswg" path="res://assets/Textures/bg.png" id="2_j6x0v"]
+[ext_resource type="Texture2D" uid="uid://bgjyd07dkkwr6" path="res://assets/Textures/WordCraft_logo.png" id="3_del8i"]
+[ext_resource type="FontFile" uid="uid://d1754pjycomon" path="res://resources/Main_menu_latest/fonts/BalooBhaijaan-Regular.ttf" id="4_kst0u"]
+[ext_resource type="Texture2D" uid="uid://collfiehi4myl" path="res://assets/Textures/exitIcon.png" id="5_lhbct"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qtu10"]
+texture = ExtResource("2_j6x0v")
+
+[sub_resource type="Theme" id="Theme_kbped"]
+Label/constants/outline_size = 16
+Label/font_sizes/font_size = 13
+
+[sub_resource type="FontVariation" id="FontVariation_8c2eu"]
+base_font = ExtResource("4_kst0u")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k5ch3"]
+bg_color = Color(0.923185, 0.712653, 3.85046e-06, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 70
+corner_radius_top_right = 70
+corner_radius_bottom_right = 70
+corner_radius_bottom_left = 70
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f7iyr"]
+bg_color = Color(0.731412, 0.562912, 0, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 70
+corner_radius_top_right = 70
+corner_radius_bottom_right = 70
+corner_radius_bottom_left = 70
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_22dsk"]
+
+[sub_resource type="Theme" id="Theme_qtu10"]
+Button/constants/outline_size = 11
+Button/font_sizes/font_size = 17
+Button/fonts/font = SubResource("FontVariation_8c2eu")
+Button/styles/focus = SubResource("StyleBoxFlat_k5ch3")
+Button/styles/hover = SubResource("StyleBoxFlat_f7iyr")
+Button/styles/normal = SubResource("StyleBoxFlat_k5ch3")
+Button/styles/pressed = SubResource("StyleBoxFlat_k5ch3")
+CheckBox/styles/normal = SubResource("StyleBoxFlat_22dsk")
+
+[node name="Main Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4kce4")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_qtu10")
+
+[node name="TextureRect" type="TextureRect" parent="Panel"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="WordCraftLogo" type="Sprite2D" parent="Panel"]
+position = Vector2(245.4, 138.375)
+scale = Vector2(0.384848, 0.403344)
+texture = ExtResource("3_del8i")
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -342.0
+offset_top = -12.0
+offset_right = 395.0
+offset_bottom = 215.0
+grow_horizontal = 2
+theme = SubResource("Theme_kbped")
+theme_override_fonts/font = ExtResource("4_kst0u")
+theme_override_font_sizes/font_size = 150
+text = "Main Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.55
+anchor_right = 0.5
+anchor_bottom = 0.55
+offset_left = -345.0
+offset_top = -393.0
+offset_right = 677.0
+offset_bottom = 330.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.751635, 1.08939)
+theme_override_constants/separation = 10
+
+[node name="NewGame_btn" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme = SubResource("Theme_qtu10")
+theme_override_constants/h_separation = 4
+theme_override_font_sizes/font_size = 80
+text = "New Game"
+
+[node name="Continue_btn" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme = SubResource("Theme_qtu10")
+theme_override_constants/h_separation = 4
+theme_override_font_sizes/font_size = 80
+text = "Continue"
+
+[node name="Leaderboards_btn" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme = SubResource("Theme_qtu10")
+theme_override_constants/h_separation = 4
+theme_override_font_sizes/font_size = 80
+text = "Leaderboards"
+
+[node name="Settings_btn" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme = SubResource("Theme_qtu10")
+theme_override_constants/h_separation = 4
+theme_override_font_sizes/font_size = 80
+text = "Settings"
+
+[node name="About_btn" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme = SubResource("Theme_qtu10")
+theme_override_constants/h_separation = 4
+theme_override_font_sizes/font_size = 80
+text = "About
+"
+
+[node name="TextureButton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -182.0
+offset_top = -11.0
+offset_right = 7.0
+offset_bottom = 82.0
+grow_horizontal = 0
+scale = Vector2(1, 2.04)
+action_mode = 0
+texture_normal = ExtResource("5_lhbct")
+ignore_texture_size = true
+stretch_mode = 0
+
+[connection signal="pressed" from="VBoxContainer/NewGame_btn" to="." method="_on_new_game_btn_pressed"]
+[connection signal="pressed" from="VBoxContainer/Continue_btn" to="." method="_on_continue_btn_pressed"]
+[connection signal="pressed" from="VBoxContainer/Leaderboards_btn" to="." method="_on_leaderboards_btn_pressed"]
+[connection signal="pressed" from="VBoxContainer/Settings_btn" to="." method="_on_settings_btn_pressed"]
+[connection signal="pressed" from="VBoxContainer/About_btn" to="." method="_on_about_btn_pressed"]
+[connection signal="pressed" from="TextureButton" to="." method="_on_exit_button_pressed"]

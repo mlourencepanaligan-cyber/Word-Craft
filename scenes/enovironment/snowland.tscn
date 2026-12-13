@@ -1,0 +1,78 @@
+[gd_scene load_steps=3 format=3 uid="uid://do5faxqn6pmiy"]
+
+[ext_resource type="Texture2D" uid="uid://ulnpfqg4kp0c" path="res://resources/Stage2_resources/icedSnowPNG.png" id="1_x60aj"]
+[ext_resource type="Texture2D" uid="uid://cet4ljlik1keo" path="res://resources/Stage2_resources/snowHill.png" id="2_6q53n"]
+
+[node name="Snowland" type="Node3D"]
+
+[node name="Sprite3D8" type="Sprite3D" parent="."]
+transform = Transform3D(48.0302, 0, 0, 0, -2.18727e-06, -48.151, 0, 50.0389, -2.10475e-06, 212, -9.32108, -55.4179)
+texture = ExtResource("1_x60aj")
+
+[node name="Sprite3D15" type="Sprite3D" parent="."]
+transform = Transform3D(48.0302, 0, 0, 0, -2.18727e-06, -48.151, 0, 50.0389, -2.10475e-06, -522, -9.32108, -55.4179)
+texture = ExtResource("1_x60aj")
+
+[node name="Sprite3D9" type="Sprite3D" parent="."]
+transform = Transform3D(-29.0391, 3.96196e-06, 1.15376e-06, 1.74201e-06, 39.931, -26.7725, -1.8467e-06, -24.634, -43.3974, 310.4, 188.503, -433.165)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D16" type="Sprite3D" parent="."]
+transform = Transform3D(-29.0391, 3.96196e-06, 1.15376e-06, 1.74201e-06, 39.931, -26.7725, -1.8467e-06, -24.634, -43.3974, -244.6, 188.503, -433.165)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D17" type="Sprite3D" parent="."]
+transform = Transform3D(-20.3274, 3.96196e-06, 1.15376e-06, 1.21941e-06, 39.931, -26.7725, -1.29269e-06, -24.634, -43.3974, -704.6, 188.503, -433.165)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D10" type="Sprite3D" parent="."]
+transform = Transform3D(-29.0391, 3.96196e-06, 1.15376e-06, 2.4703e-06, 41.2992, 24.197, 5.85271e-07, 22.2643, -44.8844, 310.4, 188.503, 320.835)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D11" type="Sprite3D" parent="."]
+transform = Transform3D(-29.0391, 3.96196e-06, 1.15376e-06, 2.4703e-06, 41.2992, 24.197, 5.85271e-07, 22.2643, -44.8844, 61.4, 188.503, 463.835)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D12" type="Sprite3D" parent="."]
+transform = Transform3D(-29.0391, 3.96196e-06, 1.15376e-06, 2.4703e-06, 41.2992, 24.197, 5.85271e-07, 22.2643, -44.8844, -503.6, 188.503, 463.835)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D20" type="Sprite3D" parent="."]
+transform = Transform3D(-29.0391, 3.96196e-06, 1.15376e-06, 1.74201e-06, 39.931, -26.7725, -1.84671e-06, -24.634, -43.3974, 61.4, 188.503, -608.165)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D21" type="Sprite3D" parent="."]
+transform = Transform3D(-29.0391, 3.96196e-06, 1.15376e-06, 1.74201e-06, 39.931, -26.7725, -1.84671e-06, -24.634, -43.3974, -503.6, 188.503, -608.165)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D18" type="Sprite3D" parent="."]
+transform = Transform3D(-29.0391, 3.96196e-06, 1.15376e-06, 2.4703e-06, 41.2992, 24.197, 5.85271e-07, 22.2643, -44.8844, -244.6, 188.503, 320.835)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D19" type="Sprite3D" parent="."]
+transform = Transform3D(-23.2313, 3.96196e-06, 1.15376e-06, 1.97624e-06, 41.2992, 24.197, 4.68217e-07, 22.2643, -44.8844, -745.6, 188.503, 320.835)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D13" type="Sprite3D" parent="."]
+transform = Transform3D(-5.77362e-07, -24.634, -43.3974, 1.74201e-06, 39.931, -26.7725, 29.0391, -4.07521e-06, 1.54108e-06, -1034.44, 188.503, -58.9835)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D22" type="Sprite3D" parent="."]
+transform = Transform3D(-20.5337, -17.4189, -30.6866, 1.36727e-06, 39.931, -26.7725, 20.5337, -17.4189, -30.6866, -1034.44, 188.503, -419.983)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D23" type="Sprite3D" parent="."]
+transform = Transform3D(20.5337, -17.4189, -30.6866, 1.36727e-06, 39.931, -26.7725, 20.5337, 17.4189, 30.6866, -1034.44, 188.503, 297.017)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D24" type="Sprite3D" parent="."]
+transform = Transform3D(25.1486, 12.317, 21.6987, 7.55313e-07, 39.931, -26.7725, -14.5195, 21.3337, 37.5832, 667.56, 188.503, 335.017)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D25" type="Sprite3D" parent="."]
+transform = Transform3D(-14.5195, 21.3337, 37.5832, 3.8057e-07, 39.931, -26.7725, -25.1486, -12.317, -21.6987, 719.56, 188.503, -404.983)
+texture = ExtResource("2_6q53n")
+
+[node name="Sprite3D14" type="Sprite3D" parent="."]
+transform = Transform3D(2.72654e-06, 24.634, 43.3974, 1.52426e-06, 39.931, -26.7725, -25.4092, 6.22878e-06, 2.25284e-06, 714.403, 188.503, -51.9835)
+texture = ExtResource("2_6q53n")

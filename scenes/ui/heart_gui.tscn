@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://vf6epgw4dgq1"]
+
+[ext_resource type="Script" path="res://scripts/ui/heart_gui.gd" id="1_g42sw"]
+[ext_resource type="Texture2D" uid="uid://dgsowrdgjqmep" path="res://assets/Textures/heartIcon.png" id="2_lgtu5"]
+
+[node name="heartGui" type="Panel"]
+self_modulate = Color(1, 1, 1, 0)
+script = ExtResource("1_g42sw")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.364, 0.3)
+texture = ExtResource("2_lgtu5")
+centered = false
+hframes = 2

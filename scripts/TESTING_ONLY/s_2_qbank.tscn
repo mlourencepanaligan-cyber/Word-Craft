@@ -1,0 +1,957 @@
+[gd_scene load_steps=26 format=3 uid="uid://86vwjueff0to"]
+
+[ext_resource type="Script" path="res://scripts/environment/Stage2_Level3/l_2_root_word.gd" id="1_viv4t"]
+[ext_resource type="Texture2D" uid="uid://gp1hxoq13gsc" path="res://resources/Stage2_QuestionBank/layer1/rootword1.png" id="2_w1vn2"]
+[ext_resource type="Texture2D" uid="uid://cp406i5xcy8ya" path="res://resources/Stage2_QuestionBank/layer1/startCraftBTN.png" id="3_kxxs6"]
+[ext_resource type="Script" path="res://scripts/environment/Stage2_Level3/l_2_question.gd" id="4_71twg"]
+[ext_resource type="Texture2D" uid="uid://cp646vsylqnr" path="res://resources/Stage2_QuestionBank/layer1/question1.png" id="5_lnhm6"]
+[ext_resource type="Texture2D" uid="uid://cne2jpsvc3443" path="res://resources/Stage2_QuestionBank/layer1/backwBTN.png" id="6_hk133"]
+[ext_resource type="Texture2D" uid="uid://bdbpbyghbqpyx" path="res://resources/Stage2_QuestionBank/layer1/re.png" id="7_j62df"]
+[ext_resource type="Texture2D" uid="uid://dd1sy2ndh15r8" path="res://resources/Stage2_QuestionBank/layer1/pre.png" id="8_e16fq"]
+[ext_resource type="Texture2D" uid="uid://l0db4t1m2uxq" path="res://resources/Stage2_QuestionBank/layer1/dis.png" id="9_81w2f"]
+[ext_resource type="Texture2D" uid="uid://bo4cljpdd0f1b" path="res://resources/Stage2_QuestionBank/layer1/mis.png" id="10_cysd6"]
+[ext_resource type="Texture2D" uid="uid://ds0rxymuxt0w8" path="res://resources/Stage2_QuestionBank/layer1/reLABEL.png" id="11_a8sse"]
+[ext_resource type="Texture2D" uid="uid://ctbhwall3fsk2" path="res://resources/Stage2_QuestionBank/layer1/preLABEL.png" id="12_jgm3w"]
+[ext_resource type="Texture2D" uid="uid://cl6jmkws5bwas" path="res://resources/Stage2_QuestionBank/layer1/disLABEL.png" id="13_3er4d"]
+[ext_resource type="Texture2D" uid="uid://cdnidgh0gkmng" path="res://resources/Stage2_QuestionBank/layer1/misLABEL.png" id="14_73sjb"]
+[ext_resource type="Texture2D" uid="uid://dgv6rtqj5rlvu" path="res://resources/Stage2_QuestionBank/layer1/craftBTN.png" id="15_e5dvy"]
+[ext_resource type="Texture2D" uid="uid://s2l1oewjqyoc" path="res://resources/Stage2_QuestionBank/layer1/review.png" id="16_ewsd2"]
+[ext_resource type="Texture2D" uid="uid://cagas0vrgxocu" path="res://resources/Stage2_QuestionBank/layer1/nextBTN.png" id="17_hhwok"]
+[ext_resource type="Texture2D" uid="uid://cr8o2vxjxsvm2" path="res://resources/Stage2_QuestionBank/layer1/preview.png" id="18_vt22y"]
+[ext_resource type="Texture2D" uid="uid://cnoiih2fqcwaa" path="res://resources/Stage2_QuestionBank/layer1/wrongAns.png" id="19_1e34r"]
+[ext_resource type="Script" path="res://scripts/environment/Stage2_Level3/l_3_root_word.gd" id="20_m2lga"]
+[ext_resource type="Script" path="res://scripts/environment/Stage2_Level3/l_3_question.gd" id="21_3ya3e"]
+[ext_resource type="Script" path="res://scenes/levels/l_4_root_word.gd" id="22_s1pyr"]
+[ext_resource type="Script" path="res://scenes/levels/l_4_question.gd" id="23_dsbhr"]
+[ext_resource type="Script" path="res://scenes/levels/l_5_root_word.gd" id="24_n0wp7"]
+[ext_resource type="Script" path="res://scenes/levels/l_5_question.gd" id="25_itqan"]
+
+[node name="s2_QBANK" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Layer2" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="L2_RootWord" type="Control" parent="Layer2"]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_viv4t")
+
+[node name="rootwordBG" type="TextureRect" parent="Layer2/L2_RootWord"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("2_w1vn2")
+expand_mode = 1
+
+[node name="toQ1Btn2" type="TouchScreenButton" parent="Layer2/L2_RootWord"]
+unique_name_in_owner = true
+position = Vector2(1047, 721)
+scale = Vector2(0.469582, 0.5)
+texture_normal = ExtResource("3_kxxs6")
+
+[node name="L2_Question" type="Control" parent="Layer2"]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("4_71twg")
+
+[node name="Q2BG" type="TextureRect" parent="Layer2/L2_Question"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("5_lnhm6")
+expand_mode = 1
+
+[node name="backBtn" type="TouchScreenButton" parent="Layer2/L2_Question/Q2BG"]
+position = Vector2(58, 51)
+scale = Vector2(0.0833333, 0.0842593)
+texture_normal = ExtResource("6_hk133")
+
+[node name="L2_Correct_Opt1" type="TouchScreenButton" parent="Layer2/L2_Question"]
+unique_name_in_owner = true
+position = Vector2(964, 704)
+scale = Vector2(0.338573, 0.338415)
+texture_normal = ExtResource("7_j62df")
+
+[node name="L2_Correct_Opt2" type="TouchScreenButton" parent="Layer2/L2_Question"]
+unique_name_in_owner = true
+position = Vector2(1663, 703)
+scale = Vector2(0.34296, 0.328358)
+texture_normal = ExtResource("8_e16fq")
+
+[node name="L2_Wrong_Opt1" type="TouchScreenButton" parent="Layer2/L2_Question"]
+unique_name_in_owner = true
+position = Vector2(611, 704)
+scale = Vector2(0.339329, 0.327434)
+texture_normal = ExtResource("9_81w2f")
+
+[node name="L2_Wrong_Opt2" type="TouchScreenButton" parent="Layer2/L2_Question"]
+unique_name_in_owner = true
+position = Vector2(1314, 702)
+scale = Vector2(0.336957, 0.341693)
+texture_normal = ExtResource("10_cysd6")
+
+[node name="L2_Correct_Opt1_Label" type="TextureRect" parent="Layer2/L2_Question"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 344.0
+offset_right = 1286.0
+offset_bottom = 532.0
+texture = ExtResource("11_a8sse")
+expand_mode = 1
+
+[node name="L2_Correct_Opt2_Label" type="TextureRect" parent="Layer2/L2_Question"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 322.0
+offset_right = 1286.0
+offset_bottom = 552.0
+texture = ExtResource("12_jgm3w")
+expand_mode = 1
+
+[node name="L2_Wrong_Opt1_Label" type="TextureRect" parent="Layer2/L2_Question"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 346.0
+offset_right = 1286.0
+offset_bottom = 537.0
+texture = ExtResource("13_3er4d")
+expand_mode = 1
+
+[node name="L2_Wrong_Opt2_Label" type="TextureRect" parent="Layer2/L2_Question"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 328.0
+offset_right = 1286.0
+offset_bottom = 562.0
+texture = ExtResource("14_73sjb")
+expand_mode = 1
+
+[node name="L2_CorrectAns1" type="TouchScreenButton" parent="Layer2/L2_Question"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L2_CorrectAns2" type="TouchScreenButton" parent="Layer2/L2_Question"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L2_WrongAns1" type="TouchScreenButton" parent="Layer2/L2_Question"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L2_WrongAns2" type="TouchScreenButton" parent="Layer2/L2_Question"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L2_Correct_Ans1_Result" type="Control" parent="Layer2"]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg" type="TextureRect" parent="Layer2/L2_Correct_Ans1_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("16_ewsd2")
+expand_mode = 1
+
+[node name="nextBtn1" type="TouchScreenButton" parent="Layer2/L2_Correct_Ans1_Result"]
+visible = false
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="L2_Correct_Ans2_Result" type="Control" parent="Layer2"]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg2" type="TextureRect" parent="Layer2/L2_Correct_Ans2_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("18_vt22y")
+expand_mode = 1
+
+[node name="nextBtn2" type="TouchScreenButton" parent="Layer2/L2_Correct_Ans2_Result"]
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="L2_Wrong_Ans1_Result" type="Control" parent="Layer2"]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg3" type="TextureRect" parent="Layer2/L2_Wrong_Ans1_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("19_1e34r")
+expand_mode = 1
+
+[node name="nextBtn3" type="TouchScreenButton" parent="Layer2/L2_Wrong_Ans1_Result"]
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="L2_Wrong_Ans2_Result" type="Control" parent="Layer2"]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg3" type="TextureRect" parent="Layer2/L2_Wrong_Ans2_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("19_1e34r")
+expand_mode = 1
+
+[node name="nextBtn4" type="TouchScreenButton" parent="Layer2/L2_Wrong_Ans2_Result"]
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="Layer3" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="L3_RootWord" type="Control" parent="Layer3"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("20_m2lga")
+
+[node name="rootwordBG" type="TextureRect" parent="Layer3/L3_RootWord"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("2_w1vn2")
+expand_mode = 1
+
+[node name="toQ1Btn" type="TouchScreenButton" parent="Layer3/L3_RootWord"]
+position = Vector2(1047, 721)
+scale = Vector2(0.469582, 0.5)
+texture_normal = ExtResource("3_kxxs6")
+
+[node name="L3_Question" type="Control" parent="Layer3"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("21_3ya3e")
+
+[node name="Q2BG" type="TextureRect" parent="Layer3/L3_Question"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("5_lnhm6")
+expand_mode = 1
+
+[node name="backBtn" type="TouchScreenButton" parent="Layer3/L3_Question/Q2BG"]
+position = Vector2(58, 51)
+scale = Vector2(0.0833333, 0.0842593)
+texture_normal = ExtResource("6_hk133")
+
+[node name="L3_Correct_Opt1" type="TouchScreenButton" parent="Layer3/L3_Question"]
+position = Vector2(964, 704)
+scale = Vector2(0.338573, 0.338415)
+texture_normal = ExtResource("7_j62df")
+
+[node name="L3_Correct_Opt2" type="TouchScreenButton" parent="Layer3/L3_Question"]
+position = Vector2(1663, 703)
+scale = Vector2(0.34296, 0.328358)
+texture_normal = ExtResource("8_e16fq")
+
+[node name="L3_Wrong_Opt1" type="TouchScreenButton" parent="Layer3/L3_Question"]
+position = Vector2(611, 704)
+scale = Vector2(0.339329, 0.327434)
+texture_normal = ExtResource("9_81w2f")
+
+[node name="L3_Wrong_Opt2" type="TouchScreenButton" parent="Layer3/L3_Question"]
+position = Vector2(1314, 702)
+scale = Vector2(0.336957, 0.341693)
+texture_normal = ExtResource("10_cysd6")
+
+[node name="L3_Correct_Opt1_Label" type="TextureRect" parent="Layer3/L3_Question"]
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 344.0
+offset_right = 1286.0
+offset_bottom = 532.0
+texture = ExtResource("11_a8sse")
+expand_mode = 1
+
+[node name="L3_Correct_Opt2_Label" type="TextureRect" parent="Layer3/L3_Question"]
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 322.0
+offset_right = 1286.0
+offset_bottom = 552.0
+texture = ExtResource("12_jgm3w")
+expand_mode = 1
+
+[node name="L3_Wrong_Opt1_Label" type="TextureRect" parent="Layer3/L3_Question"]
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 346.0
+offset_right = 1286.0
+offset_bottom = 537.0
+texture = ExtResource("13_3er4d")
+expand_mode = 1
+
+[node name="L3_Wrong_Opt2_Label" type="TextureRect" parent="Layer3/L3_Question"]
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 328.0
+offset_right = 1286.0
+offset_bottom = 562.0
+texture = ExtResource("14_73sjb")
+expand_mode = 1
+
+[node name="L3_CorrectAns1" type="TouchScreenButton" parent="Layer3/L3_Question"]
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L3_CorrectAns2" type="TouchScreenButton" parent="Layer3/L3_Question"]
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L3_WrongAns1" type="TouchScreenButton" parent="Layer3/L3_Question"]
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L3_WrongAns2" type="TouchScreenButton" parent="Layer3/L3_Question"]
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L3_Correct_Ans1_Result" type="Control" parent="Layer3"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg" type="TextureRect" parent="Layer3/L3_Correct_Ans1_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("16_ewsd2")
+expand_mode = 1
+
+[node name="nextBtn1" type="TouchScreenButton" parent="Layer3/L3_Correct_Ans1_Result"]
+visible = false
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="L3_Correct_Ans2_Result" type="Control" parent="Layer3"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg2" type="TextureRect" parent="Layer3/L3_Correct_Ans2_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("18_vt22y")
+expand_mode = 1
+
+[node name="nextBtn2" type="TouchScreenButton" parent="Layer3/L3_Correct_Ans2_Result"]
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="L3_Wrong_Ans1_Result" type="Control" parent="Layer3"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg3" type="TextureRect" parent="Layer3/L3_Wrong_Ans1_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("19_1e34r")
+expand_mode = 1
+
+[node name="nextBtn3" type="TouchScreenButton" parent="Layer3/L3_Wrong_Ans1_Result"]
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="L3_Wrong_Ans2_Result" type="Control" parent="Layer3"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg3" type="TextureRect" parent="Layer3/L3_Wrong_Ans2_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("19_1e34r")
+expand_mode = 1
+
+[node name="nextBtn4" type="TouchScreenButton" parent="Layer3/L3_Wrong_Ans2_Result"]
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="Layer4" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="L4_RootWord" type="Control" parent="Layer4"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("22_s1pyr")
+
+[node name="rootwordBG" type="TextureRect" parent="Layer4/L4_RootWord"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("2_w1vn2")
+expand_mode = 1
+
+[node name="toQ1Btn3" type="TouchScreenButton" parent="Layer4/L4_RootWord"]
+position = Vector2(1047, 721)
+scale = Vector2(0.469582, 0.5)
+texture_normal = ExtResource("3_kxxs6")
+
+[node name="L4_Question" type="Control" parent="Layer4"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("23_dsbhr")
+
+[node name="Q2BG" type="TextureRect" parent="Layer4/L4_Question"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("5_lnhm6")
+expand_mode = 1
+
+[node name="backBtn" type="TouchScreenButton" parent="Layer4/L4_Question/Q2BG"]
+position = Vector2(58, 51)
+scale = Vector2(0.0833333, 0.0842593)
+texture_normal = ExtResource("6_hk133")
+
+[node name="L4_Correct_Opt1" type="TouchScreenButton" parent="Layer4/L4_Question"]
+position = Vector2(964, 704)
+scale = Vector2(0.338573, 0.338415)
+texture_normal = ExtResource("7_j62df")
+
+[node name="L4_Correct_Opt2" type="TouchScreenButton" parent="Layer4/L4_Question"]
+position = Vector2(1663, 703)
+scale = Vector2(0.34296, 0.328358)
+texture_normal = ExtResource("8_e16fq")
+
+[node name="L4_Wrong_Opt1" type="TouchScreenButton" parent="Layer4/L4_Question"]
+position = Vector2(611, 704)
+scale = Vector2(0.339329, 0.327434)
+texture_normal = ExtResource("9_81w2f")
+
+[node name="L4_Wrong_Opt2" type="TouchScreenButton" parent="Layer4/L4_Question"]
+position = Vector2(1314, 702)
+scale = Vector2(0.336957, 0.341693)
+texture_normal = ExtResource("10_cysd6")
+
+[node name="L4_Correct_Opt1_Label" type="TextureRect" parent="Layer4/L4_Question"]
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 344.0
+offset_right = 1286.0
+offset_bottom = 532.0
+texture = ExtResource("11_a8sse")
+expand_mode = 1
+
+[node name="L4_Correct_Opt2_Label" type="TextureRect" parent="Layer4/L4_Question"]
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 322.0
+offset_right = 1286.0
+offset_bottom = 552.0
+texture = ExtResource("12_jgm3w")
+expand_mode = 1
+
+[node name="L4_Wrong_Opt1_Label" type="TextureRect" parent="Layer4/L4_Question"]
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 346.0
+offset_right = 1286.0
+offset_bottom = 537.0
+texture = ExtResource("13_3er4d")
+expand_mode = 1
+
+[node name="L4_Wrong_Opt2_Label" type="TextureRect" parent="Layer4/L4_Question"]
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 328.0
+offset_right = 1286.0
+offset_bottom = 562.0
+texture = ExtResource("14_73sjb")
+expand_mode = 1
+
+[node name="L4_CorrectAns1" type="TouchScreenButton" parent="Layer4/L4_Question"]
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L4_CorrectAns2" type="TouchScreenButton" parent="Layer4/L4_Question"]
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L4_WrongAns1" type="TouchScreenButton" parent="Layer4/L4_Question"]
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L4_WrongAns2" type="TouchScreenButton" parent="Layer4/L4_Question"]
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L4_Correct_Ans1_Result" type="Control" parent="Layer4"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg" type="TextureRect" parent="Layer4/L4_Correct_Ans1_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("16_ewsd2")
+expand_mode = 1
+
+[node name="nextBtn1" type="TouchScreenButton" parent="Layer4/L4_Correct_Ans1_Result"]
+visible = false
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="L4_Correct_Ans2_Result" type="Control" parent="Layer4"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg2" type="TextureRect" parent="Layer4/L4_Correct_Ans2_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("18_vt22y")
+expand_mode = 1
+
+[node name="nextBtn2" type="TouchScreenButton" parent="Layer4/L4_Correct_Ans2_Result"]
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="L4_Wrong_Ans1_Result" type="Control" parent="Layer4"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg3" type="TextureRect" parent="Layer4/L4_Wrong_Ans1_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("19_1e34r")
+expand_mode = 1
+
+[node name="nextBtn3" type="TouchScreenButton" parent="Layer4/L4_Wrong_Ans1_Result"]
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="L4_Wrong_Ans2_Result" type="Control" parent="Layer4"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg3" type="TextureRect" parent="Layer4/L4_Wrong_Ans2_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("19_1e34r")
+expand_mode = 1
+
+[node name="nextBtn4" type="TouchScreenButton" parent="Layer4/L4_Wrong_Ans2_Result"]
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="Layer5" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="L5_RootWord" type="Control" parent="Layer5"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("24_n0wp7")
+
+[node name="rootwordBG" type="TextureRect" parent="Layer5/L5_RootWord"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("2_w1vn2")
+expand_mode = 1
+
+[node name="toQ1Btn5" type="TouchScreenButton" parent="Layer5/L5_RootWord"]
+position = Vector2(1047, 721)
+scale = Vector2(0.469582, 0.5)
+texture_normal = ExtResource("3_kxxs6")
+
+[node name="L5_Question" type="Control" parent="Layer5"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("25_itqan")
+
+[node name="Q2BG" type="TextureRect" parent="Layer5/L5_Question"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("5_lnhm6")
+expand_mode = 1
+
+[node name="backBtn" type="TouchScreenButton" parent="Layer5/L5_Question/Q2BG"]
+position = Vector2(58, 51)
+scale = Vector2(0.0833333, 0.0842593)
+texture_normal = ExtResource("6_hk133")
+
+[node name="L5_Correct_Opt1" type="TouchScreenButton" parent="Layer5/L5_Question"]
+position = Vector2(964, 704)
+scale = Vector2(0.338573, 0.338415)
+texture_normal = ExtResource("7_j62df")
+
+[node name="L5_Correct_Opt2" type="TouchScreenButton" parent="Layer5/L5_Question"]
+position = Vector2(1663, 703)
+scale = Vector2(0.34296, 0.328358)
+texture_normal = ExtResource("8_e16fq")
+
+[node name="L5_Wrong_Opt1" type="TouchScreenButton" parent="Layer5/L5_Question"]
+position = Vector2(611, 704)
+scale = Vector2(0.339329, 0.327434)
+texture_normal = ExtResource("9_81w2f")
+
+[node name="L5_Wrong_Opt2" type="TouchScreenButton" parent="Layer5/L5_Question"]
+position = Vector2(1314, 702)
+scale = Vector2(0.336957, 0.341693)
+texture_normal = ExtResource("10_cysd6")
+
+[node name="L5_Correct_Opt1_Label" type="TextureRect" parent="Layer5/L5_Question"]
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 344.0
+offset_right = 1286.0
+offset_bottom = 532.0
+texture = ExtResource("11_a8sse")
+expand_mode = 1
+
+[node name="L5_Correct_Opt2_Label" type="TextureRect" parent="Layer5/L5_Question"]
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 322.0
+offset_right = 1286.0
+offset_bottom = 552.0
+texture = ExtResource("12_jgm3w")
+expand_mode = 1
+
+[node name="L5_Wrong_Opt1_Label" type="TextureRect" parent="Layer5/L5_Question"]
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 346.0
+offset_right = 1286.0
+offset_bottom = 537.0
+texture = ExtResource("13_3er4d")
+expand_mode = 1
+
+[node name="L5_Wrong_Opt2_Label" type="TextureRect" parent="Layer5/L5_Question"]
+visible = false
+layout_mode = 0
+offset_left = 901.0
+offset_top = 328.0
+offset_right = 1286.0
+offset_bottom = 562.0
+texture = ExtResource("14_73sjb")
+expand_mode = 1
+
+[node name="L5_CorrectAns1" type="TouchScreenButton" parent="Layer5/L5_Question"]
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L5_CorrectAns2" type="TouchScreenButton" parent="Layer5/L5_Question"]
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L5_WrongAns1" type="TouchScreenButton" parent="Layer5/L5_Question"]
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L5_WrongAns2" type="TouchScreenButton" parent="Layer5/L5_Question"]
+visible = false
+position = Vector2(1700, 366)
+scale = Vector2(0.332815, 0.329861)
+texture_normal = ExtResource("15_e5dvy")
+
+[node name="L5_Correct_Ans1_Result" type="Control" parent="Layer5"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg" type="TextureRect" parent="Layer5/L5_Correct_Ans1_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("16_ewsd2")
+expand_mode = 1
+
+[node name="nextBtn1" type="TouchScreenButton" parent="Layer5/L5_Correct_Ans1_Result"]
+visible = false
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="L5_Correct_Ans2_Result" type="Control" parent="Layer5"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg2" type="TextureRect" parent="Layer5/L5_Correct_Ans2_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("18_vt22y")
+expand_mode = 1
+
+[node name="nextBtn2" type="TouchScreenButton" parent="Layer5/L5_Correct_Ans2_Result"]
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="L5_Wrong_Ans1_Result" type="Control" parent="Layer5"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg3" type="TextureRect" parent="Layer5/L5_Wrong_Ans1_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("19_1e34r")
+expand_mode = 1
+
+[node name="nextBtn3" type="TouchScreenButton" parent="Layer5/L5_Wrong_Ans1_Result"]
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[node name="L5_Wrong_Ans2_Result" type="Control" parent="Layer5"]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="bg3" type="TextureRect" parent="Layer5/L5_Wrong_Ans2_Result"]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 132.0
+offset_right = 2043.0
+offset_bottom = 984.0
+texture = ExtResource("19_1e34r")
+expand_mode = 1
+
+[node name="nextBtn4" type="TouchScreenButton" parent="Layer5/L5_Wrong_Ans2_Result"]
+position = Vector2(1017, 726)
+scale = Vector2(0.469811, 0.576389)
+texture_normal = ExtResource("17_hhwok")
+
+[connection signal="pressed" from="Layer2/L2_RootWord/toQ1Btn2" to="Layer2/L2_RootWord" method="_on_to_q_1_btn_pressed"]
+[connection signal="pressed" from="Layer2/L2_Question/Q2BG/backBtn" to="Layer2/L2_Question" method="_on_back_btn_pressed"]
+[connection signal="pressed" from="Layer2/L2_Question/L2_Correct_Opt1" to="Layer2/L2_Question" method="_on_l_1_correct_opt_1_pressed"]
+[connection signal="pressed" from="Layer2/L2_Question/L2_Correct_Opt2" to="Layer2/L2_Question" method="_on_l_1_correct_opt_2_pressed"]
+[connection signal="pressed" from="Layer2/L2_Question/L2_Wrong_Opt1" to="Layer2/L2_Question" method="_on_l_1_wrong_opt_1_pressed"]
+[connection signal="pressed" from="Layer2/L2_Question/L2_Wrong_Opt2" to="Layer2/L2_Question" method="_on_l_1_wrong_opt_2_pressed"]
+[connection signal="pressed" from="Layer2/L2_Question/L2_CorrectAns1" to="Layer2/L2_Question" method="_on_l_1_correct_ans_1_pressed"]
+[connection signal="pressed" from="Layer2/L2_Question/L2_CorrectAns2" to="Layer2/L2_Question" method="_on_l_1_correct_ans_2_pressed"]
+[connection signal="pressed" from="Layer2/L2_Question/L2_WrongAns1" to="Layer2/L2_Question" method="_on_l_1_wrong_ans_1_pressed"]
+[connection signal="pressed" from="Layer2/L2_Question/L2_WrongAns2" to="Layer2/L2_Question" method="_on_l_1_wrong_ans_2_pressed"]
+[connection signal="pressed" from="Layer2/L2_Correct_Ans1_Result/nextBtn1" to="Layer2/L2_Question" method="_on_next_btn_1_pressed"]
+[connection signal="pressed" from="Layer2/L2_Correct_Ans2_Result/nextBtn2" to="Layer2/L2_Question" method="_on_next_btn_2_pressed"]
+[connection signal="pressed" from="Layer2/L2_Wrong_Ans1_Result/nextBtn3" to="Layer2/L2_Question" method="_on_next_btn_3_pressed"]
+[connection signal="pressed" from="Layer2/L2_Wrong_Ans2_Result/nextBtn4" to="Layer2/L2_Question" method="_on_next_btn_4_pressed"]
+[connection signal="pressed" from="Layer3/L3_RootWord/toQ1Btn" to="Layer3/L3_RootWord" method="_on_to_q_1_btn_pressed"]
+[connection signal="pressed" from="Layer3/L3_Question/Q2BG/backBtn" to="Layer3/L3_Question" method="_on_back_btn_pressed"]
+[connection signal="pressed" from="Layer3/L3_Question/L3_Correct_Opt1" to="Layer3/L3_Question" method="_on_l_1_correct_opt_1_pressed"]
+[connection signal="pressed" from="Layer3/L3_Question/L3_Correct_Opt2" to="Layer3/L3_Question" method="_on_l_1_correct_opt_2_pressed"]
+[connection signal="pressed" from="Layer3/L3_Question/L3_Wrong_Opt1" to="Layer3/L3_Question" method="_on_l_1_wrong_opt_1_pressed"]
+[connection signal="pressed" from="Layer3/L3_Question/L3_Wrong_Opt2" to="Layer3/L3_Question" method="_on_l_1_wrong_opt_2_pressed"]
+[connection signal="pressed" from="Layer3/L3_Question/L3_CorrectAns1" to="Layer3/L3_Question" method="_on_l_1_correct_ans_1_pressed"]
+[connection signal="pressed" from="Layer3/L3_Question/L3_CorrectAns2" to="Layer3/L3_Question" method="_on_l_1_correct_ans_2_pressed"]
+[connection signal="pressed" from="Layer3/L3_Question/L3_WrongAns1" to="Layer3/L3_Question" method="_on_l_1_wrong_ans_1_pressed"]
+[connection signal="pressed" from="Layer3/L3_Question/L3_WrongAns2" to="Layer3/L3_Question" method="_on_l_1_wrong_ans_2_pressed"]
+[connection signal="pressed" from="Layer3/L3_Correct_Ans1_Result/nextBtn1" to="Layer3/L3_Question" method="_on_next_btn_1_pressed"]
+[connection signal="pressed" from="Layer3/L3_Correct_Ans2_Result/nextBtn2" to="Layer3/L3_Question" method="_on_next_btn_2_pressed"]
+[connection signal="pressed" from="Layer3/L3_Wrong_Ans1_Result/nextBtn3" to="Layer3/L3_Question" method="_on_next_btn_3_pressed"]
+[connection signal="pressed" from="Layer3/L3_Wrong_Ans2_Result/nextBtn4" to="Layer3/L3_Question" method="_on_next_btn_4_pressed"]
+[connection signal="pressed" from="Layer4/L4_RootWord/toQ1Btn3" to="Layer4/L4_RootWord" method="_on_to_q_1_btn_pressed"]
+[connection signal="pressed" from="Layer4/L4_Question/Q2BG/backBtn" to="Layer4/L4_Question" method="_on_back_btn_pressed"]
+[connection signal="pressed" from="Layer4/L4_Question/L4_Correct_Opt1" to="Layer4/L4_Question" method="_on_l_1_correct_opt_1_pressed"]
+[connection signal="pressed" from="Layer4/L4_Question/L4_Correct_Opt2" to="Layer4/L4_Question" method="_on_l_1_correct_opt_2_pressed"]
+[connection signal="pressed" from="Layer4/L4_Question/L4_Wrong_Opt1" to="Layer4/L4_Question" method="_on_l_1_wrong_opt_1_pressed"]
+[connection signal="pressed" from="Layer4/L4_Question/L4_Wrong_Opt2" to="Layer4/L4_Question" method="_on_l_1_wrong_opt_2_pressed"]
+[connection signal="pressed" from="Layer4/L4_Question/L4_CorrectAns1" to="Layer4/L4_Question" method="_on_l_1_correct_ans_1_pressed"]
+[connection signal="pressed" from="Layer4/L4_Question/L4_CorrectAns2" to="Layer4/L4_Question" method="_on_l_1_correct_ans_2_pressed"]
+[connection signal="pressed" from="Layer4/L4_Question/L4_WrongAns1" to="Layer4/L4_Question" method="_on_l_1_wrong_ans_1_pressed"]
+[connection signal="pressed" from="Layer4/L4_Question/L4_WrongAns2" to="Layer4/L4_Question" method="_on_l_1_wrong_ans_2_pressed"]
+[connection signal="pressed" from="Layer4/L4_Correct_Ans1_Result/nextBtn1" to="Layer4/L4_Question" method="_on_next_btn_1_pressed"]
+[connection signal="pressed" from="Layer4/L4_Correct_Ans2_Result/nextBtn2" to="Layer4/L4_Question" method="_on_next_btn_2_pressed"]
+[connection signal="pressed" from="Layer4/L4_Wrong_Ans1_Result/nextBtn3" to="Layer4/L4_Question" method="_on_next_btn_3_pressed"]
+[connection signal="pressed" from="Layer4/L4_Wrong_Ans2_Result/nextBtn4" to="Layer4/L4_Question" method="_on_next_btn_4_pressed"]
+[connection signal="pressed" from="Layer5/L5_RootWord/toQ1Btn5" to="Layer5/L5_RootWord" method="_on_to_q_1_btn_pressed"]
+[connection signal="pressed" from="Layer5/L5_Question/Q2BG/backBtn" to="Layer5/L5_Question" method="_on_back_btn_pressed"]
+[connection signal="pressed" from="Layer5/L5_Question/L5_Correct_Opt1" to="Layer5/L5_Question" method="_on_l_1_correct_opt_1_pressed"]
+[connection signal="pressed" from="Layer5/L5_Question/L5_Correct_Opt2" to="Layer5/L5_Question" method="_on_l_1_correct_opt_2_pressed"]
+[connection signal="pressed" from="Layer5/L5_Question/L5_Wrong_Opt1" to="Layer5/L5_Question" method="_on_l_1_wrong_opt_1_pressed"]
+[connection signal="pressed" from="Layer5/L5_Question/L5_Wrong_Opt2" to="Layer5/L5_Question" method="_on_l_1_wrong_opt_2_pressed"]
+[connection signal="pressed" from="Layer5/L5_Question/L5_CorrectAns1" to="Layer5/L5_Question" method="_on_l_1_correct_ans_1_pressed"]
+[connection signal="pressed" from="Layer5/L5_Question/L5_CorrectAns2" to="Layer5/L5_Question" method="_on_l_1_correct_ans_2_pressed"]
+[connection signal="pressed" from="Layer5/L5_Question/L5_WrongAns1" to="Layer5/L5_Question" method="_on_l_1_wrong_ans_1_pressed"]
+[connection signal="pressed" from="Layer5/L5_Question/L5_WrongAns2" to="Layer5/L5_Question" method="_on_l_1_wrong_ans_2_pressed"]
+[connection signal="pressed" from="Layer5/L5_Correct_Ans1_Result/nextBtn1" to="Layer5/L5_Question" method="_on_next_btn_1_pressed"]
+[connection signal="pressed" from="Layer5/L5_Correct_Ans2_Result/nextBtn2" to="Layer5/L5_Question" method="_on_next_btn_2_pressed"]
+[connection signal="pressed" from="Layer5/L5_Wrong_Ans1_Result/nextBtn3" to="Layer5/L5_Question" method="_on_next_btn_3_pressed"]
+[connection signal="pressed" from="Layer5/L5_Wrong_Ans2_Result/nextBtn4" to="Layer5/L5_Question" method="_on_next_btn_4_pressed"]

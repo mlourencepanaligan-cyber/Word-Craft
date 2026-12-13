@@ -1,0 +1,84 @@
+[gd_scene load_steps=5 format=3 uid="uid://caik4tm4lk5w6"]
+
+[ext_resource type="Script" path="res://scripts/main_menu/video_lessons.gd" id="1_eorkv"]
+[ext_resource type="Texture2D" uid="uid://cu4we2bu1qpn0" path="res://resources/Mechanics/Use (19).png" id="2_u2fpu"]
+[ext_resource type="Texture2D" uid="uid://bj3oj5jy8xb3h" path="res://resources/Main_Menu/lessVidBtn.png" id="3_cso5w"]
+[ext_resource type="Texture2D" uid="uid://b610woynnbs4l" path="res://resources/bg-mountain.jpg" id="4_vrh81"]
+
+[node name="Video_Lessons" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_eorkv")
+
+[node name="videoMenuPanel" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -97.0
+offset_top = 37.0
+offset_right = 64.0
+offset_bottom = 130.0
+scale = Vector2(16.9382, 11.0889)
+texture = ExtResource("2_u2fpu")
+
+[node name="btnLessonVid_S1" type="TouchScreenButton" parent="videoMenuPanel"]
+position = Vector2(19.6597, 52.3047)
+scale = Vector2(0.0221456, 0.0348956)
+texture_normal = ExtResource("3_cso5w")
+
+[node name="btnLessonVid_S2" type="TouchScreenButton" parent="videoMenuPanel"]
+position = Vector2(77.9303, 50.8618)
+scale = Vector2(0.0189291, 0.0360403)
+texture_normal = ExtResource("3_cso5w")
+
+[node name="btnLessonVid_S3" type="TouchScreenButton" parent="videoMenuPanel"]
+position = Vector2(123.154, 51.3127)
+scale = Vector2(0.0194557, 0.0358677)
+texture_normal = ExtResource("3_cso5w")
+
+[node name="btnStopVid" type="TouchScreenButton" parent="videoMenuPanel"]
+position = Vector2(106.092, 20.7415)
+scale = Vector2(0.0183301, 0.0419898)
+texture_normal = ExtResource("3_cso5w")
+
+[node name="btnExitVidLesson" type="TouchScreenButton" parent="videoMenuPanel"]
+position = Vector2(127.936, 9.73948)
+scale = Vector2(0.0194557, 0.0358677)
+texture_normal = ExtResource("3_cso5w")
+
+[node name="btnForward" type="TouchScreenButton" parent="videoMenuPanel"]
+position = Vector2(135.906, 70.2504)
+scale = Vector2(0.0131341, 0.01849)
+texture_normal = ExtResource("4_vrh81")
+
+[node name="btnBackward" type="TouchScreenButton" parent="videoMenuPanel"]
+position = Vector2(5.19535, 68.1763)
+scale = Vector2(0.0140952, 0.0248627)
+texture_normal = ExtResource("4_vrh81")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 497.0
+offset_top = 158.0
+offset_right = 537.0
+offset_bottom = 198.0
+scale = Vector2(0.80244, 0.674951)
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1202.0
+offset_top = 871.0
+offset_right = 1206.0
+offset_bottom = 898.0
+scale = Vector2(11.6779, 5.76486)
+
+[connection signal="pressed" from="videoMenuPanel/btnLessonVid_S1" to="." method="_on_btn_lesson_vid_s_1_pressed"]
+[connection signal="pressed" from="videoMenuPanel/btnLessonVid_S2" to="." method="_on_btn_lesson_vid_s_2_pressed"]
+[connection signal="pressed" from="videoMenuPanel/btnLessonVid_S3" to="." method="_on_btn_lesson_vid_s_3_pressed"]
+[connection signal="pressed" from="videoMenuPanel/btnStopVid" to="." method="_on_btn_stop_vid_pressed"]
+[connection signal="pressed" from="videoMenuPanel/btnExitVidLesson" to="." method="_on_btn_exit_vid_lesson_pressed"]
+[connection signal="pressed" from="videoMenuPanel/btnForward" to="." method="_on_btn_forward_pressed"]
+[connection signal="pressed" from="videoMenuPanel/btnBackward" to="." method="_on_btn_backward_pressed"]

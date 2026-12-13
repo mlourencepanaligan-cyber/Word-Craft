@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ce2rm200o6smb"
+path="res://.godot/imported/swiper_teamRed.obj-29f5a6f7976a4b4e961e2adc5310ccdf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/swiper_teamRed.obj-29f5a6f7976a4b4e961e2adc5310ccdf.mesh"]
+
+source_file="res://assets/Models/player/KayKit Mini-Game Variety Pack 1.2/Models/obj/swiper_teamRed.obj"
+dest_files=["res://.godot/imported/swiper_teamRed.obj-29f5a6f7976a4b4e961e2adc5310ccdf.mesh", "res://.godot/imported/swiper_teamRed.obj-29f5a6f7976a4b4e961e2adc5310ccdf.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

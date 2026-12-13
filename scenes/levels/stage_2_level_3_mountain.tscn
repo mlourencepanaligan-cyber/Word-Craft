@@ -1,0 +1,1152 @@
+[gd_scene load_steps=20 format=4 uid="uid://b8teobqkyvids"]
+
+[ext_resource type="Texture2D" uid="uid://7x4gvpf1ncfa" path="res://resources/Stage2_resources/level1_platforns_block_muddy snow with pebbles_BaseColor.jpg" id="1_1dahm"]
+[ext_resource type="Texture2D" uid="uid://bl4j1puhuwuon" path="res://resources/Stage2_resources/level1_platforns_block_muddy snow with pebbles_Roughness.png" id="2_sbcpr"]
+[ext_resource type="Texture2D" uid="uid://duvsbkkj07lkw" path="res://resources/Stage2_resources/level1_platforns_block_muddy snow with pebbles_Normal.jpg" id="3_8t8v6"]
+[ext_resource type="Texture2D" uid="uid://djvrde0ifv0bu" path="res://assets/Models/Items/props/Textures/colormap.png" id="4_xcbiv"]
+[ext_resource type="Texture2D" uid="uid://bjwpm1qm5x4nh" path="res://resources/Stage2_resources/level3_mountain_colormap.png" id="5_ohlnk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7g4gd"]
+resource_name = "Material.002"
+cull_mode = 2
+albedo_color = Color(0.529405, 0.337547, 0.128365, 1)
+roughness = 0.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dpk61"]
+resource_name = "Muddy snow with pebbles"
+cull_mode = 2
+albedo_texture = ExtResource("1_1dahm")
+metallic_texture = ExtResource("2_sbcpr")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_sbcpr")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_8t8v6")
+uv1_scale = Vector3(2, 2, 1)
+uv1_offset = Vector3(0, -1, 0)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_t4p43"]
+_surfaces = [{
+"aabb": AABB(-2.93613, -1.24571, -1.0237, 5.88028, 2.5745, 2.0504),
+"format": 34359742465,
+"index_count": 102,
+"index_data": PackedByteArray("AgAAAAEAAQADAAIABgAEAAUABQAHAAYACgAIAAkACQALAAoACwAJAAwADAANAAsACAAOAA8ADwABAAgAAQAJAAgAAQAAAAkAAAAMAAkAAAAQAAwAEAARAAwAEAAEABEABAASABEABAAGABIAEwAQAAAAAAACABMADQAMABEAEQAUAA0ACgAVAA4ADgAIAAoAEgAGAAcABwAWABIAEQASABYAFgAUABEAFQAXAA8ADwAOABUABQAEABAAEAATAAUAFwADAAEAAQAPABcA"),
+"lods": [0.210996, PackedByteArray("AgAAAA8AAAACABMADwADAAIAEwAQAAAAFwADAA8AEAATAAUAFQAXAA8ABQAEABAADwAIABUABQAHAAQADAAEAAcABwAWAAwACgAVAAgACgAIAAkACQALAAoACwAJAAwAFgAUAAwADAANAAsADAAUAA0ADwAJAAgADwAAAAkAAAAMAAkAAAAQAAwAEAAEAAwA"), 3.2022, PackedByteArray("DwADAAIAFwADAA8AFQAXAA8ACgAVAA8ADwALAAoADwACABMADwATAAUABQAHAA8ADwANAAsADwAUAA0ABwAWAA8AFgAUAA8A")],
+"name": "Material.002",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("zBUmQE5zn79BnX+/QHkyQE5zn7+aFmu/6nYqQBAWqj9xCIO/TCo3QBAWqj/PBXG/pVkywE5zn7+aFmu/tqY2wBAWqj/PBXG/Tns3wE5zn7/FiDm/fOk7wBAWqj9FOD6/QHkyQE5zn78c3Gs/zBUmQE5zn79iMYA/TCo3QBAWqj9Ry3E/6nYqQBAWqj8za4M/MPYlwE5zn79iMYA/VPMpwBAWqj8za4M/6Jo3QE5zn79HTjo/6Jo3QE5zn7/FiDm/MPYlwE5zn79BnX+/pVkywE5zn78c3Gs/Tns3wE5zn79HTjo/VPMpwBAWqj9xCIO/tqY2wBAWqj9Ry3E/Dm08QBAWqj/H/T4/fOk7wBAWqj/H/T4/Dm08QBAWqj9FOD6/")
+}, {
+"aabb": AABB(-2.97822, 0.63533, -1.06579, 5.96448, 0.949769, 2.1346),
+"format": 34896613377,
+"index_count": 354,
+"index_data": PackedByteArray("AgAAAAEAAQADAAIAAQAEAAMABAAFAAMABAAGAAUABgAHAAUABgAIAAcACAAJAAcACAAKAAkACgALAAkADgAMAA0ADQAPAA4AEgAQABEAEQATABIAFgAUABUAFQAXABYAGgAYABkAGQAbABoAEwARABwAHAAdABMAFwAVAB4AHgAfABcAIgAgACEAIQAjACIAGQAgACIAIgAbABkAFAAWABAAEAASABQAIQAfAB4AHgAjACEADAAdABwAHAANAAwADgAPABgAGAAaAA4AJQAkAAsACwAKACUAJQAKAAgACAAmACUABgAnACYAJgAIAAYAKAAnAAYABgAEACgAAgApACoAKgAAAAIABQArACwALAADAAUABwAtACsAKwAFAAcAAwAsACkAKQACAAMACQAuAC0ALQAHAAkAJAAuAAkACQALACQAAQAvACgAKAAEAAEAAQAAACoAKgAvAAEAMgAwADEAMQAzADIAMQA0ADMANAA1ADMANAAiADUAOAA2ADcANwA5ADgANwA6ADkAOgA7ADkAOgA8ADsAPwA9AD4APgBAAD8APgBBAEAAQQBCAEAAQQBDAEIARQAVAEQARABGAEUARABHAEYARABIAEcARABJAEgATABKAEsASwBNAEwASwBOAE0ASwBPAE4ASwBQAE8AUwBRAFIAUgBUAFMAUgBVAFQAUgBWAFUAUgBXAFYAWgBYAFkAWQBbAFoAWQBcAFsAXABdAFsAXABeAF0AYQBfAGAAYABiAGEAYABjAGIAYwBkAGIAYwATAGQAZwBlAGYAZgBoAGcAZgBpAGgAaQBqAGgAaQBrAGoADgBsAG0AbQBuAA4AbgBvAA4AbwBwAA4AcABxAA4AdAByAHMAcwB1AHQAdQB2AHQAdgB3AHQAdwB4AHQAewB5AHoAegB8AHsAfAB9AHsAfQB+AHsAfgB/AHsA"),
+"name": "Muddy snow with pebbles",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 128,
+"vertex_data": PackedByteArray("MP7//0rZAACp+v//FvEAADD+//+0JgAAqfr//+gOAAAk8v//8voAACTy//8MBQAA2g3///L6AADaDf//DAUAAFUF//8W8QAAVQX//+gOAADOAf//StkAAM4B//+0JgAA///K3FcjAAAw/lN4tCYAAP//ytyn3AAAMP5TeErZAADaDVN4DAUAACTyU3gMBQAApQzK3AAAAABZ88rcAAAAALQDytxZCgAAAADK3FcjAABVBVN46A4AAM4BU3i0JgAAqfpTeBbxAAAk8lN48voAAEr8ytyl9QAAWfPK3P//AACp+lN46A4AAEr8ytxZCgAAAADK3KfcAADOAVN4StkAANoNU3jy+gAAVQVTeBbxAAClDMrc//8AALQDytyl9QAAAAB03VcjAAAAAHTdp9wAALQDdN2l9QAApQx03f//AABZ83Td//8AAP//dN1XIwAA//903afcAABZ83TdAAAAAEr8dN1ZCgAApQx03QAAAAC0A3TdWQoAAEr8dN2l9QAArBcAAP//AADYEUUe//8AAIAdRR7//wAAlSEGcP//AADDDQZw//8AALMiytz//wAAnSxlbv//AACzKYh9//8AAIcviH3//wAAkjFopv//AACpJ2im//8AACEyytz//wAAGifK3P//AADP6jI3//8AAHHm5k3//wAALu/mTf//AAA+8jeL//8AAGHjN4v//wAAFfPK3P//AACK4src//8AAAAAytz2YAAAAAAGcHUmAAAAAEUe3jEAAAAAAAAmQgAAAABFHm9SAAAAAAZw110AAAAAytyyrQAAAADK3OnbAAAAADeLCbAAAAAA5k2XuAAAAAAyN83EAAAAAOZNBNEAAAAAN4uS2QAAAADK3EJtAAAAAMrcEYwAAAAAaKbRbgAAAACIfYV0AAAAAGVuqnwAAAAAiH3OhAAAAABopoKKAAAAL2VuAAAAAOoxiH0AAAAAFiyIfQAAAAALKmimAAAAAPQzaKYAAAAAfCnK3AAAAACDNMrcAAAAAFLoAAAAAAAAJu5FHgAAAAB+4kUeAAAAAGneBnAAAAAAO/IGcAAAAABL3crcAAAAAC8VMjcAAAAAjRnmTQAAAADQEOZNAAAAAMANN4sAAAAAnRw3iwAAAADpDMrcAAAAAHQdytwAAAAA///K3AifAAD//wZwJ6IAAP//RR6PrQAA//8AANi9AAD//0UeIM4AAP//BnCJ2QAA//903RUkAAD//zeLbCYAAP//ytxMUgAA///mTfouAAD//zI3MTsAAP//5k1nRwAA//83i/VPAAD//3Td7XMAAP//aKZ8dQAA///K3LySAAD//4h9MHsAAP//ZW5UgwAA//+IfXmLAAD//2imLZEAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ct5km"]
+resource_name = "level1_platforns_block_block-snow-overhang-large-tall_001"
+_surfaces = [{
+"aabb": AABB(-2.93613, -1.24571, -1.0237, 5.88028, 2.5745, 2.0504),
+"attribute_data": PackedByteArray("AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD9mZkY/AAA4P2ZmRj8AADg/mpl5PwAAOD+amXk/AAA4P2ZmRj8AADg/ZmZGPwAAOD+amXk/AAA4P5qZeT8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD+amXk/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P5qZeT8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD9mZkY/AAA4P2ZmRj8AADg/mpl5PwAAOD+amXk/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/mpl5PwAAOD+amXk/AAA4P2ZmRj8AADg/ZmZGPwAAOD+amXk/AAA4P5qZeT8AADg/ZmZGPwAAOD9mZkY/AAA4P5qZeT8AADg/mpl5PwAAOD9mZkY/AAA4P2ZmRj8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD9mZkY/AAA4P2ZmRj8AADg/mpl5PwAAOD+amXk/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P5qZeT8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD+amXk/AAA4P2ZmRj8AADg/ZmZGPwAAOD+amXk/AAA4P5qZeT8AADg/ZmZGPwAAOD9mZkY/AAA4P5qZeT8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPw=="),
+"format": 34359742519,
+"index_count": 102,
+"index_data": PackedByteArray("AgAAAAEAAQADAAIABgAEAAUABQAHAAYACgAIAAkACQALAAoADgAMAA0ADQAPAA4AEgAQABEAEQATABIAEwAUABIAEwAVABQAFQAWABQAFQAXABYAFwAYABYAFwAZABgAGQAaABgAGQAbABoAHgAcAB0AHQAfAB4AIgAgACEAIQAjACIAJgAkACUAJQAnACYAKgAoACkAKQArACoALgAsAC0ALQAvAC4AMgAwADEAMQAzADIANgA0ADUANQA3ADYAOgA4ADkAOQA7ADoA"),
+"lods": [0.210996, PackedByteArray("AgAAAE4AAAACAB4ATgADAAIAHgAcAAAAMAADAE4AHAAeAAUAJAAwAE4ABQBLABwATgBMACQABQAHAEsATQBLAAcABwArAE0ACgAkAEwACgBMAAkACQALAAoACwAJAA0AKwAjAA0ADQAPAAsADQAjAA8AEQAUABIAEQAVABQAFQAWABQAFQAXABYAFwAZABYA"), 3.2022, PackedByteArray("MQADADwAMAADADEAJAAwADEAQAAkADEAMQBBAEAARwA8AB4ARwAeAD0APQA+AEcASABCAAsASQBDAEIAPwBFAEoARgBEAEoA")],
+"material": SubResource("StandardMaterial3D_7g4gd"),
+"name": "Material.002",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 79,
+"vertex_data": PackedByteArray("zBUmQE5zn79BnX+/QHkyQE5zn7+aFmu/6nYqQBAWqj9xCIO/TCo3QBAWqj/PBXG/pVkywE5zn7+aFmu/tqY2wBAWqj/PBXG/Tns3wE5zn7/FiDm/fOk7wBAWqj9FOD6/QHkyQE5zn78c3Gs/zBUmQE5zn79iMYA/TCo3QBAWqj9Ry3E/6nYqQBAWqj8za4M/zBUmQE5zn79iMYA/MPYlwE5zn79iMYA/6nYqQBAWqj8za4M/VPMpwBAWqj8za4M/6Jo3QE5zn79HTjo/6Jo3QE5zn7/FiDm/QHkyQE5zn78c3Gs/QHkyQE5zn7+aFmu/zBUmQE5zn79iMYA/zBUmQE5zn79BnX+/MPYlwE5zn79iMYA/MPYlwE5zn79BnX+/pVkywE5zn78c3Gs/pVkywE5zn7+aFmu/Tns3wE5zn79HTjo/Tns3wE5zn7/FiDm/MPYlwE5zn79BnX+/zBUmQE5zn79BnX+/VPMpwBAWqj9xCIO/6nYqQBAWqj9xCIO/MPYlwE5zn79iMYA/pVkywE5zn78c3Gs/VPMpwBAWqj8za4M/tqY2wBAWqj9Ry3E/Dm08QBAWqj/H/T4/6Jo3QE5zn79HTjo/TCo3QBAWqj9Ry3E/QHkyQE5zn78c3Gs/Tns3wE5zn7/FiDm/fOk7wBAWqj9FOD6/Tns3wE5zn79HTjo/fOk7wBAWqj/H/T4/Tns3wE5zn79HTjo/fOk7wBAWqj/H/T4/pVkywE5zn78c3Gs/tqY2wBAWqj9Ry3E/Dm08QBAWqj9FOD6/6Jo3QE5zn7/FiDm/Dm08QBAWqj/H/T4/6Jo3QE5zn79HTjo/pVkywE5zn7+aFmu/MPYlwE5zn79BnX+/tqY2wBAWqj/PBXG/VPMpwBAWqj9xCIO/TCo3QBAWqj/PBXG/QHkyQE5zn7+aFmu/Dm08QBAWqj9FOD6/6Jo3QE5zn7/FiDm/6nYqQBAWqj9xCIO/tqY2wBAWqj/PBXG/fOk7wBAWqj9FOD6/fOk7wBAWqj9FOD6/TCo3QBAWqj9Ry3E/6nYqQBAWqj8za4M/VPMpwBAWqj8za4M/tqY2wBAWqj9Ry3E/tqY2wBAWqj9Ry3E/fOk7wBAWqj/H/T4/fOk7wBAWqj/H/T4/6Jo3QE5zn7/FiDm/6Jo3QE5zn7/FiDm/6Jo3QE5zn7/FiDm/6Jo3QE5zn7/FiDm/pVkywE5zn7+aFmu/QHkyQE5zn78c3Gs/MPYlwE5zn79iMYA/6Jo3QE5zn7/FiDm/RP7zFP///7/l/fM+////v0T+8xT///+/5f3zPv///785AuA+////vzkC4D7///+/7QJUaP///7/tAlRo////v/O+5X3///8/85REfv///z/zvuV9////P/OURH7///8/AZWZfv///z/8aqF+////PwCVln7///8//Gqefv///z//fwAA////v/9/AAD///+//38AAP///7//fwAA////v/9/AAD///+//38AAP///7//fwAA////v/9/AAD///+//38AAP///7//fwAA////v/9/AAD///+//38AAP///79eAQIV////v5j+ARX///+/YAECFf///7+V/gEV////vwlrVX7///8/+0AEfv///z8Ja1V+////P/tABH7///8/IejVfP///z8h6NV8////P8u+nX3///8/y76dff///z/lAlZo////v+cCVGj///+/qhcXff///z+sFxV9////P6oXEn3///8/qhcSff///z8eQcZ9////Px5Bxn3///8/1/wfaP///7/a/CFo////vyDo2nz///8/IujdfP///z/6AQM/////v6oB9hT///+/+gEDP////7+qAfYU////v539yz7///+/nf3LPv///7/U/CFo////v9T8IWj///+/FP4oKP///7/3BJIQ////vyUHmhT///+/t1ipJP///79M3/t8////P7vJfn3///8/cn0pbv///z+Ochx6////P+lZMUn///8/7GQvGv///z+YUJRG////Pw3yRAP///+/rYezaf///78/emZF////v9t4Egr///+/cAJHTf///7/PzWB9////P2UMwXz///8/Iv1UV////78=")
+}, {
+"aabb": AABB(-2.97822, 0.63533, -1.06579, 5.96448, 0.949769, 2.1346),
+"attribute_data": PackedByteArray("VLIKgP//zO33t9SBZ/2q+geICoD//z+NY4LUgWf9YYBNuiaGJvf//w6AJoYm9w17Tbrj+YlP//8OgOP5iU8Ne/e3Nf5ISar6Y4I1/khJYYBUsv//sUbM7QeI//+xRj+NgeL//+i2E7PZ12L/BbY+y4HiX942hhOz2df73hiHPstqumL/iU8+y2q6pYsm9z7LEsX//6ZOE7MSxQiLCfgTs/r7ruV5vROzkvWO5ei2E7Os+37dRrw+y5L1Xt0Ftj7LX/sMtGf9PstF9Sy0Jvc+y63726ua/hOzRfX8qwn4E7Og////Jvc+y4f53/9n/T7LoP/P9wn4E7M4+a73mv4Ts9nXSN7othOz2depvDaGE7OB4qzdBbY+y4HiRb0Yhz7L5/upqolPPsvO9YmqSEk+y+f7eaKmThOzgPVZohVIE7MvxaWLiU8+y9fPCIumThOzL8Vi/yb3PsvXz///CfgTs6z79u1IST7LkvUV7olPPsv6+8XlFUgTs5L15uWmThOzrftCtBiHPsut+3G8NoYTs5P1YbTXgD7LRfWSvKV/E7Ml/6fTeb0Ts9f+2NtGvD7LvvjI0+i2E7O++PfbBbY+y6D/mPcYhz7Lh/l599eAPsug/2nvNoYTszj5SO+lfxOzZer//+i26rKQ5mL/BbabqmXqX942huqykOb73hiHm6qx/witGIebqrH/tbHXgJuqyvs/rTaG6rLK+yeypX/qsgT8cqqmTuqyBPyKpRVI6rLs/6mqiU+bquz//KVISZuq59MIi6ZO6rK816WLiU+bqufT//8J+OqyvNdi/yb3m6qe4v//6Lbqsp7iX942huqyc+Zi/wW2m6pz5vveGIebqrH/qrcJ+Oqysf+SvJr+6rLK+3O3Jvebqsr7ILxn/ZuqytMIi6ZO6rLK0///CfjqsvXPpYuJT5uq9c9i/yb3m6r+/8Djeb3qsv//qejotuqyF/wz5Ea8m6oX/ODoBbabqhf8Fe4VSOqyF/wt6aZO6rL//6LtSEmbqv//9uiJT5uq7P9zpXm96rIE/AGlRrybquz/i6DotuqyBPxUoAW2m6qx/z6ymv7qsrH/JrcJ+Oqyyvuwsmf9m6rK+123Jvebqv//quMYh5uqF/xz4zaG6rL///7e14Cbqhf8i96lf+qy6ul8zr9WMOgP5grMeFLo4MbtCswGW+jgevBwxQZePc1b43DFeE89zTfxqbzYXhOznuKpvKZOE7Pp4qmqH2aizfvgcKn7Y/7J1+RwqUNo/skw5iOmwmkowKHfI6Z8YijAj+a/oStqE7ND37+hE2ITsyfz99vE8enaQ/Ai2o/uc9UM9iLa+vRz1RP4L9U597PGPO4v1U/ss8ah+JnO1/cTs67tmc6y6xOzguor7ui2E7Mb+SvutqYTs0Dr8/YWtj3N8+2N/Raz6ODP8f//z64w6Kr1jf2IqujgXvjz9oinPc1U8R3BjZITs0f8HcFohhOz4vGzx++Rs8bp86bMsI9z1c32fM56jOnasvmmzEWJc9W5+7PHBYezxhbuv6F7oxOzYvW/oWObE7N07iOmEqMowM7vcKmTof7JvPGpqm+fos2q83CpS53+yQT1I6bMmyjAUuqpqt9nos1l6HCpA2r+yUDscKm8Zf7Jmu0jpjxkKMAL5yOmg2sowPntv6HTYxOzrOa/oexrE7Ml35K88O8w6ErbIbo49OjgAeMhuqnr6OC15Yezqeg9zZbYh7M39z3Ncua/qtjnE7PZ17+qCfgTs/zvFe7rVOnaF+1A7CBYc9Xg8kDstVFz1ef0Ted2T7PGEOtN52Bas8Z19bfg2E4Ts4Lqt+D9WhOzKPW/qmeWE7Nr9IezlZU9zY/mv6o2hhOzt/EhupaS6ODb7ZK8To4w6ADqIboHiujgTOeHswiHPc2R7ZLOtrbqsvXsNdUYtrPGnuKSzpGqE7Pj6iba2bNz1fvn99ujsOnaGuUe2m6tc9Ue4ynVLquzxiXfuKG7oeqyud4pplKhKMDZ17ihopkTs1TddKnSn/7JY9upqq6dos152Wypi5v+ySnYHaYLmijA"),
+"format": 34896613431,
+"index_count": 354,
+"index_data": PackedByteArray("AgAAAAEAAQADAAIAAQAEAAMABAAFAAMABAAGAAUABgAHAAUABgAIAAcACAAJAAcACAAKAAkACgALAAkADgAMAA0ADQAPAA4AEgAQABEAEQATABIAFgAUABUAFQAXABYAGgAYABkAGQAbABoAHgAcAB0AHQAfAB4AIgAgACEAIQAjACIAJgAkACUAJQAnACYAKgAoACkAKQArACoALgAsAC0ALQAvAC4AMgAwADEAMQAzADIANgA0ADUANQA3ADYAOgA4ADkAOQA7ADoAPgA8AD0APQA/AD4AQgBAAEEAQQBDAEIARgBEAEUARQBHAEYASgBIAEkASQBLAEoATgBMAE0ATQBPAE4AUgBQAFEAUQBTAFIAVgBUAFUAVQBXAFYAWgBYAFkAWQBbAFoAXgBcAF0AXQBfAF4AYgBgAGEAYQBjAGIAZgBkAGUAZQBnAGYAagBoAGkAaQBrAGoAbgBsAG0AbQBvAG4AbQBwAG8AcABxAG8AcAByAHEAdQBzAHQAdAB2AHUAdAB3AHYAdwB4AHYAdwB5AHgAfAB6AHsAewB9AHwAewB+AH0AfgB/AH0AfgCAAH8AgwCBAIIAggCEAIMAggCFAIQAggCGAIUAggCHAIYAigCIAIkAiQCLAIoAiQCMAIsAiQCNAIwAiQCOAI0AkQCPAJAAkACSAJEAkACTAJIAkACUAJMAkACVAJQAmACWAJcAlwCZAJgAlwCaAJkAmgCbAJkAmgCcAJsAnwCdAJ4AngCgAJ8AngChAKAAoQCiAKAAoQCjAKIApgCkAKUApQCnAKYApQCoAKcAqACpAKcAqACqAKkArQCrAKwArACuAK0ArgCvAK0ArwCwAK0AsACxAK0AtACyALMAswC1ALQAtQC2ALQAtgC3ALQAtwC4ALQAuwC5ALoAugC8ALsAvAC9ALsAvQC+ALsAvgC/ALsA"),
+"material": SubResource("StandardMaterial3D_dpk61"),
+"name": "Muddy snow with pebbles",
+"primitive": 3,
+"uv_scale": Vector4(1.53143, 1.99932, 4.23386, 2.05775),
+"vertex_count": 192,
+"vertex_data": PackedByteArray("MP7//0rZVNWp+v//FvFU1TD+//+0JlTVqfr//+gOVNUk8v//8vpU1STy//8MBVTV2g3///L6VNXaDf//DAVU1VUF//8W8VTVVQX//+gOVNXOAf//StlU1c4B//+0JlTV///K3FcjGeAw/lN4tCal1v//ytyn3P3UMP5TeErZI87aDVN4DAXv/iTyU3gMBUz3pQzK3AAAMfRZ88rcAADC/7QDytxZCgT5AADK3FcjQ/hVBVN46A62+s4BU3i0Jtj6qfpTeBbxhZ8k8lN48vp8iUr8ytyl9eagWfPK3P//fYwk8lN4DAUw+Kn6U3joDjPhWfPK3AAAyfdK/MrcWQod4QAAytxXIxngAADK3Kfc/tTOAVN4tCal1s4BU3hK2SPO2g1TePL6fIlVBVN4FvGFn6UMytz//32MtAPK3KX15qDaDVN48vomwKUMytz//xC/JPJTePL6yMBZ88rc//+gwlUFU3joDjPh2g1TeAwFMPi0A8rcWQod4aUMytwAAMn3zgFTeErZdv4AAMrcp9yy+lUFU3gW8Vf8tAPK3KX1w/dK/MrcWQp436n6U3joDgDf///K3Fcjssgw/lN4tCb2xzD+U3hK2WS4qfpTeBbxr6H//8rcp9xkuEr8ytyl9XeiAAB03VcjH9nOAf//tCZL4QAAdN2n3GTSzgH//0rZ+9rOAf//StkczFUF//8W8fi8AAB03afcY9K0A3TdpfXdwKUMdN3//6u9tAN03aX1NMvaDf//8vpFvVUF//8W8S/GpQx03f//P8PaDf//8vp0wlnzdN3//6q9JPL///L6k8D//3TdVyMf2f//dN2n3GTSMP7//7QmS+Ew/v//Stn72lnzdN0AABb6Svx03VkKCugk8v//DAXH8Kn6///oDjvepQx03QAAFvpZ83TdAACp+doN//8MBbP6JPL//wwFGfFK/HTdWQpo6///dN1XIx/Zqfr//+gO6N8w/v//tCYs0LQDdN1ZCgropQx03QAAFvpVBf//6A473toN//8MBcfwtAN03VkKCuhVBf//6A6d8gAAdN1XI+rbzgH//7Qma+RK/HTdpfU0y1nzdN3//6u9qfr//xbxL8Yk8v//8vpFvTD+//9K2UfX//903afcrM6p+v//FvG/0Ur8dN2l9TTLrBcAAP//AIDYEUUe//8AgIAdRR7//wCAlSEGcP//AIDDDQZw//8AgLMiytz//wCApQzK3P//AICdLGVu//8AgLMpiH3//wCAhy+Iff//AICSMWim//8AgKknaKb//wCAITLK3P//AIAaJ8rc//8AgM/qMjf//wCAcebmTf//AIAu7+ZN//8AgD7yN4v//wCAYeM3i///AIAV88rc//8AgIriytz//wCAAADK3Fcj/78AAMrc9mD/vwAABnB1Jv+/AABFHt4x/78AAAAAJkL/vwAARR5vUv+/AAAGcNdd/78AAMrcsq3/vwAAytzp2/+/AAA3iwmw/78AAOZNl7j/vwAAMjfNxP+/AADmTQTR/78AADeLktn/vwAAytxCbf+/AADK3BGM/78AAGim0W7/vwAAiH2FdP+/AABlbqp8/78AAIh9zoT/vwAAaKaCiv+/AC9lbgAA///qMYh9AAD//xYsiH0AAP//CypopgAA///0M2imAAD//3wpytwAAP//gzTK3AAA//9S6AAAAAD//ybuRR4AAP//fuJFHgAA//9p3gZwAAD//zvyBnAAAP//S93K3AAA//9Z88rcAAD//y8VMjcAAP//jRnmTQAA///QEOZNAAD//8ANN4sAAP//nRw3iwAA///pDMrcAAD//3QdytwAAP/////K3Aif/7///wZwJ6L/v///ytyn3P+///9FHo+t/7///wAA2L3/v///RR4gzv+///8GcInZ/7///3TdFST/v///N4tsJv+////K3ExS/7///+ZN+i7/v///MjcxO/+////mTWdH/7///zeL9U//v///dN3tc/+///9opnx1/7///8rcvJL/v///iH0we/+///9lblSD/7///4h9eYv/v///aKYtkf+/qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqaqqqqmqqqqpqqqqqqqqqqqqqqqqqqqq8C5cKPcq7jAQLBshWyb8K7zERcSpPyk/ScFvvre4TrvJ9kpTTvpgQ3Ypw3vCOk9+dWp3GeNX1D3ooJsjH8mkPUl8jwo4foYLR49mAtBuTQGiV/Cu414QrBBP96oCVFqmMULo14dmdOqkvd+2m6MV313v9v2L/zsWBQKFEJLqcAB4dDf+bXVI/LJ+z+5lgrbwp0h8et731jVPW/Z5GPjjI7iVwAtneq8N/ZXyCCx9Ugy3dKIOhm/cG/aZZg98qQsTiVOnr8ZcLLKlV6WlFmGTrNzgEMy07LjSWNql143fAuT/8830LeYR4m/4lxrV8//SbPWq9Dv3hRj/CzELCefrCKcvdiylJVkoLDI5I5Qs6R6+vnJFvLFXRrDF/kDPu81FP0GLusC6B0EWyEM5IMJnPDa4gE92rFhQasEDUCO2X1RXxkHOcsU/wczFL8T+wE26Qk6nuWZWtbhIUZarUFrCruydLWYxiwB0/6zWc5eaj4fhL7QcbimoJl0mWBDRGe0d/3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3/+//9//v//f/7//3/+//9/////f/7//3/+//9/////f/7//3/+//9//v//f////3/+//9//v//f////3////9//v//f/7//3/+//9//v//f/7//3////9/////f////3////9/////f////3////9/////f/7//3////9//v//f/7//3/+//9/////f////3////9/////f////3////9/////f////38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAC9/aAAvf2gAL39oAC9/aAAvf2gAL39oAC9/aADIfpsAyH6bAMh+mwDIfpsAyH6bAMh+mwDIfpsA")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_t4p43")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vcpqj"]
+size = Vector3(1, 0.921875, 1)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_leaq1"]
+points = PackedVector3Array(2.90727, 1.58067, 0.839488, 2.79815, 1.48131, 1.01442, 2.83782, -1.24257, -0.799813, -2.5769, -1.20509, 1.0019, -2.69934, 1.57139, 1.01429, 2.80333, 1.57416, -0.970339, 2.585, -1.20509, 1.0019, -2.68241, -1.2138, -0.96216, -2.90832, 1.5851, -0.796147, 2.65464, 0.884302, 1.15905, 2.68732, -1.21216, -0.960993, -2.8195, -1.23746, 0.84276, -2.69005, 1.47665, -1.05485, 2.82221, -1.23477, 0.841196, 2.6981, 1.47662, -1.05483, -2.83514, -1.24529, -0.801387, -2.91897, 0.859333, 0.753642, -2.52333, 1.43803, 1.0688, 2.93047, 0.86013, -0.708576, -2.89932, 1.58074, 0.83953, 2.91642, 1.5851, -0.796147, -2.43597, 0.653627, 1.0688, 2.92239, 0.584267, 0.570148, 2.70737, 1.57135, 1.01426, -2.91857, 0.676601, -0.707625, -2.79531, 1.57421, -0.970369, -2.7901, 1.48133, 1.01443, 2.53143, 1.43803, 1.0688, -2.91315, 1.49615, -0.888525, 2.92118, 1.49612, -0.888503, 2.9077, 1.49001, 0.930206, 2.56614, 1.54385, -1.03725)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_grfne"]
+resource_name = "colormap.002"
+cull_mode = 2
+albedo_texture = ExtResource("5_ohlnk")
+texture_filter = 2
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_kai1u"]
+_surfaces = [{
+"aabb": AABB(-0.667896, 0, -0.128563, 1.38332, 1.42557, 1.26369),
+"format": 34359742465,
+"index_count": 132,
+"index_data": PackedByteArray("AgAAAAEAAQADAAIAAwAEAAIAAwAFAAQAAAAGAAcABwABAAAAAwAIAAkACQAFAAMABAAKAAsACwACAAQADAAKAAkACQANAAwACQAKAAQABAAFAAkACgAMAA4ADgALAAoAAgALAAYABgAAAAIABwAGAA8ADwAQAAcACAARAA0ADQAJAAgACwAOAA8ADwAGAAsAAQAHAAgACAADAAEABwAQABEAEQAIAAcAEQASABMAEwANABEAEgAUABUAFQAWABIAFgATABIAFgAXABMAEAAUABIAEgARABAADAAXABYAFgAOAAwADgAWABUAFQAPAA4AEwAXAAwADAANABMAEAAPABUAFQAUABAA"),
+"lods": [0.792728, PackedByteArray("AwAFAAAAAwAIAA0ACAARAA0ADQAFAAMADAAAAA0AAAAMAA4AAAAQABEACAADAAAAAAAFAA0ADwAQAAAAAAAOAA8AEQAIAAAAEQASABMAEwANABEAEgARABAAEAAUABIAEgAUABUAFQAWABIAFgATABIAFgAXABMADAAXABYAFgAOAAwADgAWABUAFQAPAA4AEwAXAAwADAANABMAEAAPABUAFQAUABAA")],
+"name": "colormap.002",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("tGXGPhJ5tj8XgY4/pv3ZvhJ5tj+LJYo/AaEyPxJ5tj/e/+Y+e8AHvxJ5tj+T3zw/gr9wPRJ5tj94sQK+BMIjvxJ5tj8cT54+x27HPhwGsj/+S5E/dNTbvhwGsj/a44o/bOwJvxwGsj9Qg0A/OfsqvxwGsj82tJk+P2GYPRwGsj9QRgK+uyU3PxwGsj9a0Os+gr9wPSeTrT94sQK+BMIjvyeTrT8cT54+AaEyPyeTrT/e/+Y+tGXGPieTrT8XgY4/pv3ZvieTrT+LJYo/e8AHvyeTrT+T3zw/gKsKvwAAAACC6zw/RbYmvwAAAACdHp4+C8LfvgAAAADsOYo/nCrBPgAAAADolo4/gOwtPwAAAABRRr0+zipFPQAAAAD3pQO+")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_iyei0"]
+resource_name = "level3_mountain_block-snow-overhang-hexagon"
+_surfaces = [{
+"aabb": AABB(-0.667896, 0, -0.128563, 1.38332, 1.42557, 1.26369),
+"attribute_data": PackedByteArray("AAAYP2ZmRj8AABg/ZmZGPwAAGD9mZkY/AAAYP2ZmRj8AABg/ZmZGPwAAGD9mZkY/AAAYP2ZmRj8AABg/ZmZGPwAAGD8AAGA/AAAYPwAAYD8AABg/ZmZGPwAAGD9mZkY/AAAYPwAAYD8AABg/AABgPwAAGD9mZkY/AAAYP2ZmRj8AABg/AABgPwAAGD8AAGA/AAAYP2ZmRj8AABg/ZmZGPwAAGD8AAGA/AAAYPwAAYD8AABg/mpl5PwAAGD+amXk/AAAYPwAAYD8AABg/ZmZGPwAAGD8AAGA/AAAYP2ZmRj8AABg/mpl5PwAAGD+amXk/AAAYPwAAYD8AABg/AABgPwAAGD8AAGA/AAAYPwAAYD8AABg/ZmZGPwAAGD9mZkY/AAAYPwAAYD8AABg/mpl5PwAAGD8AAGA/AAAYP5qZeT8AABg/mpl5PwAAGD+amXk/AAAYPwAAYD8AABg/AABgPwAAGD+amXk/AAAYP5qZeT8AABg/AABgPwAAGD8AAGA/AAAYPwAAYD8AABg/AABgPwAAGD9mZkY/AAAYP2ZmRj8AABg/mpl5PwAAGD+amXk/AAAYPwAAYD8AABg/AABgPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD+amXk/AAA4P5qZeT8AADg/mpl5PwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/ZmZGPwAAOD9mZkY/AAA4P2ZmRj8AADg/mpl5PwAAOD+amXk/AAA4P5qZeT8AADg/ZmZGPwAAOD+amXk/AAA4P5qZeT8AADg/ZmZGPwAAOD9mZkY/AAA4P5qZeT8AADg/mpl5PwAAOD9mZkY/AAA4P2ZmRj8AADg/mpl5PwAAOD+amXk/AAA4P2ZmRj8AABg/ZmZGPwAAGD9mZkY/AAAYP2ZmRj8AABg/ZmZGPwAAGD9mZkY/AAAYP2ZmRj8AABg/ZmZGPwAAGD8AAGA/AAAYP2ZmRj8AABg/mpl5PwAAGD+amXk/AAAYP5qZeT8AABg/mpl5PwAAGD+amXk/AAAYP5qZeT8AABg/mpl5PwAAGD+amXk/AAAYP5qZeT8AABg/mpl5PwAAGD+amXk/AAAYP5qZeT8AABg/AABgPwAAGD8AAGA/AAAYP2ZmRj8AABg/mpl5PwAAGD+amXk/"),
+"format": 34359742487,
+"index_count": 132,
+"index_data": PackedByteArray("AwAAAAEAAgAFAAQABQAGAAQABQAHAAYACgAIAAkACQALAAoADgAMAA0ADQAPAA4AEgAQABEAEQATABIAFgAUABUAFQAXABYAGgAYABkAGQAbABoAHgAcAB0AHQAfAB4AIgAgACEAIQAjACIAJgAkACUAJQAnACYAKgAoACkAKQArACoALgAsAC0ALQAvAC4AMgAwADEAMQAzADIANgA0ADUANQA3ADYAOwA4ADkAOgA9ADwAQgA+AEAAPwBDAEEAQwBEAEEAQwBFAEQASgBGAEgARwBLAEkATwBMAE0ATgBRAFAAVgBSAFQAUwBXAFUAXABYAFoAWQBdAFsAYgBeAGAAXwBjAGEA"),
+"lods": [0.792728, PackedByteArray("BQAHAAAAbABrAG4AawB4AG4AbwBkAGwAbQBmAHAAZgBtAHIAZgB3AHwAeQB7AGYAZwBlAHEAdAB2AGgAaQBzAHUAfQB6AGoAOwA4ADkAOQA9ADsAOAA7AEkASQBGADgAQQA+AD8APwBDAEEAQwBEAEEAQwBFAEQATwBMAE0ATQBRAE8AVQBSAFMAUwBXAFUAWwBYAFkAWQBdAFsAYQBeAF8AXwBjAGEA")],
+"material": SubResource("StandardMaterial3D_grfne"),
+"name": "colormap.002",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 126,
+"vertex_data": PackedByteArray("tGXGPhJ5tj8XgY4/pv3ZvhJ5tj+LJYo/pv3ZvhJ5tj+LJYo/AaEyPxJ5tj/e/+Y+AaEyPxJ5tj/e/+Y+e8AHvxJ5tj+T3zw/gr9wPRJ5tj94sQK+BMIjvxJ5tj8cT54+x27HPhwGsj/+S5E/dNTbvhwGsj/a44o/tGXGPhJ5tj8XgY4/pv3ZvhJ5tj+LJYo/bOwJvxwGsj9Qg0A/OfsqvxwGsj82tJk+e8AHvxJ5tj+T3zw/BMIjvxJ5tj8cT54+P2GYPRwGsj9QRgK+uyU3PxwGsj9a0Os+gr9wPRJ5tj94sQK+AaEyPxJ5tj/e/+Y+P2GYPRwGsj9QRgK+OfsqvxwGsj82tJk+gr9wPSeTrT94sQK+BMIjvyeTrT8cT54+P2GYPRwGsj9QRgK+gr9wPRJ5tj94sQK+OfsqvxwGsj82tJk+BMIjvxJ5tj8cT54+gr9wPSeTrT94sQK+AaEyPyeTrT/e/+Y+P2GYPRwGsj9QRgK+uyU3PxwGsj9a0Os+uyU3PxwGsj9a0Os+x27HPhwGsj/+S5E/AaEyPxJ5tj/e/+Y+tGXGPhJ5tj8XgY4/x27HPhwGsj/+S5E/tGXGPieTrT8XgY4/dNTbvhwGsj/a44o/pv3ZvieTrT+LJYo/e8AHvyeTrT+T3zw/BMIjvyeTrT8cT54+bOwJvxwGsj9Qg0A/OfsqvxwGsj82tJk+AaEyPyeTrT/e/+Y+tGXGPieTrT8XgY4/uyU3PxwGsj9a0Os+x27HPhwGsj/+S5E/dNTbvhwGsj/a44o/bOwJvxwGsj9Qg0A/pv3ZvhJ5tj+LJYo/e8AHvxJ5tj+T3zw/pv3ZvieTrT+LJYo/e8AHvyeTrT+T3zw/dNTbvhwGsj/a44o/bOwJvxwGsj9Qg0A/gKsKvwAAAACC6zw/RbYmvwAAAACdHp4+RbYmvwAAAACdHp4+e8AHvyeTrT+T3zw/e8AHvyeTrT+T3zw/BMIjvyeTrT8cT54+C8LfvgAAAADsOYo/nCrBPgAAAADolo4/nCrBPgAAAADolo4/gKsKvwAAAACC6zw/gKsKvwAAAACC6zw/gOwtPwAAAABRRr0+RbYmvwAAAACdHp4+zipFPQAAAAD3pQO+C8LfvgAAAADsOYo/gKsKvwAAAACC6zw/gKsKvwAAAACC6zw/pv3ZvieTrT+LJYo/pv3ZvieTrT+LJYo/e8AHvyeTrT+T3zw/zipFPQAAAAD3pQO+gOwtPwAAAABRRr0+gOwtPwAAAABRRr0+gr9wPSeTrT94sQK+gr9wPSeTrT94sQK+AaEyPyeTrT/e/+Y+gOwtPwAAAABRRr0+nCrBPgAAAADolo4/nCrBPgAAAADolo4/AaEyPyeTrT/e/+Y+AaEyPyeTrT/e/+Y+tGXGPieTrT8XgY4/zipFPQAAAAD3pQO+gr9wPSeTrT94sQK+gr9wPSeTrT94sQK+RbYmvwAAAACdHp4+RbYmvwAAAACdHp4+BMIjvyeTrT8cT54+tGXGPieTrT8XgY4/nCrBPgAAAADolo4/nCrBPgAAAADolo4/pv3ZvieTrT+LJYo/pv3ZvieTrT+LJYo/C8LfvgAAAADsOYo/BMIjvxJ5tj8cT54+BMIjvxJ5tj8cT54+tGXGPhJ5tj8XgY4/tGXGPhJ5tj8XgY4/tGXGPhJ5tj8XgY4/tGXGPhJ5tj8XgY4/tGXGPhJ5tj8XgY4/bOwJvxwGsj9Qg0A/e8AHvxJ5tj+T3zw/gr9wPSeTrT94sQK+BMIjvyeTrT8cT54+BMIjvyeTrT8cT54+BMIjvyeTrT8cT54+BMIjvyeTrT8cT54+AaEyPyeTrT/e/+Y+AaEyPyeTrT/e/+Y+tGXGPieTrT8XgY4/tGXGPieTrT8XgY4/pv3ZvieTrT+LJYo/pv3ZvieTrT+LJYo/e8AHvyeTrT+T3zw/bOwJvxwGsj9Qg0A/bOwJvxwGsj9Qg0A/e8AHvxJ5tj+T3zw/e8AHvyeTrT+T3zw/e8AHvyeTrT+T3zw//3/+/////7//f/7/////v/9///////+//3/+/////7//f///////v/9///////+//3///////7//f///////v3yl/Yr///8/fVW1b////z+Dnxen////PwxXc5H///8/6UJcfv///z9OE/6t////vzxQWp////8/izHmxv///79R7gYc////v0v0IFz///+/je4h6f///7+85ve1////vyPXi/f///+/HxBeTP///79fBRj5////v7QvRDf///+/I9dyCP///79fBeYG////vx8QoLP///+/tC+6yP///79g7k8W////v0fmL0r///+/yu2K5P///7/8842j////v5r3f4v///+/7rChgf///z+v1hKx////v0+o4qD///8/fKUBdf///z+Dn+dY////P31VSZD///8/DFeLbv///z/vTaJh////P4gxDjv///+/TkD2f////z/2FE1S////v9bWBk7///+/Q6eCXv///z/C+HZ0////v1aw/X7///8/uEtTbv///z9hELBj////v8hJDZH///8/hRYtqP///78LSMVv////P3IWm1n///+/+UmtkP///z/DDgaZ////v7Ua2oD///8/tRragP///z+1GtqA////P7Ua2oD///8/tRragP///z+1GtqA////P/9/AAD///+//38AAP///7//fwAA////v/9/AAD///+//38AAP///7//fwAA////v/9/AAD///+//38AAP///7+gHtKA////P6Ae0oD///8/oB7SgP///z+gHtKA////P6Ae0oD///8/oB7SgP///z+a/0k4////v5r/STj///+/3PymxP///7+a/0k4////v9z8psT///+/3PymxP///7+m2KJ8////P7nWXX////8/ptiifP///z+51l1/////P6bYonz///8/udZdf////z9wAOrO////v3AA6s7///+/cADqzv///79wAOrO////v3AA6s7///+/cADqzv///7/behiA////P9t6GID///8/23oYgP///z/behiA////P9t6GID///8/23oYgP///z95IeGq////v7f9Ovb///+/n3+j/////z81+GPP////P0KU93r///8/T8Pefv///z9GVmKA////P8A4gnb///8/JjhGk////z//f///////vy41emn///+/QgYoef///7//f///////vyb+Qgb///+//3///////7+5xC1q////vx+QeWz///8/YrwObP///z9AdOtq////P/9//v////8/MEJeZf///z/DYirk////vy46moD///+/onrl+v///7//f///////vz0/kID///+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_kai1u")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_xc57q"]
+data = PackedVector3Array(0.6978, 1.4256, 0.4512, 0.3875, 1.4256, 1.1133, -0.4258, 1.4256, 1.0793, -0.4258, 1.4256, 1.0793, -0.5303, 1.4256, 0.7378, 0.6978, 1.4256, 0.4512, -0.5303, 1.4256, 0.7378, 0.0588, 1.4256, -0.1276, 0.6978, 1.4256, 0.4512, -0.5303, 1.4256, 0.7378, -0.6397, 1.4256, 0.3092, 0.0588, 1.4256, -0.1276, 0.3875, 1.4256, 1.1133, 0.3895, 1.3908, 1.1351, -0.4294, 1.3908, 1.0851, -0.4294, 1.3908, 1.0851, -0.4258, 1.4256, 1.0793, 0.3875, 1.4256, 1.1133, -0.5303, 1.4256, 0.7378, -0.5388, 1.3908, 0.752, -0.6679, 1.3908, 0.3002, -0.6679, 1.3908, 0.3002, -0.6397, 1.4256, 0.3092, -0.5303, 1.4256, 0.7378, 0.0588, 1.4256, -0.1276, 0.0744, 1.3908, -0.1272, 0.7154, 1.3908, 0.4606, 0.7154, 1.3908, 0.4606, 0.6978, 1.4256, 0.4512, 0.0588, 1.4256, -0.1276, 0.0588, 1.3561, -0.1276, 0.0744, 1.3908, -0.1272, -0.6679, 1.3908, 0.3002, -0.6679, 1.3908, 0.3002, -0.6397, 1.3561, 0.3092, 0.0588, 1.3561, -0.1276, -0.6679, 1.3908, 0.3002, 0.0744, 1.3908, -0.1272, 0.0588, 1.4256, -0.1276, 0.0588, 1.4256, -0.1276, -0.6397, 1.4256, 0.3092, -0.6679, 1.3908, 0.3002, 0.0744, 1.3908, -0.1272, 0.0588, 1.3561, -0.1276, 0.6978, 1.3561, 0.4512, 0.6978, 1.3561, 0.4512, 0.7154, 1.3908, 0.4606, 0.0744, 1.3908, -0.1272, 0.6978, 1.4256, 0.4512, 0.7154, 1.3908, 0.4606, 0.3895, 1.3908, 1.1351, 0.3895, 1.3908, 1.1351, 0.3875, 1.4256, 1.1133, 0.6978, 1.4256, 0.4512, -0.4294, 1.3908, 1.0851, 0.3895, 1.3908, 1.1351, 0.3875, 1.3561, 1.1133, 0.3875, 1.3561, 1.1133, -0.4258, 1.3561, 1.0793, -0.4294, 1.3908, 1.0851, -0.5388, 1.3908, 0.752, -0.5303, 1.3561, 0.7378, -0.6397, 1.3561, 0.3092, -0.6397, 1.3561, 0.3092, -0.6679, 1.3908, 0.3002, -0.5388, 1.3908, 0.752, 0.7154, 1.3908, 0.4606, 0.6978, 1.3561, 0.4512, 0.3875, 1.3561, 1.1133, 0.3875, 1.3561, 1.1133, 0.3895, 1.3908, 1.1351, 0.7154, 1.3908, 0.4606, -0.4258, 1.4256, 1.0793, -0.4294, 1.3908, 1.0851, -0.5388, 1.3908, 0.752, -0.5388, 1.3908, 0.752, -0.5303, 1.4256, 0.7378, -0.4258, 1.4256, 1.0793, -0.4294, 1.3908, 1.0851, -0.4258, 1.3561, 1.0793, -0.5303, 1.3561, 0.7378, -0.5303, 1.3561, 0.7378, -0.5388, 1.3908, 0.752, -0.4294, 1.3908, 1.0851, -0.5303, 1.3561, 0.7378, -0.5417, 0, 0.738, -0.6512, 0, 0.3088, -0.6512, 0, 0.3088, -0.6397, 1.3561, 0.3092, -0.5303, 1.3561, 0.7378, -0.5417, 0, 0.738, -0.437, 0, 1.0799, 0.3773, 0, 1.114, 0.3773, 0, 1.114, 0.6794, 0, 0.3697, -0.5417, 0, 0.738, 0.6794, 0, 0.3697, -0.6512, 0, 0.3088, -0.5417, 0, 0.738, 0.6794, 0, 0.3697, 0.0481, 0, -0.1286, -0.6512, 0, 0.3088, -0.4258, 1.3561, 1.0793, -0.437, 0, 1.0799, -0.5417, 0, 0.738, -0.5417, 0, 0.738, -0.5303, 1.3561, 0.7378, -0.4258, 1.3561, 1.0793, 0.0588, 1.3561, -0.1276, 0.0481, 0, -0.1286, 0.6794, 0, 0.3697, 0.6794, 0, 0.3697, 0.6978, 1.3561, 0.4512, 0.0588, 1.3561, -0.1276, 0.6978, 1.3561, 0.4512, 0.6794, 0, 0.3697, 0.3773, 0, 1.114, 0.3773, 0, 1.114, 0.3875, 1.3561, 1.1133, 0.6978, 1.3561, 0.4512, -0.6512, 0, 0.3088, 0.0481, 0, -0.1286, 0.0588, 1.3561, -0.1276, 0.0588, 1.3561, -0.1276, -0.6397, 1.3561, 0.3092, -0.6512, 0, 0.3088, -0.4258, 1.3561, 1.0793, 0.3875, 1.3561, 1.1133, 0.3773, 0, 1.114, 0.3773, 0, 1.114, -0.437, 0, 1.0799, -0.4258, 1.3561, 1.0793)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1q0m7"]
+resource_name = "colormap"
+cull_mode = 2
+albedo_texture = ExtResource("4_xcbiv")
+texture_filter = 2
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ecwq0"]
+_surfaces = [{
+"aabb": AABB(-0.5, -3.60956e-16, 0.35, 1, 0.4, 0.14),
+"format": 34896613377,
+"index_count": 144,
+"index_data": PackedByteArray("AgAAAAEAAQADAAIAAgADAAQABAAFAAIABgAAAAIAAgAFAAYABAAHAAYABgAFAAQABAADAAEAAQAHAAQABgAHAAEAAQAAAAYACgAIAAkACQALAAoACgALAAwADAANAAoADgAIAAoACgANAA4ADAAPAA4ADgANAAwADAALAAkACQAPAAwADgAPAAkACQAIAA4AEgAQABEAEQATABIAFAATABEAEQAVABQAFAAVABYAFgAXABQAFgAVABEAEQAQABYAEgATABQAFAAXABIAFgAQABIAEgAXABYAGgAYABkAGQAbABoAHAAYABoAGgAdABwAGgAbAB4AHgAdABoAHgAbABkAGQAfAB4AHAAfABkAGQAYABwAHgAfABwAHAAdAB4A"),
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 32,
+"vertex_data": PackedByteArray("MvMAANq2AAAy8wAAAAAAAJjZAADatgAAmNkAAAAAAACY2f//AAAAAJjZ///atgAAMvP//9q2AAAy8///AAAAAGYmAADatgAAZiYAAAAAAADMDAAA2rYAAMwMAAAAAAAAzAz//wAAAADMDP//2rYAAGYm///atgAAZib//wAAAAD////f2rYAAP///5/atgAA////3///AAD///+f//8AAAAA/5///wAAAAD/n9q2AAAAAP/f2rYAAAAA/9///wAAAAD/P9q2AAD///8/2rYAAAAA/3/atgAA////f9q2AAAAAP8///8AAAAA/3///wAA////f///AAD///8///8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_jqpp1"]
+resource_name = "fence-straight_fence-straight"
+_surfaces = [{
+"aabb": AABB(-0.5, -3.60956e-16, 0.35, 1, 0.4, 0.14),
+"attribute_data": PackedByteArray("/7eY+f+3mPn/t5j5/7eY+f+3mPn/t2XG/7eY+f+3Zcb/t5j5/7eY+f+3Zcb/t2XG/7dlxv+3Zcb/t2XG/7dlxv+3mPn/t5j5/7dlxv+3Zcb/t2XG/7eY+f+3Zcb/t5j5/7eY+f+3mPn/t5j5/7eY+f+3mPn/t2XG/7eY+f+3Zcb/t5j5/7eY+f+3Zcb/t2XG/7dlxv+3Zcb/t2XG/7dlxv+3mPn/t5j5/7dlxv+3Zcb/t2XG/7eY+f+3Zcb/t5j5/9cy0//Xb93/1zLT/9dv3f/Xb93/12/d/9dv3f/Xb93/12/d/9cy0//Xb93/1zLT/9dv3f/Xb93/1zLT/9cy0//Xb93/12/d/9cy0//XMtP/1zLT/9cy0//XMtP/1zLT/9fL7P/Xy+z/147i/9eO4v/Xy+z/147i/9fL7P/XjuL/147i/9eO4v/XjuL/147i/9eO4v/Xy+z/147i/9fL7P/Xy+z/18vs/9fL7P/Xy+z/18vs/9fL7P/XjuL/147i"),
+"format": 34896613399,
+"index_count": 144,
+"index_data": PackedByteArray("AgAAAAEAAQADAAIABgAEAAUABQAHAAYACgAIAAkACQALAAoADgAMAA0ADQAPAA4AEgAQABEAEQATABIAFgAUABUAFQAXABYAGgAYABkAGQAbABoAHgAcAB0AHQAfAB4AIgAgACEAIQAjACIAJgAkACUAJQAnACYAKgAoACkAKQArACoALgAsAC0ALQAvAC4AMgAwADEAMQAzADIANgA0ADUANQA3ADYAOgA4ADkAOQA7ADoAPgA8AD0APQA/AD4AQgBAAEEAQQBDAEIARgBEAEUARQBHAEYASgBIAEkASQBLAEoATgBMAE0ATQBPAE4AUgBQAFEAUQBTAFIAVgBUAFUAVQBXAFYAWgBYAFkAWQBbAFoAXgBcAF0AXQBfAF4A"),
+"material": SubResource("StandardMaterial3D_1q0m7"),
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 96,
+"vertex_data": PackedByteArray("MvMAANq2/78y8wAAAAD/v5jZAADatv+/mNkAAAAA/7+Y2QAAAAD/v5jZ//8AAP+/mNkAANq2/7+Y2f//2rb/vzLzAADatgCAmNkAANq2AIAy8///2rYAgJjZ///atgCAMvP//wAA//8y8///2rb//5jZ//8AAP//mNn//9q2//+Y2QAAAAD//zLzAAAAAP//mNn//wAA//8y8///AAD//zLz//8AAP+/MvMAAAAA/78y8///2rb/vzLzAADatv+/ZiYAANq2/79mJgAAAAD/v8wMAADatv+/zAwAAAAA/7/MDAAAAAD/v8wM//8AAP+/zAwAANq2/7/MDP//2rb/v2YmAADatgCAzAwAANq2AIBmJv//2rYAgMwM///atgCAZib//wAA//9mJv//2rb//8wM//8AAP//zAz//9q2///MDAAAAAD//2YmAAAAAP//zAz//wAA//9mJv//AAD//2Ym//8AAP+/ZiYAAAAA/79mJv//2rb/v2YmAADatv+/////39q2/7////+f2rb/v////9////+/////n////7////+f////v////5/atv+/AAD/n////78AAP+f2rb/vwAA/5/atv+/AAD/39q2/78AAP+f////vwAA/9////+/AAD/n9q2//////+f2rb//wAA/9/atv//////39q2//////+f//8AgAAA/5///wCA////3///AIAAAP/f//8AgP///9/atv//////3/////8AAP/f2rb//wAA/9//////AAD/P9q2//////8/2rb//wAA/3/atv//////f9q2//8AAP8/2rb/vwAA/3/atv+/AAD/P////78AAP9/////v////3/atv//////f/////8AAP9/2rb//wAA/3//////////f9q2/7////8/2rb/v////3////+/////P////7////8/////v////z/atv+/AAD/P////78AAP8/2rb/v////z///wCAAAD/P///AID///9///8AgAAA/3///wCAAAD/fwAA/38AAP9/AAD/f/9/////f////3////9/////f////3////9/////f////3//v/9//7//f/+//3//v/9/////f////3////9/////fwAA/38AAP9/AAD/fwAAAAD/fwAA/38AAP9/AAD/f/9/////f////3////9/////f////3////9/////f////3//v/9//7//f/+//3//v/9/////f////3////9/////fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAAAA/38AAP9/AAD/fwAA/3//f////3////9/////f////3////9/////f////3////9/////f////3////9/////f/+//3//v/9//7//f/+//3////9/////f////3////9/////f////3////9/////f/+//3//v/9//7//f/+//38AAP9/AAD/fwAA/38AAAAA/38AAP9/AAD/fwAA/3//f////3////9/////f///")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_ecwq0")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_4ef3n"]
+data = PackedVector3Array(0.35, 0, 0.45, 0.45, 0, 0.45, 0.45, 0, 0.35, 0.45, 0, 0.35, 0.35, 0, 0.35, 0.35, 0, 0.45, 0.35, 0, 0.45, 0.35, 0, 0.35, 0.35, 0.4, 0.35, 0.35, 0.4, 0.35, 0.35, 0.4, 0.45, 0.35, 0, 0.45, 0.45, 0.4, 0.45, 0.45, 0, 0.45, 0.35, 0, 0.45, 0.35, 0, 0.45, 0.35, 0.4, 0.45, 0.45, 0.4, 0.45, 0.35, 0.4, 0.35, 0.45, 0.4, 0.35, 0.45, 0.4, 0.45, 0.45, 0.4, 0.45, 0.35, 0.4, 0.45, 0.35, 0.4, 0.35, 0.35, 0.4, 0.35, 0.35, 0, 0.35, 0.45, 0, 0.35, 0.45, 0, 0.35, 0.45, 0.4, 0.35, 0.35, 0.4, 0.35, 0.45, 0.4, 0.45, 0.45, 0.4, 0.35, 0.45, 0, 0.35, 0.45, 0, 0.35, 0.45, 0, 0.45, 0.45, 0.4, 0.45, -0.45, 0, 0.45, -0.35, 0, 0.45, -0.35, 0, 0.35, -0.35, 0, 0.35, -0.45, 0, 0.35, -0.45, 0, 0.45, -0.45, 0, 0.45, -0.45, 0, 0.35, -0.45, 0.4, 0.35, -0.45, 0.4, 0.35, -0.45, 0.4, 0.45, -0.45, 0, 0.45, -0.35, 0.4, 0.45, -0.35, 0, 0.45, -0.45, 0, 0.45, -0.45, 0, 0.45, -0.45, 0.4, 0.45, -0.35, 0.4, 0.45, -0.45, 0.4, 0.35, -0.35, 0.4, 0.35, -0.35, 0.4, 0.45, -0.35, 0.4, 0.45, -0.45, 0.4, 0.45, -0.45, 0.4, 0.35, -0.45, 0.4, 0.35, -0.45, 0, 0.35, -0.35, 0, 0.35, -0.35, 0, 0.35, -0.35, 0.4, 0.35, -0.45, 0.4, 0.35, -0.35, 0.4, 0.45, -0.35, 0.4, 0.35, -0.35, 0, 0.35, -0.35, 0, 0.35, -0.35, 0, 0.45, -0.35, 0.4, 0.45, 0.5, 0.35, 0.49, 0.5, 0.35, 0.45, 0.5, 0.25, 0.45, 0.5, 0.25, 0.45, 0.5, 0.25, 0.49, 0.5, 0.35, 0.49, -0.5, 0.25, 0.49, 0.5, 0.25, 0.49, 0.5, 0.25, 0.45, 0.5, 0.25, 0.45, -0.5, 0.25, 0.45, -0.5, 0.25, 0.49, -0.5, 0.25, 0.49, -0.5, 0.25, 0.45, -0.5, 0.35, 0.45, -0.5, 0.35, 0.45, -0.5, 0.35, 0.49, -0.5, 0.25, 0.49, -0.5, 0.35, 0.45, -0.5, 0.25, 0.45, 0.5, 0.25, 0.45, 0.5, 0.25, 0.45, 0.5, 0.35, 0.45, -0.5, 0.35, 0.45, 0.5, 0.35, 0.49, 0.5, 0.25, 0.49, -0.5, 0.25, 0.49, -0.5, 0.25, 0.49, -0.5, 0.35, 0.49, 0.5, 0.35, 0.49, -0.5, 0.35, 0.45, 0.5, 0.35, 0.45, 0.5, 0.35, 0.49, 0.5, 0.35, 0.49, -0.5, 0.35, 0.49, -0.5, 0.35, 0.45, -0.5, 0.2, 0.45, -0.5, 0.1, 0.45, 0.5, 0.1, 0.45, 0.5, 0.1, 0.45, 0.5, 0.2, 0.45, -0.5, 0.2, 0.45, -0.5, 0.1, 0.49, -0.5, 0.1, 0.45, -0.5, 0.2, 0.45, -0.5, 0.2, 0.45, -0.5, 0.2, 0.49, -0.5, 0.1, 0.49, -0.5, 0.2, 0.45, 0.5, 0.2, 0.45, 0.5, 0.2, 0.49, 0.5, 0.2, 0.49, -0.5, 0.2, 0.49, -0.5, 0.2, 0.45, 0.5, 0.2, 0.49, 0.5, 0.2, 0.45, 0.5, 0.1, 0.45, 0.5, 0.1, 0.45, 0.5, 0.1, 0.49, 0.5, 0.2, 0.49, -0.5, 0.1, 0.49, 0.5, 0.1, 0.49, 0.5, 0.1, 0.45, 0.5, 0.1, 0.45, -0.5, 0.1, 0.45, -0.5, 0.1, 0.49, 0.5, 0.2, 0.49, 0.5, 0.1, 0.49, -0.5, 0.1, 0.49, -0.5, 0.1, 0.49, -0.5, 0.2, 0.49, 0.5, 0.2, 0.49)
+
+[node name="stage2_level3_mountain" type="Node3D"]
+
+[node name="level3_mountain2" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.14229, 0.354694, 8.15218)
+
+[node name="snow-block1" type="MeshInstance3D" parent="level3_mountain2"]
+transform = Transform3D(1.87973, 0, -7.74412, 0, 2.96155, 0, 5.72768, 0, 2.5415, -29.9148, 3.23865, 13.893)
+mesh = SubResource("ArrayMesh_ct5km")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/snow-block1"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/snow-block1/StaticBody3D"]
+transform = Transform3D(5.76894, 0, 5.96046e-08, 0, 3.4277, 0, 1.19209e-07, 0, 2.31269, 0, 0, 0)
+shape = SubResource("BoxShape3D_vcpqj")
+
+[node name="snow-block2" type="MeshInstance3D" parent="level3_mountain2"]
+transform = Transform3D(-4.83047, 0, -4.87607, 0, 7.25149, 0, 3.60643, 0, -6.53104, -17.5132, 8.43948, -20.3414)
+mesh = SubResource("ArrayMesh_ct5km")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/snow-block2"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/snow-block2/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_leaq1")
+
+[node name="snow-block3" type="MeshInstance3D" parent="level3_mountain2"]
+transform = Transform3D(-5.0189, 0, 4.5148, 0, 12.2459, 0, -3.33922, 0, -6.7858, 17.6416, 14.5094, -20.2927)
+mesh = SubResource("ArrayMesh_ct5km")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/snow-block3"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/snow-block3/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_leaq1")
+
+[node name="snow-block4" type="MeshInstance3D" parent="level3_mountain2"]
+transform = Transform3D(2.10768, 0, 7.63609, 0, 18.6459, 0, -5.64778, 0, 2.8497, 29.2369, 22.5428, 12.6115)
+mesh = SubResource("ArrayMesh_ct5km")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/snow-block4"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/snow-block4/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_leaq1")
+
+[node name="snow-block5" type="MeshInstance3D" parent="level3_mountain2"]
+transform = Transform3D(6.0282, 0, -0.0308678, 0, 27.4961, 0, 0.0228304, 0, 8.15044, 1.53696, 33.6027, 34.0687)
+mesh = SubResource("ArrayMesh_ct5km")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/snow-block5"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/snow-block5/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_leaq1")
+
+[node name="pent" type="MeshInstance3D" parent="level3_mountain2"]
+transform = Transform3D(38.5121, 0, 3.73136, 0, 66.6787, 0, -3.73136, 0, 38.5121, -2.62822, -0.131007, -16.8381)
+mesh = SubResource("ArrayMesh_iyei0")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/pent"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/pent/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_xc57q")
+
+[node name="fence1" type="Node3D" parent="level3_mountain2"]
+
+[node name="fence-straight" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -35.9717, 7.91581, 26.9486)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight13" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -31.2653, 7.91581, 29.4361)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight13"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight13/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight14" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -19.7593, 7.91581, 25.9495)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight14"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight14/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight15" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -23.3386, 7.91581, 27.0341)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight15"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight15/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight2" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -37.1116, 7.91581, 23.3565)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight2"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight3" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -38.2447, 7.91581, 19.7859)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight3"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight4" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -39.3828, 7.91581, 16.1998)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight4"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight4/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight5" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -40.5201, 7.91581, 12.6162)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight5"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight5/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight6" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -41.6571, 7.91581, 9.0333)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight6"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight6/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight16" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -39.2482, 7.91581, 4.26646)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight16"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight16/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight17" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -28.0223, 7.91581, 0.488986)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight17"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight17/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight18" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -35.6743, 7.91581, 3.06386)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight18"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight18/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight7" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -17.2146, 7.91581, 21.3663)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight7"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight7/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight8" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -18.3545, 7.91581, 17.7743)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight8"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight8/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight9" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -19.4877, 7.91581, 14.2037)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight9"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight9/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight10" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -20.6257, 7.91581, 10.6176)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight10"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight10/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight11" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -21.763, 7.91581, 7.03399)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight11"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight11/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight12" type="MeshInstance3D" parent="level3_mountain2/fence1"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -22.9001, 7.91581, 3.45107)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence1/fence-straight12"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence1/fence-straight12/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence2" type="Node3D" parent="level3_mountain2"]
+transform = Transform3D(0.329064, 0, -0.944308, 0, 1, 0, 0.944308, 0, 0.329064, 5.36953, 12.058, 3.03748)
+
+[node name="fence-straight" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -35.9717, 7.91581, 26.9486)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight13" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -31.2653, 7.91581, 29.4361)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight13"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight13/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight14" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -19.7593, 7.91581, 25.9495)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight14"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight14/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight15" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -23.3386, 7.91581, 27.0341)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight15"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight15/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight2" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -37.1116, 7.91581, 23.3565)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight2"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight3" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -38.2447, 7.91581, 19.7859)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight3"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight4" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -39.3828, 7.91581, 16.1998)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight4"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight4/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight5" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -40.5201, 7.91581, 12.6162)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight5"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight5/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight6" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -41.6571, 7.91581, 9.0333)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight6"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight6/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight16" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -39.2482, 7.91581, 4.26646)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight16"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight16/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight17" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -28.0223, 7.91581, 0.488986)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight17"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight17/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight18" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -35.6743, 7.91581, 3.06386)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight18"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight18/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight7" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -17.2146, 7.91581, 21.3663)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight7"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight7/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight8" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -18.3545, 7.91581, 17.7743)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight8"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight8/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight9" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -19.4877, 7.91581, 14.2037)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight9"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight9/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight10" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -20.6257, 7.91581, 10.6176)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight10"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight10/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight11" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -21.763, 7.91581, 7.03399)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight11"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight11/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight12" type="MeshInstance3D" parent="level3_mountain2/fence2"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -22.9001, 7.91581, 3.45107)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence2/fence-straight12"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence2/fence-straight12/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence3" type="Node3D" parent="level3_mountain2"]
+transform = Transform3D(-0.779983, 0, -0.625801, 0, 1, 0, 0.625801, 0, -0.779983, 3.66286, 26.0126, 8.98918)
+
+[node name="fence-straight" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -35.9717, 7.91581, 26.9486)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight13" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -31.2653, 7.91581, 29.4361)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight13"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight13/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight14" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -19.7593, 7.91581, 25.9495)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight14"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight14/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight15" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -23.3386, 7.91581, 27.0341)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight15"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight15/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight2" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -37.1116, 7.91581, 23.3565)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight2"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight3" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -38.2447, 7.91581, 19.7859)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight3"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight4" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -39.3828, 7.91581, 16.1998)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight4"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight4/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight5" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -40.5201, 7.91581, 12.6162)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight5"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight5/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight6" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -41.6571, 7.91581, 9.0333)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight6"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight6/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight16" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -39.2482, 7.91581, 4.26646)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight16"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight16/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight17" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -28.0223, 7.91581, 0.488986)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight17"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight17/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight18" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -35.6743, 7.91581, 3.06386)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight18"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight18/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight7" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -17.2146, 7.91581, 21.3663)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight7"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight7/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight8" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -18.3545, 7.91581, 17.7743)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight8"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight8/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight9" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -19.4877, 7.91581, 14.2037)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight9"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight9/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight10" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -20.6257, 7.91581, 10.6176)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight10"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight10/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight11" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -21.763, 7.91581, 7.03399)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight11"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight11/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight12" type="MeshInstance3D" parent="level3_mountain2/fence3"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -22.9001, 7.91581, 3.45107)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence3/fence-straight12"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence3/fence-straight12/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence4" type="Node3D" parent="level3_mountain2"]
+transform = Transform3D(-0.78103, 0, 0.624493, 0, 1, 0, -0.624493, 0, -0.78103, -3.05629, 44.2587, 5.34466)
+
+[node name="fence-straight" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -35.9717, 7.91581, 26.9486)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight13" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -31.2653, 7.91581, 29.4361)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight13"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight13/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight14" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -19.7593, 7.91581, 25.9495)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight14"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight14/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight15" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -23.3386, 7.91581, 27.0341)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight15"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight15/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight2" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -37.1116, 7.91581, 23.3565)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight2"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight3" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -38.2447, 7.91581, 19.7859)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight3"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight4" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -39.3828, 7.91581, 16.1998)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight4"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight4/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight5" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -40.5201, 7.91581, 12.6162)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight5"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight5/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight6" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -41.6571, 7.91581, 9.0333)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight6"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight6/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight16" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -39.2482, 7.91581, 4.26646)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight16"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight16/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight17" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -28.0223, 7.91581, 0.488986)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight17"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight17/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight18" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -35.6743, 7.91581, 3.06386)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight18"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight18/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight7" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -17.2146, 7.91581, 21.3663)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight7"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight7/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight8" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -18.3545, 7.91581, 17.7743)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight8"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight8/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight9" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -19.4877, 7.91581, 14.2037)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight9"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight9/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight10" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -20.6257, 7.91581, 10.6176)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight10"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight10/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight11" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -21.763, 7.91581, 7.03399)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight11"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight11/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight12" type="MeshInstance3D" parent="level3_mountain2/fence4"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -22.9001, 7.91581, 3.45107)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence4/fence-straight12"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence4/fence-straight12/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence5" type="Node3D" parent="level3_mountain2"]
+transform = Transform3D(0.306493, 0, 0.951873, 0, 1, 0, -0.951873, 0, 0.306493, -2.14568, 69.2536, 1.61266)
+
+[node name="fence-straight" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -35.9717, 7.91581, 26.9486)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight13" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -31.2653, 7.91581, 29.4361)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight13"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight13/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight14" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -19.7593, 7.91581, 25.9495)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight14"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight14/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight15" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(-4.4962, 0, -1.36245, 0, 3.48282, 0, 1.36245, 0, -4.4962, -23.3386, 7.91581, 27.0341)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight15"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight15/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight2" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -37.1116, 7.91581, 23.3565)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight2"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight2/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight3" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -38.2447, 7.91581, 19.7859)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight3"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight3/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight4" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -39.3828, 7.91581, 16.1998)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight4"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight4/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight5" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -40.5201, 7.91581, 12.6162)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight5"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight5/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight6" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(-1.42111, 0, 4.478, 0, 3.48282, 0, -4.478, 0, -1.42111, -41.6571, 7.91581, 9.0333)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight6"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight6/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight16" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -39.2482, 7.91581, 4.26646)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight16"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight16/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight17" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -28.0223, 7.91581, 0.488986)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight17"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight17/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight18" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(4.45275, 0, 1.49834, 0, 3.48282, 0, -1.49834, 0, 4.45275, -35.6743, 7.91581, 3.06386)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight18"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight18/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight7" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -17.2146, 7.91581, 21.3663)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight7"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight7/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight8" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -18.3545, 7.91581, 17.7743)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight8"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight8/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight9" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -19.4877, 7.91581, 14.2037)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight9"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight9/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight10" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -20.6257, 7.91581, 10.6176)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight10"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight10/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight11" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -21.763, 7.91581, 7.03399)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight11"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight11/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")
+
+[node name="fence-straight12" type="MeshInstance3D" parent="level3_mountain2/fence5"]
+transform = Transform3D(1.41587, 0, -4.47966, 0, 3.48282, 0, 4.47966, 0, 1.41587, -22.9001, 7.91581, 3.45107)
+mesh = SubResource("ArrayMesh_jqpp1")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level3_mountain2/fence5/fence-straight12"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level3_mountain2/fence5/fence-straight12/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_4ef3n")

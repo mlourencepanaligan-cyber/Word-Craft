@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://crxqyr1lg6yay"
+path="res://.godot/imported/tileLow_teamYellow.obj-17637fb17beea36a2122c666e666be29.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tileLow_teamYellow.obj-17637fb17beea36a2122c666e666be29.mesh"]
+
+source_file="res://assets/Models/player/KayKit Mini-Game Variety Pack 1.2/Models/obj/tileLow_teamYellow.obj"
+dest_files=["res://.godot/imported/tileLow_teamYellow.obj-17637fb17beea36a2122c666e666be29.mesh", "res://.godot/imported/tileLow_teamYellow.obj-17637fb17beea36a2122c666e666be29.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bwiu5ufx1pxas"
+path="res://.godot/imported/swiperDouble_teamYellow.obj-9bb12110198155f153205f0b06130d70.mesh"
+
+[deps]
+
+files=["res://.godot/imported/swiperDouble_teamYellow.obj-9bb12110198155f153205f0b06130d70.mesh"]
+
+source_file="res://assets/Models/player/KayKit Mini-Game Variety Pack 1.2/Models/obj/swiperDouble_teamYellow.obj"
+dest_files=["res://.godot/imported/swiperDouble_teamYellow.obj-9bb12110198155f153205f0b06130d70.mesh", "res://.godot/imported/swiperDouble_teamYellow.obj-9bb12110198155f153205f0b06130d70.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

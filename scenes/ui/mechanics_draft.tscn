@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid="uid://d2sqb11x2imm2"]
+
+[ext_resource type="Script" uid="uid://bpd7hpd1vhmpq" path="res://scripts/ui/mechanics_draft.gd" id="1_hq462"]
+[ext_resource type="Texture2D" uid="uid://c34gvaqbvddxy" path="res://assets/Textures/PromptBG.png" id="1_t2w1g"]
+
+[node name="mechanicsDraft" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 189.0
+offset_top = 76.0
+offset_right = 229.0
+offset_bottom = 116.0
+script = ExtResource("1_hq462")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+custom_minimum_size = Vector2(2119, 942)
+layout_mode = 0
+offset_right = 2119.0
+offset_bottom = 942.0
+texture = ExtResource("1_t2w1g")
+patch_margin_left = 6
+patch_margin_top = 6
+patch_margin_right = 6
+patch_margin_bottom = 6

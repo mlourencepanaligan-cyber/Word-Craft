@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3 uid="uid://pdx0dkvhk5cx"]
+
+[ext_resource type="Script" uid="uid://dvvd71st8ce5t" path="res://scripts/ui/inv_ui.gd" id="1_1q02l"]
+[ext_resource type="Texture2D" uid="uid://g4v05hqimwyp" path="res://assets/Textures/invBg.png" id="2_te8wi"]
+[ext_resource type="Texture2D" uid="uid://ccyhxdrp2pq3y" path="res://assets/Textures/exitBtn.png" id="3_op186"]
+
+[node name="Inv_UI" type="Control"]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 3
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.8, 0.8)
+script = ExtResource("1_1q02l")
+
+[node name="invBG" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 300.0
+offset_top = 120.0
+offset_right = 2220.0
+offset_bottom = 1200.0
+texture = ExtResource("2_te8wi")
+
+[node name="exitBtn" type="TouchScreenButton" parent="invBG"]
+position = Vector2(1780, 10)
+scale = Vector2(0.1, 0.100526)
+texture_normal = ExtResource("3_op186")
+
+[connection signal="pressed" from="invBG/exitBtn" to="." method="_on_exit_btn_pressed"]

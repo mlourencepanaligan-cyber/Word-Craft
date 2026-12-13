@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://bppne0f2n6a86"]
+
+[ext_resource type="Texture2D" uid="uid://cs4q3t4q7snvb" path="res://assets/Textures/WordCont.png" id="1_rmlsm"]
+[ext_resource type="Script" uid="uid://hbw0grmwqob5" path="res://scripts/ui/inv_ui_slot.gd" id="1_s3ppo"]
+
+[node name="inv_UI_slot" type="Panel"]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(401, 150)
+offset_right = 401.0
+offset_bottom = 150.0
+script = ExtResource("1_s3ppo")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-1, 0)
+scale = Vector2(0.208854, 0.137963)
+texture = ExtResource("1_rmlsm")
+centered = false
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+custom_minimum_size = Vector2(403, 149)
+layout_mode = 0
+offset_right = 403.0
+offset_bottom = 149.0
+
+[node name="Panel" type="Panel" parent="CenterContainer"]
+layout_mode = 2
+
+[node name="item_display" type="Sprite2D" parent="CenterContainer/Panel"]

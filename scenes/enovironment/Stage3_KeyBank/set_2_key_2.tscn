@@ -1,0 +1,48 @@
+[gd_scene load_steps=8 format=3 uid="uid://bc08o5lsy2ktq"]
+
+[ext_resource type="Texture2D" uid="uid://drk46pes52whg" path="res://assets/Textures/particle.png" id="1_xu825"]
+[ext_resource type="PackedScene" uid="uid://b336fcfkb7xpa" path="res://resources/Stage3_resources/set2_key/Synonym POLITE.glb" id="2_6qe6f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8b42g"]
+size = Vector3(0.0849304, 0.255829, 0.723938)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o5xps"]
+transparency = 1
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_xu825")
+billboard_mode = 1
+billboard_keep_scale = true
+proximity_fade_enabled = true
+
+[sub_resource type="QuadMesh" id="QuadMesh_xmuc7"]
+material = SubResource("StandardMaterial3D_o5xps")
+
+[sub_resource type="Curve" id="Curve_2dvoi"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.495025, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_fn7ml"]
+colors = PackedColorArray(0.996078, 0.909804, 0.352941, 1, 1, 1, 1, 1)
+
+[node name="set_2_key_2" type="Area3D"]
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(-7.22095e-08, 0, 1.65196, 0, 1.65196, 0, -1.65196, 0, -7.22095e-08, 0, 0, 0)
+shape = SubResource("BoxShape3D_8b42g")
+
+[node name="Sparkles" type="CPUParticles3D" parent="CollisionShape3D2"]
+transform = Transform3D(-2.64603e-08, 0, -0.605342, 0, 0.605342, 0, 0.605342, 0, -2.64603e-08, 0, -0.13578, 0)
+amount = 20
+mesh = SubResource("QuadMesh_xmuc7")
+spread = 180.0
+gravity = Vector3(0, 0, 0)
+initial_velocity_max = 1.0
+damping_min = 0.5
+damping_max = 44.162
+scale_amount_min = 0.1
+scale_amount_max = 0.5
+scale_amount_curve = SubResource("Curve_2dvoi")
+color_ramp = SubResource("Gradient_fn7ml")
+
+[node name="Synonym POLITE" parent="." instance=ExtResource("2_6qe6f")]
+transform = Transform3D(0.0741546, 0, 0, 0, 0.0741546, 0, 0, 0, 0.0741546, 0, 0, 0)

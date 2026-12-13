@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://biqoddrixsaal"
+path="res://.godot/imported/tileLow_forest.obj-8dc025528f0d35bdc4c3a2fcac264a3d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tileLow_forest.obj-8dc025528f0d35bdc4c3a2fcac264a3d.mesh"]
+
+source_file="res://assets/Models/player/KayKit Mini-Game Variety Pack 1.2/Models/obj/tileLow_forest.obj"
+dest_files=["res://.godot/imported/tileLow_forest.obj-8dc025528f0d35bdc4c3a2fcac264a3d.mesh", "res://.godot/imported/tileLow_forest.obj-8dc025528f0d35bdc4c3a2fcac264a3d.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

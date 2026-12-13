@@ -1,0 +1,196 @@
+[gd_scene load_steps=14 format=3 uid="uid://c0fqe1udv3wk5"]
+
+[ext_resource type="Texture2D" uid="uid://c20l5jyynnswg" path="res://assets/Textures/bg.png" id="1_3h8yb"]
+[ext_resource type="Script" path="res://scripts/ui/user_name_script.gd" id="1_k1f1e"]
+[ext_resource type="FontFile" uid="uid://d1754pjycomon" path="res://resources/Main_menu_latest/fonts/BalooBhaijaan-Regular.ttf" id="2_pjic0"]
+[ext_resource type="Texture2D" uid="uid://drkb2elmvo4lg" path="res://assets/Textures/back.png" id="3_dcjee"]
+[ext_resource type="Script" path="res://scripts/ui/settings_script.gd" id="4_mhsvc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_im7fk"]
+bg_color = Color(0, 0.290196, 0.678431, 0.333333)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="Theme" id="Theme_d355k"]
+LineEdit/colors/font_color = Color(0.875, 0.875, 0.875, 1)
+LineEdit/constants/outline_size = 10
+LineEdit/font_sizes/font_size = 22
+LineEdit/fonts/font = ExtResource("2_pjic0")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f6tep"]
+bg_color = Color(0.877616, 0.877616, 0.877616, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_size = 14
+shadow_offset = Vector2(12.915, 12.915)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bn72v"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_size = 14
+shadow_offset = Vector2(12.915, 12.915)
+
+[sub_resource type="Theme" id="Theme_womcu"]
+Label/colors/font_color = Color(0.781995, 0, 0.166502, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d355k"]
+bg_color = Color(0.901551, 0.808489, 0.04066, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_offset = Vector2(5.57, 6.55)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_womcu"]
+bg_color = Color(0.629323, 0.562665, 0.015681, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_offset = Vector2(5.57, 6.55)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fvvit"]
+bg_color = Color(0.996827, 0.928119, 0.471187, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_offset = Vector2(5.57, 6.55)
+anti_aliasing = false
+
+[node name="UserName" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_k1f1e")
+
+[node name="Bg" type="Sprite2D" parent="."]
+position = Vector2(1225, 539.125)
+scale = Vector2(1.96955, 1.53526)
+texture = ExtResource("1_3h8yb")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -550.0
+offset_top = -307.0
+offset_right = 304.0
+offset_bottom = 51.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.33383, 1.43001)
+theme_override_styles/panel = SubResource("StyleBoxFlat_im7fk")
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 0
+offset_right = 462.0
+offset_bottom = 138.0
+theme_override_constants/outline_size = 13
+theme_override_fonts/font = ExtResource("2_pjic0")
+theme_override_font_sizes/font_size = 53
+text = "Enter Username"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="userName" type="LineEdit" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -321.0
+offset_top = -18.59
+offset_right = 321.0
+offset_bottom = 101.41
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_d355k")
+theme_override_fonts/font = ExtResource("2_pjic0")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/focus = SubResource("StyleBoxFlat_f6tep")
+theme_override_styles/normal = SubResource("StyleBoxFlat_bn72v")
+
+[node name="error_label" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 160.0
+offset_right = 694.0
+offset_bottom = 282.0
+theme = SubResource("Theme_womcu")
+theme_override_constants/outline_size = 13
+theme_override_fonts/font = ExtResource("2_pjic0")
+theme_override_font_sizes/font_size = 53
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 19.0
+offset_right = 172.0
+offset_bottom = 68.0
+scale = Vector2(1.84137, 2.31501)
+texture_normal = ExtResource("3_dcjee")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("4_mhsvc")
+
+[node name="Submit" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -161.0
+offset_top = -289.0
+offset_right = 156.0
+offset_bottom = -187.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/outline_size = 13
+theme_override_fonts/font = ExtResource("2_pjic0")
+theme_override_font_sizes/font_size = 54
+theme_override_styles/focus = SubResource("StyleBoxFlat_d355k")
+theme_override_styles/hover = SubResource("StyleBoxFlat_womcu")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_fvvit")
+theme_override_styles/normal = SubResource("StyleBoxFlat_d355k")
+text = "Submit"
+script = ExtResource("4_mhsvc")
+
+[connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]
+[connection signal="pressed" from="Submit" to="." method="_on_submit_pressed"]

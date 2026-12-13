@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://jg65u6i5af4i"]
+
+[ext_resource type="PackedScene" uid="uid://by576qia2rol0" path="res://scenes/enovironment/Stage1_PortalOFF/portal_off01.tscn" id="1_crp2b"]
+
+[node name="Level2_PortalOFF" type="Node3D"]
+transform = Transform3D(0.712045, -0.181956, -0.0133708, 0.0148775, 0.00421786, 0.734879, -0.181839, -0.712158, 0.00776867, -10.3584, 14.8859, -579.717)
+
+[node name="Portal_off" parent="." instance=ExtResource("1_crp2b")]

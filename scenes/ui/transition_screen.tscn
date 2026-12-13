@@ -1,0 +1,22 @@
+[gd_scene load_steps=2 format=3 uid="uid://dsnv1s6fxp3q5"]
+
+[ext_resource type="Texture2D" uid="uid://bgjyd07dkkwr6" path="res://assets/Textures/WordCraft_logo.png" id="1_6ils6"]
+
+[node name="TransitionScreen" type="CanvasLayer"]
+
+[node name="Background" type="ColorRect" parent="."]
+offset_right = 2472.0
+offset_bottom = 1081.0
+size_flags_vertical = 4
+color = Color(0.269968, 0.330271, 0.442198, 1)
+
+[node name="TransistionImage" type="TextureRect" parent="."]
+offset_left = 721.0
+offset_top = 200.0
+offset_right = 1909.0
+offset_bottom = 813.0
+texture = ExtResource("1_6ils6")
+
+[node name="Label" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0

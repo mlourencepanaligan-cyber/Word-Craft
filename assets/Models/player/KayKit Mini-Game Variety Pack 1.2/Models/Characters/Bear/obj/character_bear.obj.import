@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bq7jv0hocgkcs"
+path="res://.godot/imported/character_bear.obj-940520e1dedae616b623581b2089566f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/character_bear.obj-940520e1dedae616b623581b2089566f.mesh"]
+
+source_file="res://assets/Models/player/KayKit Mini-Game Variety Pack 1.2/Models/Characters/Bear/obj/character_bear.obj"
+dest_files=["res://.godot/imported/character_bear.obj-940520e1dedae616b623581b2089566f.mesh", "res://.godot/imported/character_bear.obj-940520e1dedae616b623581b2089566f.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

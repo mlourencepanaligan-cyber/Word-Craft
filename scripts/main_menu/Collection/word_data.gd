@@ -1,0 +1,123 @@
+extends Node
+
+const SET1_WORDS = {
+	1:  {"type": "regular", "past": "baked", "present": "bake", "future": "will bake"},
+	2:  {"type": "regular", "past": "called", "present": "call", "future": "will call"},
+	3:  {"type": "regular", "past": "drank", "present": "drink", "future": "will drink"},
+	4:  {"type": "irregular", "past": "ate", "present": "eat", "future": "will eat"},
+	5:  {"type": "regular", "past": "cleaned", "present": "clean", "future": "will clean"},
+	6:  {"type": "regular", "past": "counted", "present": "count", "future": "will count"},
+	7:  {"type": "irregular", "past": "began", "present": "begin", "future": "will begin"},
+	8:  {"type": "irregular", "past": "caught", "present": "catch", "future": "will catch"},
+	9:  {"type": "regular", "past": "fixed", "present": "fix", "future": "will fix"},
+	10: {"type": "regular", "past": "borrowed", "present": "borrow", "future": "will borrow"},
+	11: {"type": "irregular", "past": "chose", "present": "choose", "future": "will choose"},
+	12: {"type": "regular", "past": "drove", "present": "drive", "future": "will drive"},
+	13: {"type": "regular", "past": "brushed", "present": "brush", "future": "will brush"},
+	14: {"type": "regular", "past": "climbed", "present": "climb", "future": "will climb"},
+	15: {"type": "irregular", "past": "fell", "present": "fall", "future": "will fall"},
+	16: {"type": "irregular", "past": "blew", "present": "blow", "future": "will blow"},
+	17: {"type": "regular", "past": "closed", "present": "close", "future": "will close"},
+	18: {"type": "regular", "past": "helped", "present": "help", "future": "will help"},
+	19: {"type": "irregular", "past": "broke", "present": "break", "future": "will break"},
+	20: {"type": "irregular", "past": "came", "present": "come", "future": "will come"},
+}
+
+const SET2_WORDS = {
+	1:  {"type": "regular", "past": "watched", "present": "watch", "future": "will watch"},
+	2:  {"type": "irregular", "past": "took", "present": "take", "future": "will take"},
+	3:  {"type": "regular", "past": "visited", "present": "visit", "future": "will visit"},
+	4:  {"type": "irregular", "past": "saw", "present": "see", "future": "will see"},
+	5:  {"type": "regular", "past": "listened", "present": "listen", "future": "will listen"},
+	6:  {"type": "irregular", "past": "wrote", "present": "write", "future": "will write"},
+	7:  {"type": "regular", "past": "shouted", "present": "shout", "future": "will shout"},
+	8:  {"type": "irregular", "past": "swam", "present": "swim", "future": "will swim"},
+	9:  {"type": "regular", "past": "planted", "present": "plant", "future": "will plant"},
+	10: {"type": "irregular", "past": "ran", "present": "run", "future": "will run"},
+	11: {"type": "regular", "past": "played", "present": "play", "future": "will play"},
+	12: {"type": "irregular", "past": "wore", "present": "wear", "future": "will wear"},
+	13: {"type": "regular", "past": "pulled", "present": "pull", "future": "will pull"},
+	14: {"type": "irregular", "past": "spoke", "present": "speak", "future": "will speak"},
+	15: {"type": "regular", "past": "laughed", "present": "laugh", "future": "will laugh"},
+	16: {"type": "irregular", "past": "rode", "present": "ride", "future": "will ride"},
+	17: {"type": "regular", "past": "painted", "present": "paint", "future": "will paint"},
+	18: {"type": "irregular", "past": "went", "present": "go", "future": "will go"},
+	19: {"type": "regular", "past": "started", "present": "start", "future": "will start"},
+	20: {"type": "irregular", "past": "sang", "present": "sing", "future": "will sing"},
+}
+
+# Set 1 - Prefix and Suffix Data (20 affixes)
+const SET1_AFFIXES = {
+	1:  {"prefix": "mis-", "suffix": "-ness"},
+	2:  {"prefix": "pre-", "suffix": "-ing"},
+	3:  {"prefix": "re-", "suffix": "-ed"},
+	4:  {"prefix": "dis-", "suffix": "-er"},
+	5:  {"prefix": "un-", "suffix": "-ful"},
+	6:  {"prefix": "under-", "suffix": "-ment"},
+	7:  {"prefix": "over-", "suffix": "-ish"},
+	8:  {"prefix": "non-", "suffix": "-able"},
+	9:  {"prefix": "im-", "suffix": "-ant"},
+	10: {"prefix": "co-", "suffix": "-age"},
+}
+
+# Set 2 - Prefix and Suffix Data (20 affixes)
+const SET2_AFFIXES = {
+	1:  {"prefix": "dis-", "suffix": "-ion"},
+	2:  {"prefix": "sub-", "suffix": "-ly"},
+	3:  {"prefix": "tri-", "suffix": "-ary"},
+	4:  {"prefix": "uni-", "suffix": "-dom"},
+	5:  {"prefix": "pro-", "suffix": "-ish"},
+	6:  {"prefix": "en-", "suffix": "-ify"},
+	7:  {"prefix": "pan-", "suffix": "-less"},
+	8:  {"prefix": "in-", "suffix": "-al"},
+	9:  {"prefix": "pre-", "suffix": "-ship"},
+	10: {"prefix": "hyper-", "suffix": "-ist"},
+}
+
+# Set 1 - Synonyms and Antonyms (20 word pairs)
+const SET1_SYN_ANT = {
+	1:  {"type": "synonym", "word": "Brave", "pair": "Courageous"},
+	2:  {"type": "synonym", "word": "Ancient", "pair": "Old"},
+	3:  {"type": "synonym", "word": "Calm", "pair": "Peaceful"},
+	4:  {"type": "synonym", "word": "Generous", "pair": "Kind"},
+	5:  {"type": "synonym", "word": "Happy", "pair": "Joyful"},
+	6:  {"type": "synonym", "word": "Honest", "pair": "Truthful"},
+	7:  {"type": "synonym", "word": "Bright", "pair": "Shining"},
+	8:  {"type": "synonym", "word": "Fast", "pair": "Quick"},
+	9:  {"type": "synonym", "word": "Friendly", "pair": "Kind"},
+	10: {"type": "synonym", "word": "Huge", "pair": "Gigantic"},
+	11: {"type": "antonym", "word": "Loud", "pair": "Quiet"},
+	12: {"type": "antonym", "word": "Strong", "pair": "Weak"},
+	13: {"type": "antonym", "word": "Clean", "pair": "Dirty"},
+	14: {"type": "antonym", "word": "Early", "pair": "Late"},
+	15: {"type": "antonym", "word": "Fair", "pair": "Unfair"},
+	16: {"type": "antonym", "word": "Gentle", "pair": "Harsh"},
+	17: {"type": "antonym", "word": "Safe", "pair": "Dangerous"},
+	18: {"type": "antonym", "word": "Light", "pair": "Heavy"},
+	19: {"type": "antonym", "word": "Open", "pair": "Closed"},
+	20: {"type": "antonym", "word": "Success", "pair": "Failure"},
+}
+
+# Set 2 - Synonyms and Antonyms (20 word pairs)
+const SET2_SYN_ANT = {
+	1:  {"type": "synonym", "word": "Interesting", "pair": "Exciting"},
+	2:  {"type": "synonym", "word": "Polite", "pair": "Respectful"},
+	3:  {"type": "synonym", "word": "Smart", "pair": "Clever"},
+	4:  {"type": "synonym", "word": "Creative", "pair": "Imaginative"},
+	5:  {"type": "synonym", "word": "Helpful", "pair": "Supportive"},
+	6:  {"type": "synonym", "word": "Wonderful", "pair": "Amazing"},
+	7:  {"type": "synonym", "word": "Strong", "pair": "Powerful"},
+	8:  {"type": "synonym", "word": "Beautiful", "pair": "Pretty"},
+	9:  {"type": "synonym", "word": "Eager", "pair": "Excited"},
+	10: {"type": "synonym", "word": "Tired", "pair": "Weary"},
+	11: {"type": "antonym", "word": "Loud", "pair": "Quiet"},
+	12: {"type": "antonym", "word": "Strong", "pair": "Weak"},
+	13: {"type": "antonym", "word": "Clean", "pair": "Dirty"},
+	14: {"type": "antonym", "word": "Early", "pair": "Late"},
+	15: {"type": "antonym", "word": "Fair", "pair": "Unfair"},
+	16: {"type": "antonym", "word": "Gentle", "pair": "Harsh"},
+	17: {"type": "antonym", "word": "Safe", "pair": "Dangerous"},
+	18: {"type": "antonym", "word": "Light", "pair": "Heavy"},
+	19: {"type": "antonym", "word": "Open", "pair": "Closed"},
+	20: {"type": "antonym", "word": "Success", "pair": "Failure"},
+}

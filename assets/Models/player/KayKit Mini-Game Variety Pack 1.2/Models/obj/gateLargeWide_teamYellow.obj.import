@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://chxchui241woy"
+path="res://.godot/imported/gateLargeWide_teamYellow.obj-287d8d92fd0b0e8e222af49d65093c82.mesh"
+
+[deps]
+
+files=["res://.godot/imported/gateLargeWide_teamYellow.obj-287d8d92fd0b0e8e222af49d65093c82.mesh"]
+
+source_file="res://assets/Models/player/KayKit Mini-Game Variety Pack 1.2/Models/obj/gateLargeWide_teamYellow.obj"
+dest_files=["res://.godot/imported/gateLargeWide_teamYellow.obj-287d8d92fd0b0e8e222af49d65093c82.mesh", "res://.godot/imported/gateLargeWide_teamYellow.obj-287d8d92fd0b0e8e222af49d65093c82.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://3qicug5gulw7"]
+
+[ext_resource type="PackedScene" uid="uid://bstn60hrkeef1" path="res://resources/Stage3_resources/set1_key/Synonym HUGE.glb" id="1_1ppik"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1e3e4"]
+
+[node name="set1_choices_key20" type="RigidBody3D"]
+mass = 0.2
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(4.27696, 0, 0, 0, 1.39527, 0, 0, 0, 1.32182, 0, 0, 0)
+shape = SubResource("BoxShape3D_1e3e4")
+
+[node name="Synonym HUGE" parent="." instance=ExtResource("1_1ppik")]
+transform = Transform3D(0.261401, 0, 0, 0, 0.261401, 0, 0, 0, 0.261401, 0, 0, 0)

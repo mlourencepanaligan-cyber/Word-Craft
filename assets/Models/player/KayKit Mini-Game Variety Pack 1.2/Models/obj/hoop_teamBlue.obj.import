@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dvmuyaamlb6dm"
+path="res://.godot/imported/hoop_teamBlue.obj-9adbcdfc5528dd8483cc58e5df98e9e6.mesh"
+
+[deps]
+
+files=["res://.godot/imported/hoop_teamBlue.obj-9adbcdfc5528dd8483cc58e5df98e9e6.mesh"]
+
+source_file="res://assets/Models/player/KayKit Mini-Game Variety Pack 1.2/Models/obj/hoop_teamBlue.obj"
+dest_files=["res://.godot/imported/hoop_teamBlue.obj-9adbcdfc5528dd8483cc58e5df98e9e6.mesh", "res://.godot/imported/hoop_teamBlue.obj-9adbcdfc5528dd8483cc58e5df98e9e6.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

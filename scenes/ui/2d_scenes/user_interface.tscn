@@ -1,0 +1,195 @@
+[gd_scene load_steps=10 format=3 uid="uid://dbvo8yg4ycpe1"]
+
+[ext_resource type="Script" path="res://scripts/ui/GameUI.gd" id="1_wpp4o"]
+[ext_resource type="Texture2D" uid="uid://bh3v7ajsckcyk" path="res://assets/Textures/NaomiIcon.png" id="2_ef1gc"]
+[ext_resource type="Texture2D" uid="uid://dd6qxv6cmjxgm" path="res://assets/Textures/lifeContIcon.png" id="3_yjfvt"]
+[ext_resource type="Texture2D" uid="uid://dy08cuhtesdni" path="res://assets/Textures/pointsIcon.png" id="4_rijwa"]
+[ext_resource type="Texture2D" uid="uid://jhfxn3bybyvl" path="res://assets/Textures/wordsIcon.png" id="5_hw2pg"]
+[ext_resource type="FontFile" uid="uid://d1754pjycomon" path="res://resources/Main_menu_latest/fonts/BalooBhaijaan-Regular.ttf" id="6_nvsoh"]
+[ext_resource type="PackedScene" uid="uid://dpulob08bm8fi" path="res://scenes/ui/hearts_container.tscn" id="7_d8411"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_igq7x"]
+font = ExtResource("6_nvsoh")
+font_size = 80
+font_color = Color(0.999798, 0.942388, 0.87585, 1)
+outline_size = 12
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="SystemFont" id="SystemFont_1ixsq"]
+font_names = PackedStringArray("Star Choco")
+multichannel_signed_distance_field = true
+
+[node name="UserInterface" type="CanvasLayer"]
+
+[node name="GameUI" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 922.0
+offset_top = -22.0
+offset_right = 962.0
+offset_bottom = 18.0
+script = ExtResource("1_wpp4o")
+metadata/_edit_use_anchors_ = true
+
+[node name="NoamiIcon" type="TextureRect" parent="GameUI"]
+layout_mode = 0
+offset_left = -895.0
+offset_top = 21.0
+offset_right = -741.0
+offset_bottom = 182.0
+scale = Vector2(1.16036, 1.14427)
+texture = ExtResource("2_ef1gc")
+expand_mode = 1
+
+[node name="lifeCont" type="TextureRect" parent="GameUI"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -735.0
+offset_top = 68.0
+offset_right = -695.0
+offset_bottom = 108.0
+scale = Vector2(0.48, 0.363)
+texture = ExtResource("3_yjfvt")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="pointsCont" type="TextureRect" parent="GameUI"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -892.0
+offset_top = 214.0
+offset_right = -852.0
+offset_bottom = 254.0
+scale = Vector2(0.4, 0.363)
+texture = ExtResource("4_rijwa")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="wordCont" type="TextureRect" parent="GameUI"]
+unique_name_in_owner = true
+show_behind_parent = true
+layout_mode = 0
+offset_left = -892.0
+offset_top = 316.0
+offset_right = -852.0
+offset_bottom = 356.0
+scale = Vector2(0.4, 0.363)
+texture = ExtResource("5_hw2pg")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="timerCont" type="TextureRect" parent="GameUI"]
+unique_name_in_owner = true
+visible = false
+show_behind_parent = true
+layout_mode = 0
+offset_left = -892.0
+offset_top = 316.0
+offset_right = -852.0
+offset_bottom = 356.0
+scale = Vector2(0.4, 0.363)
+texture = ExtResource("3_yjfvt")
+expand_mode = 1
+stretch_mode = 2
+
+[node name="Points" type="Label" parent="GameUI"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.1
+anchor_top = -1.475
+anchor_right = 2.725
+anchor_bottom = -0.85
+offset_left = -701.0
+offset_top = 282.0
+offset_right = -628.0
+offset_bottom = 378.0
+scale = Vector2(0.762229, 0.632631)
+theme_override_colors/font_color = Color(0.996094, 0.710938, 0.261719, 1)
+theme_override_colors/font_outline_color = Color(0.644531, 0.410156, 0.1875, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("6_nvsoh")
+theme_override_font_sizes/font_size = 48
+text = "300
+"
+label_settings = SubResource("LabelSettings_igq7x")
+
+[node name="noWords" type="Label" parent="GameUI"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.1
+anchor_top = -1.475
+anchor_right = 2.725
+anchor_bottom = -0.85
+offset_left = -714.0
+offset_top = 381.0
+offset_right = -641.0
+offset_bottom = 477.0
+scale = Vector2(0.762229, 0.632631)
+theme_override_colors/font_color = Color(0.996094, 0.710938, 0.261719, 1)
+theme_override_colors/font_outline_color = Color(0.644531, 0.410156, 0.1875, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("6_nvsoh")
+theme_override_font_sizes/font_size = 48
+text = "20
+"
+label_settings = SubResource("LabelSettings_igq7x")
+
+[node name="level3_timer" type="Label" parent="GameUI"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.1
+anchor_top = -1.475
+anchor_right = 2.725
+anchor_bottom = -0.85
+offset_left = -908.0
+offset_top = 381.0
+offset_right = -490.0
+offset_bottom = 477.0
+scale = Vector2(0.762229, 0.632631)
+theme_override_colors/font_color = Color(0.996094, 0.710938, 0.261719, 1)
+theme_override_colors/font_outline_color = Color(0.644531, 0.410156, 0.1875, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("6_nvsoh")
+theme_override_font_sizes/font_size = 48
+text = "Timer - 08:00
+"
+label_settings = SubResource("LabelSettings_igq7x")
+
+[node name="crosshair" type="Label" parent="GameUI"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 21.725
+anchor_top = 6.625
+anchor_right = 21.725
+anchor_bottom = 9.1
+offset_left = -583.0
+offset_top = 145.0
+offset_right = -510.0
+offset_bottom = 241.0
+scale = Vector2(0.632488, 0.555225)
+theme_override_colors/font_color = Color(0.996094, 0.710938, 0.261719, 1)
+theme_override_colors/font_outline_color = Color(0.644531, 0.410156, 0.1875, 1)
+theme_override_constants/outline_size = 24
+theme_override_fonts/font = SubResource("SystemFont_1ixsq")
+text = "+
+
+"
+label_settings = SubResource("LabelSettings_igq7x")
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="heartsContainer" parent="." instance=ExtResource("7_d8411")]
+anchors_preset = -1
+anchor_right = 0.044
+anchor_bottom = 0.079
+offset_left = 220.0
+offset_top = 57.0
+offset_right = 111.76
+offset_bottom = -28.32
+scale = Vector2(0.7, 0.7)

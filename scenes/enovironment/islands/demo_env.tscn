@@ -1,0 +1,34 @@
+[gd_scene load_steps=2 format=3 uid="uid://yai2srir4mkv"]
+
+[sub_resource type="Environment" id="Environment_2hi7h"]
+background_mode = 1
+background_color = Color(0.128897, 0.373005, 0.55825, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.461772, 0.621492, 0.724418, 1)
+ambient_light_energy = 1.15
+tonemap_mode = 2
+tonemap_exposure = 0.75
+ssr_enabled = true
+ssao_enabled = true
+ssao_radius = 0.45
+ssao_intensity = 1.0
+ssao_power = 15.0
+ssil_enabled = true
+sdfgi_use_occlusion = true
+glow_enabled = true
+glow_intensity = 2.0
+fog_light_color = Color(0.647059, 0.678431, 0.72549, 1)
+volumetric_fog_temporal_reprojection_enabled = false
+adjustment_enabled = true
+adjustment_brightness = 1.06
+adjustment_contrast = 0.95
+adjustment_saturation = 1.09
+
+[node name="demo_env" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_2hi7h")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.898603, 0.438763, 5.78622e-08, 0.146657, 0.300359, 0.942484, 0.413527, 0.846919, -0.334251, 0.0419054, 32.5167, -40.4001)
+light_energy = 0.7

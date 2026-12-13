@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://lr6fq1jqmwpr"
+path="res://.godot/imported/tileSlopeMediumHigh_desert.obj-c12f074d51bfead9cb0ba6e290e30917.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tileSlopeMediumHigh_desert.obj-c12f074d51bfead9cb0ba6e290e30917.mesh"]
+
+source_file="res://assets/Models/player/KayKit Mini-Game Variety Pack 1.2/Models/obj/tileSlopeMediumHigh_desert.obj"
+dest_files=["res://.godot/imported/tileSlopeMediumHigh_desert.obj-c12f074d51bfead9cb0ba6e290e30917.mesh", "res://.godot/imported/tileSlopeMediumHigh_desert.obj-c12f074d51bfead9cb0ba6e290e30917.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

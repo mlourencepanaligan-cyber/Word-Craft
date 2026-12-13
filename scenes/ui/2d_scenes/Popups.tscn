@@ -1,0 +1,5830 @@
+[gd_scene load_steps=96 format=3 uid="uid://dh77p2vx2roq0"]
+
+[ext_resource type="Script" path="res://scripts/ui/Popups.gd" id="1_widnq"]
+[ext_resource type="Texture2D" uid="uid://d1m23wqj2ocdh" path="res://resources/Stage1_WordBank/Set1/texture_popups/baked.png" id="2_23wa8"]
+[ext_resource type="StyleBox" uid="uid://dp30tw6x36mn3" path="res://resources/Main_menu_latest/descBG_Blue.tres" id="2_e36r0"]
+[ext_resource type="FontFile" uid="uid://d1754pjycomon" path="res://resources/Main_menu_latest/fonts/BalooBhaijaan-Regular.ttf" id="3_5qut1"]
+[ext_resource type="Texture2D" uid="uid://br7f6cqi0hlro" path="res://assets/Textures/exitBtn.png" id="4_vukxh"]
+[ext_resource type="Texture2D" uid="uid://d1rf4q41ppxxy" path="res://resources/Stage1_WordBank/Set1/texture_popups/call.png" id="5_msc57"]
+[ext_resource type="Texture2D" uid="uid://dypdwaso44ck2" path="res://resources/Stage1_WordBank/Set1/texture_popups/will drink.png" id="6_tjojj"]
+[ext_resource type="Texture2D" uid="uid://cqt3dl62cjcga" path="res://resources/Stage1_WordBank/Set1/texture_popups/ate.png" id="7_lupnv"]
+[ext_resource type="Texture2D" uid="uid://c07y4lct3ix68" path="res://resources/Stage1_WordBank/Set1/texture_popups/clean.png" id="8_mp75q"]
+[ext_resource type="Texture2D" uid="uid://c6matflxqsc2s" path="res://resources/Stage1_WordBank/Set1/texture_popups/will count.png" id="9_56k6j"]
+[ext_resource type="Texture2D" uid="uid://c6qfp3lf7sd4b" path="res://resources/Stage2_AffixBank/Set1/texture/mis.png" id="9_oh4th"]
+[ext_resource type="Texture2D" uid="uid://dgngleqdlqqus" path="res://resources/Stage1_WordBank/Set1/texture_popups/began.png" id="10_ak1ew"]
+[ext_resource type="Texture2D" uid="uid://cv0bwabdm7ja3" path="res://resources/Stage2_AffixBank/Set1/texture/BlackBg.png" id="10_lxdgl"]
+[ext_resource type="Texture2D" uid="uid://36dlsepg6nld" path="res://resources/Stage2_AffixBank/Set1/texture/pre.png" id="11_qgoqv"]
+[ext_resource type="Texture2D" uid="uid://dko0xryqwln4w" path="res://resources/Stage1_WordBank/Set1/texture_popups/catch.png" id="11_rbenc"]
+[ext_resource type="Texture2D" uid="uid://dnyudiuao5kpn" path="res://resources/Stage1_WordBank/Set1/texture_popups/will fix.png" id="12_a2clr"]
+[ext_resource type="Texture2D" uid="uid://b2td6lh75i82k" path="res://resources/Stage2_AffixBank/Set1/texture/ness.png" id="12_i160m"]
+[ext_resource type="Texture2D" uid="uid://bcwfc2lusmv0i" path="res://resources/Stage1_WordBank/Set1/texture_popups/borrowed.png" id="13_5khag"]
+[ext_resource type="Texture2D" uid="uid://djj5saldli3tw" path="res://resources/Stage2_AffixBank/Set1/texture/ing.png" id="13_rsvnk"]
+[ext_resource type="Texture2D" uid="uid://cg6iws0eqwuy4" path="res://resources/Stage2_AffixBank/Set1/texture/re.png" id="14_f61pv"]
+[ext_resource type="Texture2D" uid="uid://by568ir3lrnfa" path="res://resources/Stage1_WordBank/Set1/texture_popups/choose.png" id="14_si667"]
+[ext_resource type="Texture2D" uid="uid://crh24gammxgev" path="res://resources/Stage2_AffixBank/Set1/texture/dis.png" id="15_5ihu4"]
+[ext_resource type="Texture2D" uid="uid://bm6m8wgb1r4wg" path="res://resources/Stage1_WordBank/Set1/texture_popups/will drive.png" id="15_x7ian"]
+[ext_resource type="Texture2D" uid="uid://c4w1cgrl1n3pf" path="res://resources/Stage2_AffixBank/Set1/texture/ed.png" id="16_gutn6"]
+[ext_resource type="Texture2D" uid="uid://cmylpw47220e2" path="res://resources/Stage1_WordBank/Set1/texture_popups/brushed.png" id="16_mkbnt"]
+[ext_resource type="Texture2D" uid="uid://njaifuvmmmgh" path="res://resources/Stage1_WordBank/Set1/texture_popups/climb.png" id="17_gn48k"]
+[ext_resource type="Texture2D" uid="uid://c131fbh8kgl58" path="res://resources/Stage2_AffixBank/Set1/texture/er.png" id="17_mucb4"]
+[ext_resource type="Texture2D" uid="uid://bvstcxtmp8i3" path="res://resources/Stage1_WordBank/Set1/texture_popups/will fall.png" id="18_fkoyr"]
+[ext_resource type="Texture2D" uid="uid://lj0o20r2qv6o" path="res://resources/Stage2_AffixBank/Set1/texture/un.png" id="18_n4mr5"]
+[ext_resource type="Texture2D" uid="uid://bchhubjlxlpka" path="res://resources/Stage2_AffixBank/Set1/texture/under.png" id="19_7wei3"]
+[ext_resource type="Texture2D" uid="uid://tqeypkw62gas" path="res://resources/Stage1_WordBank/Set1/texture_popups/blew.png" id="19_646hp"]
+[ext_resource type="Texture2D" uid="uid://v7b8d88sdl6l" path="res://resources/Stage2_AffixBank/Set1/texture/ful.png" id="20_6cwto"]
+[ext_resource type="Texture2D" uid="uid://bo67fibih43qm" path="res://resources/Stage1_WordBank/Set1/texture_popups/close.png" id="20_d7yc6"]
+[ext_resource type="Texture2D" uid="uid://cqa602jf3qu6r" path="res://resources/Stage2_AffixBank/Set1/texture/ment.png" id="21_520u3"]
+[ext_resource type="Texture2D" uid="uid://bx13jmgfnhxny" path="res://resources/Stage1_WordBank/Set1/texture_popups/will help.png" id="21_hebl0"]
+[ext_resource type="Texture2D" uid="uid://6k8lo0c5dnfd" path="res://resources/Stage2_AffixBank/Set1/texture/over.png" id="22_ap1sk"]
+[ext_resource type="Texture2D" uid="uid://wd01flkw3oml" path="res://resources/Stage1_WordBank/Set1/texture_popups/broke.png" id="22_oucyp"]
+[ext_resource type="Texture2D" uid="uid://ba8mnkayjx5t5" path="res://resources/Stage2_AffixBank/Set1/texture/non.png" id="23_1dad2"]
+[ext_resource type="Texture2D" uid="uid://cttpsilylxoo4" path="res://resources/Stage1_WordBank/Set1/texture_popups/come.png" id="23_tkgk6"]
+[ext_resource type="Texture2D" uid="uid://cw3nynewps2gt" path="res://resources/Stage2_AffixBank/Set1/texture/ish.png" id="24_55b4f"]
+[ext_resource type="Script" path="res://scripts/environment/Popups/set_1_word_inventory.gd" id="24_jn80d"]
+[ext_resource type="Texture2D" uid="uid://dftae53milumr" path="res://resources/Stage2_AffixBank/Set1/texture/able.png" id="25_ckind"]
+[ext_resource type="Texture2D" uid="uid://dknw8kbfkbxw8" path="res://resources/Stage2_resources/popup_scroll_-removebg-preview.png" id="25_ehisp"]
+[ext_resource type="Texture2D" uid="uid://iwswpx2svgu1" path="res://resources/Stage1_QuestionBank/q1.png" id="25_uh544"]
+[ext_resource type="Texture2D" uid="uid://ds7a53hm3bqw7" path="res://resources/Stage1_QuestionBank/will eat.png" id="26_2k3bt"]
+[ext_resource type="Texture2D" uid="uid://dk4befhudteq3" path="res://resources/Stage2_AffixBank/Set1/texture/im.png" id="26_nw8u2"]
+[ext_resource type="Texture2D" uid="uid://bhdp8fjdk6enn" path="res://resources/Stage2_AffixBank/Set1/texture/co.png" id="27_5p4pv"]
+[ext_resource type="Texture2D" uid="uid://d0mvkoccqejpt" path="res://resources/Stage1_QuestionBank/eat.png" id="27_i65wn"]
+[ext_resource type="Texture2D" uid="uid://b38w4hpct7pwu" path="res://resources/Stage2_AffixBank/Set1/texture/ant.png" id="28_2ifdi"]
+[ext_resource type="Texture2D" uid="uid://ctm362gmb58bh" path="res://resources/Stage1_QuestionBank/ate.png" id="28_eh0bs"]
+[ext_resource type="Texture2D" uid="uid://c6qhu2hmivrxn" path="res://resources/Stage1_QuestionBank/81.png" id="29_4c7fm"]
+[ext_resource type="Texture2D" uid="uid://b4imm4li5s4kf" path="res://resources/Stage2_AffixBank/Set1/texture/age.png" id="29_xw2fj"]
+[ext_resource type="Texture2D" uid="uid://c1qujmane4wf6" path="res://resources/Stage2_QuestionBank/layer1/set1_questionBank/113.png" id="30_832hc"]
+[ext_resource type="Texture2D" uid="uid://caax2iaa41g0i" path="res://resources/Stage2_AffixBank/Set1/texture/xBTN.png" id="30_ros3i"]
+[ext_resource type="Texture2D" uid="uid://bt8quj7o6fdfh" path="res://resources/Stage1_QuestionBank/q2.png" id="31_sqc42"]
+[ext_resource type="Texture2D" uid="uid://drkr0xranl5ei" path="res://resources/Stage1_QuestionBank/helped.png" id="32_7mp57"]
+[ext_resource type="Texture2D" uid="uid://dlepi8cpl6kqh" path="res://resources/Stage1_QuestionBank/help.png" id="33_1aacy"]
+[ext_resource type="Texture2D" uid="uid://cq2ndsjnvqqep" path="res://resources/Stage1_QuestionBank/will help.png" id="34_ltywu"]
+[ext_resource type="Texture2D" uid="uid://bw4grpss0krww" path="res://resources/Stage1_QuestionBank/83.png" id="35_ckpkj"]
+[ext_resource type="Texture2D" uid="uid://ds4fajo6ugiku" path="res://resources/Stage1_QuestionBank/q3.png" id="36_inesu"]
+[ext_resource type="Texture2D" uid="uid://bi5pk2tfqtfok" path="res://resources/Stage1_QuestionBank/come.png" id="37_cxcv2"]
+[ext_resource type="Texture2D" uid="uid://ckcdo14hdjpvn" path="res://resources/Stage1_QuestionBank/came.png" id="38_40g65"]
+[ext_resource type="Texture2D" uid="uid://c6t47cm35na16" path="res://resources/Stage1_QuestionBank/will come.png" id="39_cp2kl"]
+[ext_resource type="Texture2D" uid="uid://ck8x5seacq1sw" path="res://resources/Stage1_QuestionBank/85.png" id="40_yyh4q"]
+[ext_resource type="Texture2D" uid="uid://b80n446wrlnu0" path="res://resources/Stage1_QuestionBank/q4.png" id="41_gj4jn"]
+[ext_resource type="Texture2D" uid="uid://bpe8y0wm0mo6q" path="res://resources/Stage1_QuestionBank/will bake.png" id="42_mdlfv"]
+[ext_resource type="Texture2D" uid="uid://ltug5254b0g2" path="res://resources/Stage1_QuestionBank/bake.png" id="43_mn4kf"]
+[ext_resource type="Texture2D" uid="uid://duqh1lfdi5jup" path="res://resources/Stage1_QuestionBank/baked.png" id="44_pj27n"]
+[ext_resource type="Texture2D" uid="uid://dddlr0cqmquhg" path="res://resources/Stage1_QuestionBank/87.png" id="45_ibtoy"]
+[ext_resource type="Texture2D" uid="uid://b8867uem2tw7h" path="res://resources/Stage1_QuestionBank/q5.png" id="46_f161g"]
+[ext_resource type="Texture2D" uid="uid://djvxxuhi7vuqi" path="res://resources/Stage1_QuestionBank/catch.png" id="47_7x6vj"]
+[ext_resource type="Texture2D" uid="uid://yolja2g57ko" path="res://resources/Stage1_QuestionBank/caught.png" id="48_wbm1b"]
+[ext_resource type="Texture2D" uid="uid://xbb8bdj1xk1r" path="res://resources/Stage1_QuestionBank/will catch.png" id="49_5kbwo"]
+[ext_resource type="Texture2D" uid="uid://d2s2y5uodbei1" path="res://resources/Stage1_QuestionBank/89.png" id="50_040ix"]
+[ext_resource type="Script" path="res://scripts/environment/Popups/set_1_affix_inventory.gd" id="74_wt55b"]
+[ext_resource type="Texture2D" uid="uid://4umigjla0g21" path="res://resources/Stage3_resources/set1_key/texture/brave.png" id="75_kp2w2"]
+[ext_resource type="Texture2D" uid="uid://c6ox8igigjos1" path="res://resources/Stage3_resources/set1_key/texture/acient.png" id="76_2bbjr"]
+[ext_resource type="Texture2D" uid="uid://b504d8tw7fmr8" path="res://resources/Stage3_resources/set1_key/texture/calm.png" id="77_yyu82"]
+[ext_resource type="Texture2D" uid="uid://d0cd7mld6kbsk" path="res://resources/Stage3_resources/set1_key/texture/generous.png" id="78_kh1vq"]
+[ext_resource type="Texture2D" uid="uid://dpdr38u4mbxm3" path="res://resources/Stage3_resources/set1_key/texture/happy.png" id="79_ix2k8"]
+[ext_resource type="Texture2D" uid="uid://b7b04dna1jsy" path="res://resources/Stage3_resources/set1_key/texture/honest.png" id="80_rcmt7"]
+[ext_resource type="Texture2D" uid="uid://cpscd4jjskbnq" path="res://resources/Stage3_resources/set1_key/texture/bright.png" id="81_fsdor"]
+[ext_resource type="Texture2D" uid="uid://cqefy7ehfxp4l" path="res://resources/Stage3_resources/set1_key/texture/fast.png" id="82_ck65d"]
+[ext_resource type="Texture2D" uid="uid://f05padk8adeo" path="res://resources/Stage3_resources/set1_key/texture/friendly.png" id="83_0uf5f"]
+[ext_resource type="Texture2D" uid="uid://b6e2ql26g5xxx" path="res://resources/Stage3_resources/set1_key/texture/huge.png" id="84_w0sj3"]
+[ext_resource type="Texture2D" uid="uid://bgshxd17bieja" path="res://resources/Stage3_resources/set1_key/texture/loud.png" id="85_gejpw"]
+[ext_resource type="Texture2D" uid="uid://djaoleeexfjqm" path="res://resources/Stage3_resources/set1_key/texture/strong.png" id="86_sbrb6"]
+[ext_resource type="Texture2D" uid="uid://dvxel2yqppvii" path="res://resources/Stage3_resources/set1_key/texture/clean.png" id="87_834we"]
+[ext_resource type="Texture2D" uid="uid://dovweuykhdwc4" path="res://resources/Stage3_resources/set1_key/texture/early.png" id="88_8g4nn"]
+[ext_resource type="Texture2D" uid="uid://pwvgr78srmuk" path="res://resources/Stage3_resources/set1_key/texture/fair.png" id="89_g1ol6"]
+[ext_resource type="Texture2D" uid="uid://cqcnf6ny2hcwk" path="res://resources/Stage3_resources/set1_key/texture/gentle.png" id="90_jnbp2"]
+[ext_resource type="Texture2D" uid="uid://cg7sn24x0lbho" path="res://resources/Stage3_resources/set1_key/texture/safe.png" id="91_2tl3b"]
+[ext_resource type="Texture2D" uid="uid://cqr8j8jixavsa" path="res://resources/Stage3_resources/set1_key/texture/light.png" id="92_1ejnx"]
+[ext_resource type="Texture2D" uid="uid://14orr2fwh40q" path="res://resources/Stage3_resources/set1_key/texture/open.png" id="93_tpylo"]
+[ext_resource type="Texture2D" uid="uid://cr7p6exjn0wxc" path="res://resources/Stage3_resources/set1_key/texture/success.png" id="94_i0uhi"]
+
+[node name="Popups" type="Control"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_widnq")
+
+[node name="Stage1_Set1" type="CanvasLayer" parent="."]
+
+[node name="Collectable_Words" type="CanvasLayer" parent="Stage1_Set1"]
+
+[node name="Set1_Word1" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("2_23wa8")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word1"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit1" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word1"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word2" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("5_msc57")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word2"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit2" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word2"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word3" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("6_tjojj")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word3"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit3" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word3"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word4" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("7_lupnv")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word4"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit4" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word4"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word5" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("8_mp75q")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word5"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit5" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word5"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word6" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("9_56k6j")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word6"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit6" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word6"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word7" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("10_ak1ew")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word7"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit7" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word7"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word8" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("11_rbenc")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word8"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit8" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word8"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word9" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("12_a2clr")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word9"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit9" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word9"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word10" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("13_5khag")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word10"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit10" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word10"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word11" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("14_si667")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word11"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit11" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word11"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word12" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("15_x7ian")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word12"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit12" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word12"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word13" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("16_mkbnt")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word13"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit13" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word13"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word14" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("17_gn48k")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word14"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit14" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word14"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word15" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("18_fkoyr")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word15"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit15" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word15"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word16" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("19_646hp")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word16"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit16" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word16"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word17" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("20_d7yc6")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word17"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit17" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word17"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word18" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("21_hebl0")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word18"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit18" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word18"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word19" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("22_oucyp")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word19"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit19" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word19"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word20" type="TextureRect" parent="Stage1_Set1/Collectable_Words"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("23_tkgk6")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word20"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="s1_word_exit20" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word20"]
+unique_name_in_owner = true
+visible = false
+position = Vector2(1125.7, 41.6512)
+scale = Vector2(0.0844296, 0.0868483)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inventory" type="Node2D" parent="Stage1_Set1/Collectable_Words"]
+script = ExtResource("24_jn80d")
+
+[node name="Set1_Word_Inv1" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("2_23wa8")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv1"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv1"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv2" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("5_msc57")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv2"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv2"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv3" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("6_tjojj")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv3"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv3"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv4" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("7_lupnv")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv4"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv4"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv5" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("8_mp75q")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv5"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv5"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv6" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("9_56k6j")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv6"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv6"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv7" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("10_ak1ew")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv7"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv7"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv8" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("11_rbenc")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv8"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv8"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv9" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("12_a2clr")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv9"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv9"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv10" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("13_5khag")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv10"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv10"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv11" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("14_si667")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv11"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv11"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv12" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("15_x7ian")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv12"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv12"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv13" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("16_mkbnt")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv13"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv13"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv14" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("17_gn48k")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv14"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv14"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv15" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("18_fkoyr")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv15"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv15"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv16" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("19_646hp")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv16"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv16"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv17" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("20_d7yc6")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv17"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv17"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv18" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("21_hebl0")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv18"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv18"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv19" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("22_oucyp")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv19"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv19"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Word_Inv20" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("23_tkgk6")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv20"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="set1_word_inv_exit" type="TouchScreenButton" parent="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv20"]
+position = Vector2(1123.1, 40.7257)
+scale = Vector2(0.0871101, 0.0882732)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Questions" type="CanvasLayer" parent="Stage1_Set1"]
+
+[node name="Question1" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 644.0
+offset_top = 15.0
+offset_right = 2564.0
+offset_bottom = 1095.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("25_ehisp")
+expand_mode = 1
+
+[node name="Answer1" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1119.0
+offset_top = 105.0
+offset_right = 1442.0
+offset_bottom = 393.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("26_2k3bt")
+expand_mode = 1
+
+[node name="FirstWrongAns1" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1159.0
+offset_top = 98.0
+offset_right = 1369.0
+offset_bottom = 426.0
+scale = Vector2(0.770708, 0.240651)
+texture = ExtResource("27_i65wn")
+expand_mode = 1
+
+[node name="SecondWrongAns1" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1167.0
+offset_top = 103.0
+offset_right = 1360.0
+offset_bottom = 404.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("28_eh0bs")
+expand_mode = 1
+
+[node name="Correct1" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("29_4c7fm")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/Correct1"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="FirstWrong1" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/FirstWrong1"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="SecondWrong1" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/SecondWrong1"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Question2" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 644.0
+offset_top = 15.0
+offset_right = 2564.0
+offset_bottom = 1095.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("31_sqc42")
+expand_mode = 1
+
+[node name="Answer2" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1059.0
+offset_top = 101.0
+offset_right = 1373.0
+offset_bottom = 398.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("32_7mp57")
+expand_mode = 1
+
+[node name="FirstWrongAns2" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1089.0
+offset_top = 97.0
+offset_right = 1299.0
+offset_bottom = 425.0
+scale = Vector2(0.770708, 0.240651)
+texture = ExtResource("33_1aacy")
+expand_mode = 1
+
+[node name="SecondWrongAns2" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1049.0
+offset_top = 83.0
+offset_right = 1402.0
+offset_bottom = 496.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("34_ltywu")
+expand_mode = 1
+
+[node name="Correct2" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("35_ckpkj")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/Correct2"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="FirstWrong2" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/FirstWrong2"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="SecondWrong2" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/SecondWrong2"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Question3" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 644.0
+offset_top = 15.0
+offset_right = 2564.0
+offset_bottom = 1095.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("36_inesu")
+expand_mode = 1
+
+[node name="Answer3" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1107.0
+offset_top = 111.0
+offset_right = 1354.0
+offset_bottom = 373.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("37_cxcv2")
+expand_mode = 1
+
+[node name="FirstWrongAns3" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1109.0
+offset_top = 107.0
+offset_right = 1350.0
+offset_bottom = 398.0
+scale = Vector2(0.770708, 0.240651)
+texture = ExtResource("38_40g65")
+expand_mode = 1
+
+[node name="SecondWrongAns3" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1076.0
+offset_top = 100.0
+offset_right = 1424.0
+offset_bottom = 427.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("39_cp2kl")
+expand_mode = 1
+
+[node name="Correct3" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("40_yyh4q")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/Correct3"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="FirstWrong3" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/FirstWrong3"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="SecondWrong3" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/SecondWrong3"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Question4" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 644.0
+offset_top = 15.0
+offset_right = 2564.0
+offset_bottom = 1095.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("41_gj4jn")
+expand_mode = 1
+
+[node name="Answer4" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1074.0
+offset_top = 103.0
+offset_right = 1417.0
+offset_bottom = 408.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("42_mdlfv")
+expand_mode = 1
+
+[node name="FirstWrongAns4" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1112.0
+offset_top = 103.0
+offset_right = 1353.0
+offset_bottom = 394.0
+scale = Vector2(0.770708, 0.240651)
+texture = ExtResource("43_mn4kf")
+expand_mode = 1
+
+[node name="SecondWrongAns4" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1099.0
+offset_top = 99.0
+offset_right = 1373.0
+offset_bottom = 434.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("44_pj27n")
+expand_mode = 1
+
+[node name="Correct4" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("45_ibtoy")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/Correct4"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="FirstWrong4" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/FirstWrong4"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="SecondWrong4" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/SecondWrong4"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Question5" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 644.0
+offset_top = 15.0
+offset_right = 2564.0
+offset_bottom = 1095.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("46_f161g")
+expand_mode = 1
+
+[node name="Answer5" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1074.0
+offset_top = 103.0
+offset_right = 1335.0
+offset_bottom = 400.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("47_7x6vj")
+expand_mode = 1
+
+[node name="FirstWrongAns5" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1074.0
+offset_top = 101.0
+offset_right = 1337.0
+offset_bottom = 392.0
+scale = Vector2(0.770708, 0.240651)
+texture = ExtResource("48_wbm1b")
+expand_mode = 1
+
+[node name="SecondWrongAns5" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1037.0
+offset_top = 96.0
+offset_right = 1390.0
+offset_bottom = 461.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("49_5kbwo")
+expand_mode = 1
+
+[node name="Correct5" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("50_040ix")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/Correct5"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="FirstWrong5" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/FirstWrong5"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="SecondWrong5" type="TextureRect" parent="Stage1_Set1/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set1/Questions/SecondWrong5"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Stage1_Set2" type="CanvasLayer" parent="."]
+
+[node name="Level1-2" type="CanvasLayer" parent="Stage1_Set2"]
+
+[node name="Set2_word1" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word1"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word1/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL WATCH"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word1/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word2" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word2"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word2/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "TAKE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word3" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word3"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word3/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "VISITED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word3/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word4" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word4"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word4/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL SEE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word4/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word5" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word5"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word5/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "LISTEN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word5/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word6" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word6"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word6/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WROTE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word6/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word7" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word7"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word7/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL SHOUT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word7/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word8" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word8"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word8/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "SWIM"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word8/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word9" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word9"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word9/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "PLANTED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word9/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word10" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word10"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word10/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL RUN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word10/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word11" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word11"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word11/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "PLAY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word11/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word12" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word12"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word12/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WORE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word12/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word13" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word13"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word13/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL PULL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word13/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word14" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word14"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word14/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "SPEAK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word14/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word15" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word15"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word15/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "LAUGHED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word15/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word16" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word16"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word16/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL RIDE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word16/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word17" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word17"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word17/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "PAINT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word17/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word18" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word18"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word18/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WENT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word18/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word19" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word19"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word19/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL START"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word19/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_word20" type="PopupPanel" parent="Stage1_Set2/Level1-2"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Set2_word20"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Set2_word20/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "SING"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Set2_word20/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Word_Inventory" type="CanvasLayer" parent="Stage1_Set2/Level1-2"]
+
+[node name="Set2_Word_Inv1" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv1"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv1/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL WATCH"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv1/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv1"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv2" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv2"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv2/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "TAKE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv2"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv3" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv3"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv3/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "VISITED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv3/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv3"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv4" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv4"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv4/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL SEE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv4/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv4"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv5" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv5"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv5/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "LISTEN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv5/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv5"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv6" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv6"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv6/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WROTE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv6/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv6"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv7" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv7"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv7/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL SHOUT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv7/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv7"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv8" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv8"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv8/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "SWIM"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv8/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv8"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv9" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv9"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv9/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "PLANTED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv9/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv9"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv10" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv10"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv10/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL RUN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv10/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv10"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv11" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv11"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv11/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "PLAY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv11/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv11"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv12" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv12"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv12/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WORE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv12/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv12"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv13" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv13"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv13/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL PULL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv13/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv13"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv14" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv14"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv14/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "SPEAK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv14/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv14"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv15" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv15"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv15/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "LAUGHED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv15/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn3" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv15"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv16" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv16"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv16/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL RIDE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv16/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn2" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv16"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv17" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv17"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Word" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv17/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "PAINT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Description" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv17/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="exitBagBtn" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv17"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv18" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="Set2_Word_Inv1" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv18"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Set2_Word_Inv1" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv18/Set2_Word_Inv1"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WENT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Set2_Word_Inv2" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv18/Set2_Word_Inv1"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_Word_Inv2" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv18"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv19" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="Set2_Word_Inv1" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv19"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Set2_Word_Inv1" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv19/Set2_Word_Inv1"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "WILL START"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Set2_Word_Inv2" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv19/Set2_Word_Inv1"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_Word_Inv2" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv19"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Set2_Word_Inv20" type="PopupPanel" parent="Stage1_Set2/Level1-2/Word_Inventory"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(545, 155)
+size = Vector2i(1500, 810)
+theme_override_styles/panel = ExtResource("2_e36r0")
+
+[node name="Set2_Word_Inv1" type="VBoxContainer" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv20"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 1496.0
+offset_bottom = 806.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Set2_Word_Inv1" type="Label" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv20/Set2_Word_Inv1"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_5qut1")
+theme_override_font_sizes/font_size = 100
+text = "SING"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Set2_Word_Inv2" type="RichTextLabel" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv20/Set2_Word_Inv1"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 18
+theme_override_fonts/normal_font = ExtResource("3_5qut1")
+theme_override_font_sizes/normal_font_size = 80
+bbcode_enabled = true
+text = "[center][color=green]Tense[/color]: Simple Past
+[color=orange]Verb Type[/color]: Regular
+[color=yellow]Meaning[/color]: Cooked in the
+oven before.[/center]
+
+"
+scroll_active = false
+autowrap_mode = 0
+
+[node name="Set2_Word_Inv2" type="TouchScreenButton" parent="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv20"]
+position = Vector2(1380, 20)
+scale = Vector2(0.1, 0.096)
+texture_normal = ExtResource("4_vukxh")
+
+[node name="Questions" type="CanvasLayer" parent="Stage1_Set2"]
+
+[node name="Set2_Question1" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 644.0
+offset_top = 15.0
+offset_right = 2564.0
+offset_bottom = 1095.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("25_uh544")
+expand_mode = 1
+
+[node name="Set2_Answer1" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1119.0
+offset_top = 105.0
+offset_right = 1442.0
+offset_bottom = 393.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("26_2k3bt")
+expand_mode = 1
+
+[node name="Set2_FirstWrongAns1" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1159.0
+offset_top = 98.0
+offset_right = 1369.0
+offset_bottom = 426.0
+scale = Vector2(0.770708, 0.240651)
+texture = ExtResource("27_i65wn")
+expand_mode = 1
+
+[node name="Set2_SecondWrongAns1" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1167.0
+offset_top = 103.0
+offset_right = 1360.0
+offset_bottom = 404.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("28_eh0bs")
+expand_mode = 1
+
+[node name="Set2_Correct1" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("29_4c7fm")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_Correct1"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_FirstWrong1" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_FirstWrong1"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_SecondWrong1" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_SecondWrong1"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_Question2" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 644.0
+offset_top = 15.0
+offset_right = 2564.0
+offset_bottom = 1095.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("25_uh544")
+expand_mode = 1
+
+[node name="Set2_Answer2" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1119.0
+offset_top = 105.0
+offset_right = 1442.0
+offset_bottom = 393.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("26_2k3bt")
+expand_mode = 1
+
+[node name="Set2_FirstWrongAns2" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1159.0
+offset_top = 98.0
+offset_right = 1369.0
+offset_bottom = 426.0
+scale = Vector2(0.770708, 0.240651)
+texture = ExtResource("27_i65wn")
+expand_mode = 1
+
+[node name="Set2_SecondWrongAns2" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1167.0
+offset_top = 103.0
+offset_right = 1360.0
+offset_bottom = 404.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("28_eh0bs")
+expand_mode = 1
+
+[node name="Set2_Correct2" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("29_4c7fm")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_Correct2"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_FirstWrong2" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_FirstWrong2"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_SecondWrong2" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_SecondWrong2"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_Question3" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 644.0
+offset_top = 15.0
+offset_right = 2564.0
+offset_bottom = 1095.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("25_uh544")
+expand_mode = 1
+
+[node name="Set2_Answer3" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1119.0
+offset_top = 105.0
+offset_right = 1442.0
+offset_bottom = 393.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("26_2k3bt")
+expand_mode = 1
+
+[node name="Set2_FirstWrongAns3" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1159.0
+offset_top = 98.0
+offset_right = 1369.0
+offset_bottom = 426.0
+scale = Vector2(0.770708, 0.240651)
+texture = ExtResource("27_i65wn")
+expand_mode = 1
+
+[node name="Set2_SecondWrongAns3" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1167.0
+offset_top = 103.0
+offset_right = 1360.0
+offset_bottom = 404.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("28_eh0bs")
+expand_mode = 1
+
+[node name="Set2_Correct3" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("29_4c7fm")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_Correct3"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_FirstWrong3" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_FirstWrong3"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_SecondWrong3" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_SecondWrong3"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_Question4" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 644.0
+offset_top = 15.0
+offset_right = 2564.0
+offset_bottom = 1095.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("25_uh544")
+expand_mode = 1
+
+[node name="Set2_Answer4" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1119.0
+offset_top = 105.0
+offset_right = 1442.0
+offset_bottom = 393.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("26_2k3bt")
+expand_mode = 1
+
+[node name="Set2_FirstWrongAns4" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1159.0
+offset_top = 98.0
+offset_right = 1369.0
+offset_bottom = 426.0
+scale = Vector2(0.770708, 0.240651)
+texture = ExtResource("27_i65wn")
+expand_mode = 1
+
+[node name="Set2_SecondWrongAns4" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1167.0
+offset_top = 103.0
+offset_right = 1360.0
+offset_bottom = 404.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("28_eh0bs")
+expand_mode = 1
+
+[node name="Set2_Correct4" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("29_4c7fm")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_Correct4"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_FirstWrong4" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_FirstWrong4"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_SecondWrong4" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_SecondWrong4"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_Question5" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 644.0
+offset_top = 15.0
+offset_right = 2564.0
+offset_bottom = 1095.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("25_uh544")
+expand_mode = 1
+
+[node name="Set2_Answer5" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1119.0
+offset_top = 105.0
+offset_right = 1442.0
+offset_bottom = 393.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("26_2k3bt")
+expand_mode = 1
+
+[node name="Set2_FirstWrongAns5" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1159.0
+offset_top = 98.0
+offset_right = 1369.0
+offset_bottom = 426.0
+scale = Vector2(0.770708, 0.240651)
+texture = ExtResource("27_i65wn")
+expand_mode = 1
+
+[node name="Set2_SecondWrongAns5" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 1167.0
+offset_top = 103.0
+offset_right = 1360.0
+offset_bottom = 404.0
+scale = Vector2(0.770708, 0.232577)
+texture = ExtResource("28_eh0bs")
+expand_mode = 1
+
+[node name="Set2_Correct5" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("29_4c7fm")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_Correct5"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_FirstWrong5" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_FirstWrong5"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set2_SecondWrong5" type="TextureRect" parent="Stage1_Set2/Questions"]
+unique_name_in_owner = true
+visible = false
+offset_left = 555.0
+offset_top = 170.0
+offset_right = 2084.0
+offset_bottom = 1022.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("30_832hc")
+expand_mode = 1
+
+[node name="blackbg" type="TextureRect" parent="Stage1_Set2/Questions/Set2_SecondWrong5"]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -616.0
+offset_top = -220.0
+offset_right = 2012.0
+offset_bottom = 1053.0
+scale = Vector2(0.98501, 0.94892)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Stage2_Set1" type="CanvasLayer" parent="."]
+
+[node name="Set1_Affix1" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("9_oh4th")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix1"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix2" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("11_qgoqv")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix2"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix3" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("12_i160m")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix3"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix4" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("13_rsvnk")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix4"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix5" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("14_f61pv")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix5"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix6" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("15_5ihu4")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix6"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix7" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("16_gutn6")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix7"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix8" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("17_mucb4")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix8"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix9" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("18_n4mr5")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix9"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix10" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("19_7wei3")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix10"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix11" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("20_6cwto")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix11"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix12" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("21_520u3")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix12"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix13" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("22_ap1sk")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix13"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix14" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("23_1dad2")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix14"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix15" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("24_55b4f")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix15"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix16" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("25_ckind")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix16"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix17" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("26_nw8u2")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix17"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix18" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("27_5p4pv")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix18"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix19" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("28_2ifdi")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix19"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix20" type="TextureRect" parent="Stage2_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("29_xw2fj")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix20"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Affix_Inventory" type="Node2D" parent="Stage2_Set1"]
+script = ExtResource("74_wt55b")
+
+[node name="Set1_Affix_Inv1" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("9_oh4th")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv1"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv1"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv2" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("11_qgoqv")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv2"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv2"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv3" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("12_i160m")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv3"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv3"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv4" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("13_rsvnk")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv4"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv4"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv5" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("14_f61pv")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv5"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv5"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv6" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("15_5ihu4")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv6"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv6"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv7" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("16_gutn6")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv7"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv7"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv8" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("17_mucb4")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv8"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv8"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv9" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("18_n4mr5")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv9"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv9"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv10" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("19_7wei3")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv10"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv10"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv11" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("20_6cwto")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv11"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv11"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv12" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("21_520u3")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv12"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv12"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv13" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("22_ap1sk")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv13"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv13"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv14" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("23_1dad2")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv14"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv14"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv15" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("24_55b4f")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv15"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv15"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv16" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("25_ckind")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv16"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv16"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv17" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("26_nw8u2")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv17"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv17"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv18" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("27_5p4pv")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv18"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv18"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv19" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("28_2ifdi")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv19"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv19"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Set1_Affix_Inv20" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("29_xw2fj")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv20"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="exitInvBtn" type="TouchScreenButton" parent="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv20"]
+position = Vector2(1113.56, 34.2466)
+scale = Vector2(0.0988452, 0.0977005)
+texture_normal = ExtResource("30_ros3i")
+
+[node name="Stage3_Set1" type="CanvasLayer" parent="."]
+
+[node name="Set1_Key1" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("75_kp2w2")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key1"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key2" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("76_2bbjr")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key2"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key3" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("77_yyu82")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key3"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key4" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("78_kh1vq")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key4"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key5" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("79_ix2k8")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key5"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key6" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("80_rcmt7")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key6"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key7" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("81_fsdor")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key7"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key8" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("82_ck65d")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key8"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key9" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("83_0uf5f")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key9"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key10" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("84_w0sj3")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key10"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key11" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("85_gejpw")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key11"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key12" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("86_sbrb6")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key12"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key13" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("87_834we")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key13"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key14" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("88_8g4nn")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key14"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key15" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("89_g1ol6")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key15"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key16" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("90_jnbp2")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key16"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key17" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("91_2tl3b")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key17"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key18" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("92_1ejnx")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key18"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key19" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("93_tpylo")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key19"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[node name="Set1_Key20" type="TextureRect" parent="Stage3_Set1"]
+unique_name_in_owner = true
+visible = false
+offset_left = 560.0
+offset_top = 172.0
+offset_right = 1860.0
+offset_bottom = 922.0
+scale = Vector2(1.15395, 1.0804)
+texture = ExtResource("94_i0uhi")
+expand_mode = 1
+
+[node name="blackBG" type="TextureRect" parent="Stage3_Set1/Set1_Key20"]
+show_behind_parent = true
+layout_direction = 1
+layout_mode = 0
+offset_left = -536.417
+offset_top = -223.991
+offset_right = 385.583
+offset_bottom = 837.009
+scale = Vector2(2.44974, 1.06062)
+texture = ExtResource("10_lxdgl")
+expand_mode = 1
+
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv1/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv2/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv3/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv4/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv5/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv6/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv7/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv8/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv9/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv10/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv11/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv12/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv13/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv14/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv15/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv16/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv17/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv18/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv19/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set1/Collectable_Words/Set1_Word_Inventory/Set1_Word_Inv20/set1_word_inv_exit" to="Stage1_Set1/Collectable_Words/Set1_Word_Inventory" method="_on_set_1_word_inv_exit_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv1/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv2/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv3/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv4/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv5/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv6/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv7/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv8/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv9/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv10/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv11/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv12/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv13/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv14/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv15/exitBagBtn3" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv16/exitBagBtn2" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv17/exitBagBtn" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv18/Set2_Word_Inv2" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv19/Set2_Word_Inv2" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage1_Set2/Level1-2/Word_Inventory/Set2_Word_Inv20/Set2_Word_Inv2" to="." method="_on_exit_bag_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv1/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv2/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv3/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv4/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv5/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv6/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv7/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv8/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv9/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv10/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv11/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv12/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv13/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv14/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv15/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv16/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv17/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv18/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv19/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]
+[connection signal="pressed" from="Stage2_Set1/Set1_Affix_Inventory/Set1_Affix_Inv20/exitInvBtn" to="Stage2_Set1/Set1_Affix_Inventory" method="_on_exit_inv_btn_pressed"]

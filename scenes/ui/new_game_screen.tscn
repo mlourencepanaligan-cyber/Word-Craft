@@ -1,0 +1,173 @@
+[gd_scene load_steps=13 format=3 uid="uid://c3ug5rdx5xjg6"]
+
+[ext_resource type="Script" path="res://scripts/ui/new_game_script.gd" id="1_74uqi"]
+[ext_resource type="Texture2D" uid="uid://c20l5jyynnswg" path="res://assets/Textures/bg.png" id="2_drx3r"]
+[ext_resource type="Texture2D" uid="uid://k5lemwdxv7oe" path="res://assets/Textures/noah.png" id="3_mrko3"]
+[ext_resource type="FontFile" uid="uid://d1754pjycomon" path="res://resources/Main_menu_latest/fonts/BalooBhaijaan-Regular.ttf" id="4_e4p8j"]
+[ext_resource type="Texture2D" uid="uid://drkb2elmvo4lg" path="res://assets/Textures/back.png" id="5_j8abq"]
+
+[sub_resource type="Theme" id="Theme_225m7"]
+Button/constants/outline_size = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_462kq"]
+bg_color = Color(0.0130305, 0.45632, 0.721908, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 20
+corner_radius_bottom_left = 20
+shadow_color = Color(1, 1, 1, 0.6)
+shadow_size = 13
+anti_aliasing_size = 0.01
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bxpk2"]
+bg_color = Color(0.988235, 0.890196, 0.14902, 1)
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_size = 8
+
+[sub_resource type="Theme" id="Theme_4mnxp"]
+Button/constants/outline_size = 6
+Button/font_sizes/font_size = 44
+Button/fonts/font = ExtResource("4_e4p8j")
+Button/styles/normal = SubResource("StyleBoxFlat_bxpk2")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s3bfx"]
+bg_color = Color(1, 0.835786, 0.433428, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gtuxj"]
+bg_color = Color(0.540857, 0.482859, 0.0123638, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5f80k"]
+bg_color = Color(0.859143, 0.770025, 0.0278839, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[node name="NewGameScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_74uqi")
+
+[node name="Bg" type="Sprite2D" parent="."]
+position = Vector2(1230.83, 537.125)
+scale = Vector2(1.97623, 1.53811)
+texture = ExtResource("2_drx3r")
+
+[node name="CharacterDisplay" type="Sprite2D" parent="."]
+position = Vector2(1236, 504)
+scale = Vector2(1.24671, 0.854887)
+texture = ExtResource("3_mrko3")
+
+[node name="LeftButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 617.0
+offset_top = 421.0
+offset_right = 767.0
+offset_bottom = 571.0
+theme = SubResource("Theme_225m7")
+theme_override_fonts/font = ExtResource("4_e4p8j")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/focus = SubResource("StyleBoxFlat_462kq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_462kq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_462kq")
+theme_override_styles/normal = SubResource("StyleBoxFlat_462kq")
+text = "<"
+
+[node name="RightButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1847.0
+offset_top = 572.0
+offset_right = 1997.0
+offset_bottom = 722.0
+rotation = 3.14126
+theme = SubResource("Theme_225m7")
+theme_override_fonts/font = ExtResource("4_e4p8j")
+theme_override_font_sizes/font_size = 45
+theme_override_styles/focus = SubResource("StyleBoxFlat_462kq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_462kq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_462kq")
+theme_override_styles/normal = SubResource("StyleBoxFlat_462kq")
+text = "<
+"
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1064.0
+offset_top = 811.0
+offset_right = 1284.0
+offset_bottom = 896.0
+scale = Vector2(1.48, 1.52)
+theme = SubResource("Theme_4mnxp")
+theme_override_constants/outline_size = 8
+theme_override_styles/focus = SubResource("StyleBoxFlat_s3bfx")
+theme_override_styles/hover = SubResource("StyleBoxFlat_gtuxj")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_s3bfx")
+theme_override_styles/normal = SubResource("StyleBoxFlat_5f80k")
+text = "Select"
+
+[node name="TextureButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 16.0
+offset_right = 319.0
+offset_bottom = 134.0
+scale = Vector2(0.993357, 1.01468)
+texture_normal = ExtResource("5_j8abq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="CharacterName" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -134.5
+offset_right = 134.5
+offset_bottom = 117.0
+grow_horizontal = 2
+theme_override_constants/outline_size = 17
+theme_override_fonts/font = ExtResource("4_e4p8j")
+theme_override_font_sizes/font_size = 100
+text = "Noah"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="LeftButton" to="." method="_on_LeftButton_pressed"]
+[connection signal="pressed" from="RightButton" to="." method="_on_RightButton_pressed"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]

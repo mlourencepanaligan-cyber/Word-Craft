@@ -1,0 +1,53 @@
+[gd_scene load_steps=4 format=3 uid="uid://dsjc3e0wi5h0h"]
+
+[ext_resource type="Script" path="res://scripts/environment/Stage1_QuestionBank/Set1/question_bank_set1.gd" id="1_0gm07"]
+[ext_resource type="FontFile" uid="uid://d1754pjycomon" path="res://resources/Main_menu_latest/fonts/BalooBhaijaan-Regular.ttf" id="1_85we8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ghwt0"]
+bg_color = Color(0.07, 0.07, 0.07, 0.784314)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[node name="Question_Bank_set1" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0gm07")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+scale = Vector2(1225, 750)
+transform = Transform2D(1225, 0, 0, 750, 0, 0)
+
+[node name="Question1" type="PopupPanel" parent="CanvasLayer"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+position = Vector2i(355, 20)
+size = Vector2i(1750, 305)
+visible = true
+theme_override_styles/panel = SubResource("StyleBoxFlat_ghwt0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Question1"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_right = 1750.0
+offset_bottom = 305.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="sentence" type="Label" parent="CanvasLayer/Question1/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("1_85we8")
+theme_override_font_sizes/font_size = 100
+text = "They ______ on the bed yesterday"
+horizontal_alignment = 1
+vertical_alignment = 1

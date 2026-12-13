@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://fq8lpsbx8he3"
+path="res://.godot/imported/character_bearArmRight.obj-932c04ff4e1eb35fc28daa0f8655b4ab.mesh"
+
+[deps]
+
+files=["res://.godot/imported/character_bearArmRight.obj-932c04ff4e1eb35fc28daa0f8655b4ab.mesh"]
+
+source_file="res://assets/Models/player/KayKit Mini-Game Variety Pack 1.2/Models/Characters/Bear/obj/character_bearArmRight.obj"
+dest_files=["res://.godot/imported/character_bearArmRight.obj-932c04ff4e1eb35fc28daa0f8655b4ab.mesh", "res://.godot/imported/character_bearArmRight.obj-932c04ff4e1eb35fc28daa0f8655b4ab.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false
